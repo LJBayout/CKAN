@@ -1,0 +1,49 @@
+country_code,country_name,dataset_id,dataset_name,title,description,organization,tags,created,modified,url,num_resources,license
+umi,United States Minor Outlying Islands,82e459b7-0f8f-4729-b242-9a7650be0551,worldpop-population-counts-for-united-states-minor-outlying-islands-the,United States Minor Outlying Islands (the) - Population Counts,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+Bespoke methods used to produce datasets for specific individual countries are available through the <b>WorldPop Open Population Repository (WOPR)</b> link below. ",WorldPop,"baseline population, geodata",2019-05-27T12:50:21.712412,2025-08-26T14:27:20.358593,https://data.humdata.org/dataset/worldpop-population-counts-for-united-states-minor-outlying-islands-the,5,Other
+umi,United States Minor Outlying Islands,e6dd6ada-a6ea-4830-b75d-56d3a26b6606,worldpop-population-counts-for-united-states-minor-outlying-islands,United States Minor Outlying Islands - Population Counts,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+Bespoke methods used to produce datasets for specific individual countries are available through the <b>WorldPop Open Population Repository (WOPR)</b> link below. ",WorldPop,"baseline population, geodata",2024-05-24T11:16:53.384140,2025-08-26T16:58:01.972061,https://data.humdata.org/dataset/worldpop-population-counts-for-united-states-minor-outlying-islands,5,Other
+umi,United States Minor Outlying Islands,86cb1d8a-d0be-4889-8c9e-291da9a69892,idmc-idp-data-umi,United States Minor Outlying Islands (the) - Internally displaced persons - IDPs,"Internally displaced persons are defined according to the 1998 Guiding Principles (http://www.internal-displacement.org/publications/1998/ocha-guiding-principles-on-internal-displacement) as people or groups of people who have been forced or obliged to flee or to leave their homes or places of habitual residence, in particular as a result of armed conflict, or to avoid the effects of armed conflict, situations of generalized violence, violations of human rights, or natural or human-made disaster",Internal Displacement Monitoring Centre (IDMC),"conflict-violence, displacement, hxl, internally displaced persons-idp",2022-05-30T23:44:16.034184,2023-09-19T06:04:23.038595,https://data.humdata.org/dataset/idmc-idp-data-umi,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+umi,United States Minor Outlying Islands,58f2a8de-edc8-4d4a-b22a-10d56bde3f2b,idmc-event-data-for-umi,United States Minor Outlying Islands - Internal Displacements Updates (IDU) (event data),"**Resource has no data rows!** No conflict and disaster population movement (flows) data recorded for United States Minor Outlying Islands in the last 180 days.  
+  
+The **IDU (Internal Displacement Updates) dataset**, provided by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), offers timely event data and provisional information on new internal displacements caused by conflicts and disasters. Representing the most recent available information over a",Internal Displacement Monitoring Centre (IDMC),"displacement, internally displaced persons-idp",2023-12-14T02:44:02.827465,2026-02-05T11:22:50.222626,https://data.humdata.org/dataset/idmc-event-data-for-umi,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+umi,United States Minor Outlying Islands,dc9f2ca4-8b62-4747-89b1-db426ce617a0,climate-change-opinion-survey,Climate Change Opinion Survey,"In partnership with Yale, Meta launched a climate change opinion survey that explores public climate change knowledge, attitudes, policy preferences, and behaviors. 2023 aggregated survey responses now available.
+
+ The 2022 survey includes respondents from nearly 200 countries and territories. We are sharing country level data from this survey, providing policymakers, research institutions, and nonprofits with an international view of public climate change opinion.
+
+For more information plea",AI and Data for Good at Meta,"climate-weather, environment",2021-06-24T19:32:44.994175,2025-11-19T10:30:08.097998,https://data.humdata.org/dataset/climate-change-opinion-survey,6,Public Domain / No restrictions (CC0)
+umi,United States Minor Outlying Islands,525370c1-4fd9-48c2-a60e-cb6baee0084b,hdx-hapi-umi,HDX HAPI Data for United States Minor Outlying Islands,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,"conflict-violence, indicators",2024-10-24T21:57:03.351298,2026-02-05T08:52:26.212706,https://data.humdata.org/dataset/hdx-hapi-umi,2,Other
+umi,United States Minor Outlying Islands,e0ff1bdb-b1b3-419f-b7b4-96e049b7fe75,united-states-minor-outlying-islands-acled-conflict-data,United States Minor Outlying Islands - Conflict Events,"A weekly dataset providing the total number of reported political violence, civilian-targeting, and demonstration events in United States Minor Outlying Islands. Note: These are aggregated data files organized by country-year and country-month. To access full event data, please [register](https://acleddata.com/register/) to use the [Data Export Tool](https://acleddata.com/data-export-tool/) and [API](https://acleddata.com/download/2833/) on the ACLED website.",Armed Conflict Location & Event Data Project (ACLED),conflict-violence,2022-02-09T02:49:26.954887,2026-02-04T17:59:32.563118,https://data.humdata.org/dataset/united-states-minor-outlying-islands-acled-conflict-data,3,Other
+umi,United States Minor Outlying Islands,891e6f72-d0b5-44b5-bd4c-5b177d157424,hdx-hapi-data-availability,HDX HAPI - Metadata: Data Availability,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+umi,United States Minor Outlying Islands,f6591ec0-c9d7-4870-8e1c-ca6aa4e1e3ff,whosonfirst-data-admin-umi,United States Minor Outlying Islands: WOF Administrative Subdivisions and Human Settlements,"This dataset contains administrative polygons grouped by country (admin-0) with the following subdivisions according to Who's On First placetypes:  
+- macroregion (admin-1 including region)  
+- region (admin-2 including state, province, department, governorate)  
+- macrocounty (admin-3 including arrondissement)  
+- county (admin-4 including prefecture, sub-prefecture, regency, canton, commune)  
+- localadmin (admin-5 including municipality, local government area, unitary authority, commune, subu",Who's On First,"administrative boundaries-divisions, geodata, populated places-settlements, population",2024-04-12T13:55:12.716224,2025-10-01T14:10:27.204375,https://data.humdata.org/dataset/whosonfirst-data-admin-umi,1,Creative Commons Attribution International (CC BY)
+umi,United States Minor Outlying Islands,64a6a78b-c1af-4169-9741-3770e2d8b925,kontur-boundaries-united-states-minor-outlying-islands-the,United States Minor Outlying Islands (the): Administrative Division with Aggregated Population,"United States Minor Outlying Islands (the) administrative division with aggregated population. Built from [Kontur Population: Global Population Density for 400m H3 Hexagons](https://data.humdata.org/dataset/kontur-population-dataset) on top of [OpenStreetMap](https://www.openstreetmap.org) administrative boundaries data. Enriched with HASC codes for regions taken from Wikidata.
+Gobal version of boundaries dataset: [Kontur Boundaries: Global administrative division with aggregated population](htt",Kontur,"administrative boundaries-divisions, baseline population, geodata",2023-07-10T17:28:54.428448,2025-08-26T13:28:06.766112,https://data.humdata.org/dataset/kontur-boundaries-united-states-minor-outlying-islands-the,2,Open Database License (ODC-ODbL)

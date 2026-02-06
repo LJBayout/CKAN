@@ -1,0 +1,549 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório: Regulações por País</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            background: #f8f9fa;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+        
+        .stat-number {
+            font-size: 3em;
+            font-weight: bold;
+            color: #667eea;
+            margin: 10px 0;
+        }
+        
+        .stat-label {
+            font-size: 1.1em;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        section {
+            margin-bottom: 50px;
+        }
+        
+        h2 {
+            font-size: 2em;
+            color: #667eea;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        tr:hover {
+            background: #f5f5f5;
+        }
+        
+        .chart {
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .chart img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 20px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+            margin: 2px;
+        }
+        
+        .badge-success {
+            background: #28a745;
+            color: white;
+        }
+        
+        .badge-info {
+            background: #17a2b8;
+            color: white;
+        }
+        
+        .badge-warning {
+            background: #ffc107;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 Relatório Completo</h1>
+            <h2>Regulações por País - Análise Global</h2>
+            <p>Gerado em: 06/02/2026 às 04:25:03</p>
+        </header>
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Total de Regulações</div>
+                <div class="stat-number">16,207</div>
+                <span class="badge badge-success">16 mil+</span>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-label">Países Cobertos</div>
+                <div class="stat-number">252</div>
+                <span class="badge badge-info">252 países</span>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-label">Organizações</div>
+                <div class="stat-number">221</div>
+                <span class="badge badge-warning">Diversas</span>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-label">Média por País</div>
+                <div class="stat-number">64</div>
+                <span class="badge badge-info">64 regulações</span>
+            </div>
+        </div>
+        
+        <div class="content">
+            <section>
+                <h2>🏆 Top 20 Países</h2>
+                <div class="chart">
+                    <img src="charts/top_20_countries.png" alt="Top 20 Países">
+                </div>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>País</th>
+                            <th>Código</th>
+                            <th>Nº de Regulações</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                        <tr>
+                            <td><strong>1</strong></td>
+                            <td>Somalia</td>
+                            <td>SOM</td>
+                            <td><strong>216</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>2</strong></td>
+                            <td>South Sudan</td>
+                            <td>SSD</td>
+                            <td><strong>213</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>3</strong></td>
+                            <td>Bangladesh</td>
+                            <td>BGD</td>
+                            <td><strong>200</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>4</strong></td>
+                            <td>Sudan</td>
+                            <td>SDN</td>
+                            <td><strong>193</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>5</strong></td>
+                            <td>World</td>
+                            <td>WORLD</td>
+                            <td><strong>184</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>6</strong></td>
+                            <td>Myanmar</td>
+                            <td>MMR</td>
+                            <td><strong>183</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>7</strong></td>
+                            <td>Philippines</td>
+                            <td>PHL</td>
+                            <td><strong>180</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>8</strong></td>
+                            <td>Afghanistan</td>
+                            <td>AFG</td>
+                            <td><strong>179</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>9</strong></td>
+                            <td>Mozambique</td>
+                            <td>MOZ</td>
+                            <td><strong>170</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>10</strong></td>
+                            <td>Syrian Arab Republic</td>
+                            <td>SYR</td>
+                            <td><strong>168</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>11</strong></td>
+                            <td>Nigeria</td>
+                            <td>NGA</td>
+                            <td><strong>167</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>12</strong></td>
+                            <td>Ethiopia</td>
+                            <td>ETH</td>
+                            <td><strong>159</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>13</strong></td>
+                            <td>Colombia</td>
+                            <td>COL</td>
+                            <td><strong>159</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>14</strong></td>
+                            <td>Kenya</td>
+                            <td>KEN</td>
+                            <td><strong>158</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>15</strong></td>
+                            <td>Democratic Republic of the Congo</td>
+                            <td>COD</td>
+                            <td><strong>149</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>16</strong></td>
+                            <td>Haiti</td>
+                            <td>HTI</td>
+                            <td><strong>140</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>17</strong></td>
+                            <td>Chad</td>
+                            <td>TCD</td>
+                            <td><strong>138</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>18</strong></td>
+                            <td>Pakistan</td>
+                            <td>PAK</td>
+                            <td><strong>135</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>19</strong></td>
+                            <td>Niger</td>
+                            <td>NER</td>
+                            <td><strong>127</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>20</strong></td>
+                            <td>Viet Nam</td>
+                            <td>VNM</td>
+                            <td><strong>125</strong></td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </section>
+            
+            <section>
+                <h2>📅 Linha do Tempo</h2>
+                <div class="chart">
+                    <img src="charts/timeline_publications.png" alt="Linha do Tempo">
+                </div>
+                <div class="highlight">
+                    <strong>💡 Insight:</strong> O ano de 2019 apresentou o maior número de publicações de regulações, 
+                    com 3.886 datasets. Observa-se um crescimento significativo também em 2024 e 2025.
+                </div>
+            </section>
+            
+            <section>
+                <h2>🏢 Top Organizações</h2>
+                <div class="chart">
+                    <img src="charts/top_15_organizations.png" alt="Top Organizações">
+                </div>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Organização</th>
+                            <th>Nº de Datasets</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                        <tr>
+                            <td><strong>1</strong></td>
+                            <td>World Bank Group</td>
+                            <td><strong>2,374</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>2</strong></td>
+                            <td>WorldPop</td>
+                            <td><strong>1,565</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>3</strong></td>
+                            <td>United Nations Satellite Centre (UNOSAT)</td>
+                            <td><strong>1,428</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>4</strong></td>
+                            <td>AI and Data for Good at Meta</td>
+                            <td><strong>1,049</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>5</strong></td>
+                            <td>HDX</td>
+                            <td><strong>990</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>6</strong></td>
+                            <td>HDX Humanitarian API Data</td>
+                            <td><strong>865</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>7</strong></td>
+                            <td>World Health Organization</td>
+                            <td><strong>667</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>8</strong></td>
+                            <td>HeiGIT (Heidelberg Institute for Geoinformation Technology)</td>
+                            <td><strong>662</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>9</strong></td>
+                            <td>UNHCR - The UN Refugee Agency</td>
+                            <td><strong>560</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>10</strong></td>
+                            <td>Food and Agriculture Organization (FAO) of the United Nation...</td>
+                            <td><strong>472</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>11</strong></td>
+                            <td>Internal Displacement Monitoring Centre (IDMC)</td>
+                            <td><strong>420</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>12</strong></td>
+                            <td>WFP - World Food Programme</td>
+                            <td><strong>314</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>13</strong></td>
+                            <td>Who's On First</td>
+                            <td><strong>248</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>14</strong></td>
+                            <td>Kontur</td>
+                            <td><strong>248</strong></td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>15</strong></td>
+                            <td>Armed Conflict Location & Event Data Project (ACLED)</td>
+                            <td><strong>246</strong></td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </section>
+            
+            <section>
+                <h2>🏷️ Tags Mais Usadas</h2>
+                <div class="chart">
+                    <img src="charts/top_20_tags.png" alt="Top Tags">
+                </div>
+            </section>
+            
+            <section>
+                <h2>📜 Distribuição de Licenças</h2>
+                <div class="chart">
+                    <img src="charts/license_distribution.png" alt="Licenças">
+                </div>
+            </section>
+            
+            <section>
+                <h2>🌍 Comparação Regional</h2>
+                <div class="chart">
+                    <img src="charts/regional_comparison.png" alt="Comparação Regional">
+                </div>
+            </section>
+            
+            <section>
+                <h2>📊 Insights Principais</h2>
+                <div class="highlight">
+                    <h3>🔍 Destaques da Análise:</h3>
+                    <ul style="margin-top: 15px; line-height: 2;">
+                        <li><strong>Países em Crise:</strong> Somália, Sudão do Sul e Bangladesh lideram com mais regulações, 
+                        refletindo contextos humanitários complexos.</li>
+                        
+                        <li><strong>Organizações Globais:</strong> World Bank Group é a maior publicadora com 2.374 datasets, 
+                        seguida por WorldPop e UNOSAT.</li>
+                        
+                        <li><strong>Temas Principais:</strong> HXL, indicators e geodata são as tags mais frequentes, 
+                        indicando foco em dados estruturados e geoespaciais.</li>
+                        
+                        <li><strong>Saúde em Destaque:</strong> 2.397 regulações relacionadas a saúde foram identificadas, 
+                        refletindo a importância do tema globalmente.</li>
+                        
+                        <li><strong>Licenciamento Aberto:</strong> Creative Commons Attribution é a licença mais utilizada 
+                        (35% dos datasets), promovendo acesso livre aos dados.</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+        
+        <footer>
+            <p><strong>Dados extraídos de:</strong> Humanitarian Data Exchange (HDX)</p>
+            <p><strong>API:</strong> https://data.humdata.org/api/3/action/</p>
+            <p><strong>Total de arquivos CSV gerados:</strong> 253 (252 países + 1 consolidado)</p>
+            <p style="margin-top: 15px; opacity: 0.8;">
+                📄 Relatório gerado automaticamente | 🐍 Python + Pandas + Matplotlib
+            </p>
+        </footer>
+    </div>
+</body>
+</html>

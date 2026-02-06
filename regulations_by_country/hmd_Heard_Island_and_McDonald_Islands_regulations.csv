@@ -1,0 +1,36 @@
+country_code,country_name,dataset_id,dataset_name,title,description,organization,tags,created,modified,url,num_resources,license
+hmd,Heard Island and McDonald Islands,a63d2d3a-85ec-49a7-b5be-72d873a946dd,worldpop-population-counts-for-heard-island-and-mcdonald-islands,Heard Island and McDonald Islands - Population Counts,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+Bespoke methods used to produce datasets for specific individual countries are available through the <b>WorldPop Open Population Repository (WOPR)</b> link below. ",WorldPop,"baseline population, geodata",2019-05-27T12:50:18.424368,2025-08-26T15:28:53.621146,https://data.humdata.org/dataset/worldpop-population-counts-for-heard-island-and-mcdonald-islands,5,Other
+hmd,Heard Island and McDonald Islands,cc7cff1e-24e3-49ba-bdfe-8ee0e83c368e,idmc-idp-data-hmd,Heard Island and McDonald Islands - Internally displaced persons - IDPs,"Internally displaced persons are defined according to the 1998 Guiding Principles (http://www.internal-displacement.org/publications/1998/ocha-guiding-principles-on-internal-displacement) as people or groups of people who have been forced or obliged to flee or to leave their homes or places of habitual residence, in particular as a result of armed conflict, or to avoid the effects of armed conflict, situations of generalized violence, violations of human rights, or natural or human-made disaster",Internal Displacement Monitoring Centre (IDMC),"conflict-violence, displacement, hxl, internally displaced persons-idp",2022-05-30T23:34:13.784181,2023-09-19T06:03:15.315696,https://data.humdata.org/dataset/idmc-idp-data-hmd,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+hmd,Heard Island and McDonald Islands,c4cf1cd7-f323-4e7a-9fb3-2d3a417a41e1,idmc-event-data-for-hmd,Heard Island and McDonald Islands - Internal Displacements Updates (IDU) (event data),"**Resource has no data rows!** No conflict and disaster population movement (flows) data recorded for Heard Island and McDonald Islands in the last 180 days.  
+  
+The **IDU (Internal Displacement Updates) dataset**, provided by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), offers timely event data and provisional information on new internal displacements caused by conflicts and disasters. Representing the most recent available information over a 18",Internal Displacement Monitoring Centre (IDMC),"displacement, internally displaced persons-idp",2023-12-14T02:42:49.797381,2026-02-05T11:22:21.431099,https://data.humdata.org/dataset/idmc-event-data-for-hmd,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+hmd,Heard Island and McDonald Islands,4602ce77-aabb-486b-bcfe-9529b41adc57,hdx-hapi-hmd,HDX HAPI Data for Heard Island and McDonald Islands,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,"conflict-violence, indicators",2024-10-24T21:42:58.923771,2026-02-05T08:50:08.575330,https://data.humdata.org/dataset/hdx-hapi-hmd,2,Other
+hmd,Heard Island and McDonald Islands,784cd1a7-4cec-4855-b39c-8579522beced,hmd-ghsl,Heard Island and McDonald Islands: Copernicus Global Human Settlement Layer (GHSL),"Open and free data for assessing the human presence on the planet.  
+The Global Human Settlement Layer (GHSL) project produces global spatial information, evidence-based analytics, and knowledge describing the human presence on the planet. The GHSL relies on the design and implementation of spatial data processing technologies that allow automatic data analytics and information extraction from large amounts of heterogeneous geospatial data including global, fine-scale satellite image data strea",Copernicus,"facilities-infrastructure, populated places-settlements, population",2025-01-09T16:49:26.876663,2025-01-09T16:49:28.046730,https://data.humdata.org/dataset/hmd-ghsl,2,Creative Commons Attribution International (CC BY)
+hmd,Heard Island and McDonald Islands,4bbab22c-a1a2-4e7f-b13f-000a8fbc9674,heard-island-and-mcdonald-islands-acled-conflict-data,Heard Island and McDonald Islands - Conflict Events,"A weekly dataset providing the total number of reported political violence, civilian-targeting, and demonstration events in Heard Island and McDonald Islands. Note: These are aggregated data files organized by country-year and country-month. To access full event data, please [register](https://acleddata.com/register/) to use the [Data Export Tool](https://acleddata.com/data-export-tool/) and [API](https://acleddata.com/download/2833/) on the ACLED website.",Armed Conflict Location & Event Data Project (ACLED),conflict-violence,2022-02-09T02:17:56.127304,2026-02-04T17:30:09.776273,https://data.humdata.org/dataset/heard-island-and-mcdonald-islands-acled-conflict-data,3,Other
+hmd,Heard Island and McDonald Islands,891e6f72-d0b5-44b5-bd4c-5b177d157424,hdx-hapi-data-availability,HDX HAPI - Metadata: Data Availability,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+hmd,Heard Island and McDonald Islands,1eb58a97-90f9-488f-86a6-7a0e9b3f2f58,kontur-boundaries-heard-and-mcdonald-islands,Heard And McDonald Islands: Administrative Division with Aggregated Population,"Heard And McDonald Islands administrative division with aggregated population. Built from [Kontur Population: Global Population Density for 400m H3 Hexagons](https://data.humdata.org/dataset/kontur-population-dataset) on top of [OpenStreetMap](https://www.openstreetmap.org) administrative boundaries data. Enriched with HASC codes for regions taken from Wikidata.  
+Global version of boundaries dataset: [Kontur Boundaries: Global administrative division with aggregated population](https://data.hu",Kontur,"administrative boundaries-divisions, baseline population, geodata",2022-04-13T14:33:20.975489,2025-08-26T11:36:42.183930,https://data.humdata.org/dataset/kontur-boundaries-heard-and-mcdonald-islands,3,Open Database License (ODC-ODbL)

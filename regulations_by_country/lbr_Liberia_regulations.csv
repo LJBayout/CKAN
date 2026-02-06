@@ -1,0 +1,388 @@
+country_code,country_name,dataset_id,dataset_name,title,description,organization,tags,created,modified,url,num_resources,license
+lbr,Liberia,72b30387-411e-4f48-aad1-6ce7a00eb108,who-data-for-liberia,Liberia - Health Indicators,"This dataset contains data from WHO's [data portal](https://www.who.int/gho/en/) covering the following categories:  
+  
+Air pollution, Antimicrobial resistance (AMR), Assistive technology, Child mortality, Dementia diagnosis, treatment and care, Dementia policy and legislation, Environment and health, Foodborne Diseases Estimates, Global Dementia Observatory (GDO), Global Health Estimates: Life expectancy and leading causes of death and disability, Global Information System on Alcohol and Healt",World Health Organization,"disability, disease, environment, health, hxl, indicators, malaria, maternity, mental health, nutrition, vaccination-immunization, women",2024-06-27T12:40:21.642205,2025-02-07T17:29:59.664570,https://data.humdata.org/dataset/who-data-for-liberia,37,Other
+lbr,Liberia,4f1b7cff-8c79-41d1-aab6-43f90f1e7605,who-data-for-lbr,Liberia - Health Indicators,"This dataset contains data from WHO's [data portal](https://www.who.int/gho/en/) covering the following categories:  
+  
+Adolescent, Ageing, Air pollution, Assistive technology, Child, Child mortality, Cross-cutting, Dementia diagnosis, treatment and care, Environment and health, Food safety, Global Dementia Observatory (GDO), Global Health Estimates: Life expectancy and leading causes of death and disability, Global Information System on Alcohol and Health, Global Patient Safety Observatory, Gl",World Health Organization,"disability, disease, environment, health, hxl, indicators, malaria, maternity, mental health, nutrition, vaccination-immunization",2017-07-27T17:07:02.170727,2026-01-15T17:25:04.559905,https://data.humdata.org/dataset/who-data-for-lbr,36,Other
+lbr,Liberia,883ec40a-ecb1-4009-98c5-21510a216c00,world-bank-private-sector-indicators-for-liberia,Liberia - Private Sector,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-liberia) on HDX.
+
+Private markets drive economic growth, tapping initiative and investment to create productive jobs and raise incomes. Trade is also a driver of economic growth as it integrates developing countries into the world economy and generates benefits for their people.  Data on the private secto",World Bank Group,"economics, hxl, indicators",2019-11-19T18:31:58.075654,2026-01-27T19:55:47.537800,https://data.humdata.org/dataset/world-bank-private-sector-indicators-for-liberia,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,43fe61db-48d0-49cd-b279-f1bffd9addf0,worldpop-population-counts-for-liberia,Liberia - Population Counts,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+Bespoke methods used to produce datasets for specific individual countries are available through the <b>WorldPop Open Population Repository (WOPR)</b> link below. ",WorldPop,"baseline population, geodata",2017-07-20T09:03:14.447207,2025-08-26T12:48:00.937350,https://data.humdata.org/dataset/worldpop-population-counts-for-liberia,32,Other
+lbr,Liberia,3ecf9fe9-ea67-42bc-aafb-1c0ec8ab2da9,worldpop-pregnancies-for-liberia,Liberia - Pregnancies,"The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of pregnancies to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age, age-specific fertility rates, still births and abortions to map the estimated distributions of pregnancies for each 1x1km grid square across all low and middle income countries. Furt",WorldPop,"geodata, maternity",2019-05-27T12:55:32.025943,2025-08-26T12:28:13.242488,https://data.humdata.org/dataset/worldpop-pregnancies-for-liberia,2,Other
+lbr,Liberia,a5bc8ee6-e5c5-4cf0-b500-bf8bba2f5399,worldpop-births-for-liberia,Liberia - Births,"The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of live births to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age and age-specific fertility rates to map the estimated distributions of births for each 1x1km grid square across all low and middle income countries. Further details on the methods can",WorldPop,"births, geodata",2019-05-27T12:50:58.693087,2025-08-26T15:28:57.256350,https://data.humdata.org/dataset/worldpop-births-for-liberia,2,Other
+lbr,Liberia,2be99f8d-848e-456d-bc12-61446354708d,worldpop-population-density-for-liberia,Liberia - Population Density,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>
+Datasets are available to download in Geotiff and ASCII XYZ format at a <u>resolution of 30 arc-seconds (approximately 1km at the equator)</u>
+<br/> 
+
+-Unconstraine",WorldPop,"baseline population, geodata",2020-11-24T04:17:18.391599,2025-08-26T12:06:18.173011,https://data.humdata.org/dataset/worldpop-population-density-for-liberia,20,Other
+lbr,Liberia,2b67370f-802e-4b39-b28b-e16a8d52eb2d,worldpop-age-and-gender-structures-for-liberia,Liberia - Age and gender structures,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+
+A description of the modelling methods used for age and gender structures can be found in 
+<a href=""https://pophealthmetrics.biomedcentral.com/articles/10.1186/1478-7954-11-11"" target=""",WorldPop,"baseline population, demographics, geodata",2019-05-27T13:02:56.732693,2025-08-26T12:05:27.752808,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-for-liberia,180,Other
+lbr,Liberia,0d089fa0-3567-4b01-9c03-39d340ff34e3,ebola-cases-2014,Number of Ebola Cases and Deaths in Affected Countries,"Total number of probable, confirmed and suspected Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria, Senegal, Mali, Spain USA, UK and Italy according to [Ebola Data and Statistics](http://apps.who.int/ebola/ebola-situation-reports). 
+
+* The resources contain two references to Liberia: Liberia and Liberia 2. Liberia contain reported before May 9, 2015. **Liberia 2 refers to cases reported after May 9, 2015.**
+* The resources contain two references to Guinea: Guinea and Guinea 2.",HDX,"disease, epidemics-outbreaks, health",2014-09-04T21:24:40.916754,2025-03-10T23:39:08.979792,https://data.humdata.org/dataset/ebola-cases-2014,3,Other
+lbr,Liberia,9ba6845d-42fb-4954-b116-82fda76f0a60,world-bank-gender-indicators-for-liberia,Liberia - Gender,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-liberia) on HDX.
+
+Gender equality is a core development objective in its own right. It is also smart development policy and sound business practice. It is integral to economic growth, business growth and good development outcomes. Gender equality can boost productivity, enhance prospects for the next gene",World Bank Group,"gender, hxl, indicators",2019-11-19T18:32:25.912725,2026-01-27T19:56:05.035008,https://data.humdata.org/dataset/world-bank-gender-indicators-for-liberia,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,20f677ef-7f1e-4d75-ba91-91e43127640a,world-bank-public-sector-indicators-for-liberia,Liberia - Public Sector,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-liberia) on HDX.
+
+Effective governments improve people's standard of living by ensuring access to essential services –  health, education, water and sanitation, electricity, transport – and the opportunity to live and work in peace and security. Data here includes World Bank staff assessments of country p",World Bank Group,"economics, hxl, indicators",2019-11-19T18:32:04.214567,2026-01-27T19:55:51.794056,https://data.humdata.org/dataset/world-bank-public-sector-indicators-for-liberia,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,e02b1d12-0465-4d43-8e5b-aeb30dd36e1f,dhs-data-for-liberia,Liberia - National Demographic and Health Data,"Contains data from the [DHS data portal](https://api.dhsprogram.com/). There is also a dataset containing [Liberia - Subnational Demographic and Health Data](https://data.humdata.org/dataset/dhs-subnational-data-for-liberia) on HDX.
+
+The DHS Program Application Programming Interface (API) provides software developers access to aggregated indicator data from The Demographic and Health Surveys (DHS) Program. The API can be used to create various applications to help analyze, visualize, explore and",The DHS Program,"demographics, health, hxl",2019-08-08T11:55:36.464129,2026-01-20T15:22:05.320725,https://data.humdata.org/dataset/dhs-data-for-liberia,47,Other
+lbr,Liberia,bdb4da5f-fa59-4586-a4fd-fd607df75d9d,bed-capacity,Number of existing beds in EVD treatment units,"Total number of existing beds in EVD treatment units. Extracted from [WHO: Ebola Response Roadmap Situation Reports](http://www.who.int/csr/disease/ebola/situation-reports/en/), the latest of which was on [31 December 2014](http://apps.who.int/ebolaweb/sitreps/20141231/20141231.pdf). ",HDX,"disease, epidemics-outbreaks, health",2014-10-28T18:00:27.013723,2025-03-10T23:37:54.916952,https://data.humdata.org/dataset/bed-capacity,2,Other
+lbr,Liberia,5ffb79be-a48e-4d68-a345-3617745fa1c4,number-of-health-care-workers-deaths-by-edv,Number of ebola health-care worker deaths,"Cumulative number of health-care workers that died from Ebola infection. Extracted from [WHO: Ebola Response Roadmap Situation Reports](http://apps.who.int/ebola/ebola-situation-reports), the latest of which was on [4 November 2015](http://apps.who.int/ebola/current-situation/ebola-situation-report-4-november-2015).",HDX,"disease, epidemics-outbreaks, health",2014-10-30T22:26:42.892427,2025-03-10T23:38:05.991369,https://data.humdata.org/dataset/number-of-health-care-workers-deaths-by-edv,2,Other
+lbr,Liberia,2f564400-943b-4c46-9c65-a447355c8587,number-of-health-care-workers-infected-with-edv,Number of health-care workers infected with Ebola,"Cumulative number of health-care workers infected with Ebola. Extracted from [WHO: Ebola Response Roadmap Situation Reports](http://apps.who.int/ebola/ebola-situation-reports), the last of which was on [4 November 2015](http://apps.who.int/ebola/current-situation/ebola-situation-report-4-november-2015).",HDX,"disease, epidemics-outbreaks, health",2014-10-28T17:43:08.565490,2025-03-10T23:37:26.751184,https://data.humdata.org/dataset/number-of-health-care-workers-infected-with-edv,2,Other
+lbr,Liberia,065e8f83-298e-4a76-8bf1-d3b0ff595b2a,dhs-subnational-data-for-liberia,Liberia - Subnational Demographic and Health Data,"Contains data from the [DHS data portal](https://api.dhsprogram.com/). There is also a dataset containing [Liberia - National Demographic and Health Data](https://data.humdata.org/dataset/dhs-data-for-liberia) on HDX.
+
+The DHS Program Application Programming Interface (API) provides software developers access to aggregated indicator data from The Demographic and Health Surveys (DHS) Program. The API can be used to create various applications to help analyze, visualize, explore and disseminate da",The DHS Program,"demographics, health, hxl",2020-01-27T18:06:04.212672,2026-01-20T15:25:02.233186,https://data.humdata.org/dataset/dhs-subnational-data-for-liberia,45,Other
+lbr,Liberia,5f2852f3-1335-40f6-98c6-86c6897f3b53,ebola-geonode,[Archived] Ebola GeoNode,"EbolaGeonode was a partnership platform for sharing geospatial data, analysis and maps related to the Ebola emergency response. The platform was intended to minimize the time that GIS analysts spend locating up-to-date data. Users were able to make maps on the fly, view metadata, and access the reports behind GIS layers. Curators worked to ensure that the layers were recent, clean, useful, and legally and technically open.",HDX,"disease, geodata, health",2014-11-19T22:12:41.710258,2025-03-10T23:37:15.466157,https://data.humdata.org/dataset/ebola-geonode,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,2557f713-e8af-4ae8-9baf-8af5b9c28e8c,facebook-business-activity-trends-during-covid19,Facebook Business Activity Trends during COVID19,"Business Activity Trends During COVID-19 uses the rate that businesses post on Facebook compared to pre-crisis levels to measure how crisis events are affecting different economic sectors each day.
+
+Learn more details here: https://dataforgood.facebook.com/dfg/tools/business-activity-trends
+and 
+https://dataforgood.facebook.com/dfg/resources/business-activity-trends-methodology-paper",AI and Data for Good at Meta,"covid-19, economics",2023-05-15T20:30:27.885112,2025-11-19T10:30:26.106524,https://data.humdata.org/dataset/facebook-business-activity-trends-during-covid19,1,Creative Commons Attribution International (CC BY)
+lbr,Liberia,e56d4ac6-e0bf-4262-a556-e567c1186660,idmc-idp-data-lbr,Liberia - Internal Displacements (New Displacements) – IDPs,"The [Global Internal Displacement Database (GIDD)](http://www.internal-displacement.org/database/displacement-data), maintained by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), provides comprehensive, validated annual estimates of internal displacement worldwide. It defines internally displaced persons (IDPs) in line with the [1998 Guiding Principles](https://www.internal-displacement.org/internal-displacement/guiding-principles-on-internal-displac",Internal Displacement Monitoring Centre (IDMC),"conflict-violence, displacement, hxl, internally displaced persons-idp, natural disasters",2017-09-04T10:07:54.949584,2025-07-21T07:50:53.020236,https://data.humdata.org/dataset/idmc-idp-data-lbr,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,955ea34e-1055-4911-98c5-8a76f4092e15,idmc-event-data-for-lbr,Liberia - Internal Displacements Updates (IDU) (event data),"**Resource has no data rows!** No conflict and disaster population movement (flows) data recorded for Liberia in the last 180 days.  
+  
+The **IDU (Internal Displacement Updates) dataset**, provided by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), offers timely event data and provisional information on new internal displacements caused by conflicts and disasters. Representing the most recent available information over a 180-day time period, the IDU",Internal Displacement Monitoring Centre (IDMC),"displacement, internally displaced persons-idp",2023-12-14T02:37:21.436896,2026-02-05T11:22:29.768710,https://data.humdata.org/dataset/idmc-event-data-for-lbr,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,e480f5fd-d029-4708-9cbd-a16dba4b4194,grid3-lbr-settlement-extents-v3-0,GRID3 LBR - Settlement Extents v3.0,"The GRID3 LBR - Settlement Extents v3.0 consists of a geographic representation of settlements in Liberia, in two forms:
+(1) settlement polygons, and 
+(2) spatial points depicting the centroids of settled grid cells at 3-arc seconds (or ~100 meters) contained within settlement polygons. 
+
+Both layers include attributes as described in the codebooks. 
+
+The current version supersedes GRID3 Liberia Settlement Extents, Version 02; the following changes were made:
+(1) Development of a new meth",GRID3,"geodata, populated places-settlements",2024-11-25T16:20:27.869646,2025-04-15T17:12:11.780554,https://data.humdata.org/dataset/grid3-lbr-settlement-extents-v3-0,3,Creative Commons Attribution Share-Alike (CC BY-SA)
+lbr,Liberia,bfd98db8-c3c6-42e0-911c-1e10cde6fa46,gar15-global-exposure-dataset-for-liberia,GAR15 Global Exposure Dataset for Liberia,"The GAR15 global exposure database is based on a top-down approach where statistical information including socio-economic, building type, and capital stock at a national level are transposed onto the grids of 5x5 or 1x1 using geographic distribution of population data and gross domestic product (GDP) as proxies.",United Nations Office for Disaster Risk Reduction (UNDRR),"disaster risk reduction-drr, geodata, hazards and risk",2016-01-14T10:57:29.907571,2023-05-16T04:19:32.676556,https://data.humdata.org/dataset/gar15-global-exposure-dataset-for-liberia,1,Other
+lbr,Liberia,e4f548e4-cc19-4fef-a369-3398f477dadf,unesco-data-for-liberia,Liberia - Education Indicators,"Education indicators for Liberia.
+
+Contains data from the UNESCO Institute for Statistics [bulk data service](http://data.uis.unesco.org) covering the following categories: SDG 4 Global and Thematic (made 2025 February), Other Policy Relevant Indicators (made 2025 February), Demographic and Socio-economic (made 2025 February)",UNESCO,"demographics, education, hxl, indicators, socioeconomics, sustainable development, sustainable development goals-sdg",2019-09-21T08:22:23.452132,2025-05-09T04:36:08.485331,https://data.humdata.org/dataset/unesco-data-for-liberia,9,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,e52dc8e3-8813-447c-bc34-0c67cdd8a041,afdb-country-policy-and-institutional-assessment-2013,"AfDB Country Policy and Institutional Assessment, 2013","AfDB Country Policy and Institutional Assessment, 2013
+",African Development Bank Group,africa,2016-11-08T18:34:49.655064,2021-09-22T14:02:14.911833,https://data.humdata.org/dataset/afdb-country-policy-and-institutional-assessment-2013,1,Creative Commons Attribution International (CC BY)
+lbr,Liberia,dc9f2ca4-8b62-4747-89b1-db426ce617a0,climate-change-opinion-survey,Climate Change Opinion Survey,"In partnership with Yale, Meta launched a climate change opinion survey that explores public climate change knowledge, attitudes, policy preferences, and behaviors. 2023 aggregated survey responses now available.
+
+ The 2022 survey includes respondents from nearly 200 countries and territories. We are sharing country level data from this survey, providing policymakers, research institutions, and nonprofits with an international view of public climate change opinion.
+
+For more information plea",AI and Data for Good at Meta,"climate-weather, environment",2021-06-24T19:32:44.994175,2025-11-19T10:30:08.097998,https://data.humdata.org/dataset/climate-change-opinion-survey,6,Public Domain / No restrictions (CC0)
+lbr,Liberia,42b16840-3a56-4a20-9314-7aa171f1136c,global-mpi,Global Multidimensional Poverty Index,"The global Multidimensional Poverty Index provides the only comprehensive measure available for non-income poverty, which has become a critical underpinning of the SDGs. The global Multidimensional Poverty Index (MPI) measures multidimensional poverty in over 100 developing countries, using internationally comparable datasets and is updated annually. The measure captures the acute deprivations that each person faces at the same time using information from 10 indicators, which are grouped into th",Oxford Poverty & Human Development Initiative,"development, education, health, hxl, indicators, mortality, nutrition, poverty, socioeconomics, sustainable development goals-sdg, water sanitation and hygiene-wash",2024-11-05T12:48:36.172250,2025-11-13T19:36:00.119882,https://data.humdata.org/dataset/global-mpi,5,Public Domain / No restrictions (CC0)
+lbr,Liberia,e3772480-a22f-4c38-ae4a-8f78c5e37285,hdro-data-for-liberia,Liberia - Human Development Indicators,"The aim of the Human Development Report is to stimulate global, regional and national policy-relevant discussions on issues pertinent to human development. Accordingly, the data in the Report require the highest standards of data quality, consistency, international comparability and transparency. The Human Development Report Office (HDRO) fully subscribes to the Principles governing international statistical activities.
+
+The HDI was created to emphasize that people and their capabilities should ",UNDP Human Development Reports Office (HDRO),"demographics, development, education, gender, health, indicators, socioeconomics",2020-04-29T10:37:49.549290,2026-01-01T10:59:26.365841,https://data.humdata.org/dataset/hdro-data-for-liberia,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,df7c04c9-d8f9-43aa-a64e-2435018f1b52,unhabitat-lr-indicators,"Liberia - Demographic, Health, Education and Transport indicators","The urban indicators data available here are analyzed, compiled and published by UN-Habitat’s Global Urban Observatory which supports governments, local authorities and civil society organizations to develop urban indicators, data and statistics. Urban statistics are collected through household surveys and censuses conducted by national statistics authorities. Global Urban Observatory team analyses and compiles urban indicators statistics from surveys and censuses.  Additionally, Local urban obs","United Nations Human Settlements Programmes, Data and Analytics Section","baseline population, education, health, hxl, indicators, transportation",2018-09-28T13:06:22.629021,2024-03-28T14:29:54.146134,https://data.humdata.org/dataset/unhabitat-lr-indicators,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,5bdd79ef-5d49-425a-81c3-e64fd10bbeb8,world-bank-trade-indicators-for-liberia,Liberia - Trade,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-liberia) on HDX.
+
+Trade is a key means to fight poverty and achieve the Millennium Development Goals, specifically by improving developing country access to markets, and supporting a rules based, predictable trading system. In cooperation with other international development partners, the World Bank launc",World Bank Group,"hxl, indicators, trade",2019-11-19T18:32:53.911987,2026-01-27T19:56:18.768862,https://data.humdata.org/dataset/world-bank-trade-indicators-for-liberia,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,0cf15aa6-a9ef-4906-8d6e-7c40cdcfe15d,world-bank-poverty-indicators-for-liberia,Liberia - Poverty,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-liberia) on HDX.
+
+For countries with an active poverty monitoring program, the World Bank—in collaboration with national institutions, other development agencies, and civil society—regularly conducts analytical work to assess the extent and causes of poverty and inequality, examine the impact of growth an",World Bank Group,"hxl, indicators, poverty",2019-11-19T18:31:49.086485,2026-01-27T19:55:43.255626,https://data.humdata.org/dataset/world-bank-poverty-indicators-for-liberia,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,4a6d29ff-51b4-42d4-b129-b6b5d2897b47,world-bank-economy-and-growth-indicators-for-liberia,Liberia - Economy and Growth,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-liberia) on HDX.
+
+Economic growth is central to economic development. When national income grows, real people benefit. While there is no known formula for stimulating economic growth, data can help policy-makers better understand their countries' economic situations and guide any work toward improvement. ",World Bank Group,"economics, hxl, indicators",2019-11-19T18:30:16.022246,2026-01-27T19:54:33.497061,https://data.humdata.org/dataset/world-bank-economy-and-growth-indicators-for-liberia,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,ec58e1bf-a2f7-4b79-8394-0724df4d2909,lbr-ghsl,Liberia: Copernicus Global Human Settlement Layer (GHSL),"Open and free data for assessing the human presence on the planet.  
+The Global Human Settlement Layer (GHSL) project produces global spatial information, evidence-based analytics, and knowledge describing the human presence on the planet. The GHSL relies on the design and implementation of spatial data processing technologies that allow automatic data analytics and information extraction from large amounts of heterogeneous geospatial data including global, fine-scale satellite image data strea",Copernicus,"facilities-infrastructure, populated places-settlements, population",2025-01-09T17:04:50.651277,2025-01-09T17:04:52.337880,https://data.humdata.org/dataset/lbr-ghsl,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,48168666-f8fc-48b6-8584-aed9e1ba7af6,who-historical-data-for-lbr,Liberia - Historical Health Indicators,This dataset contains historical data from WHO's [data portal](https://www.who.int/gho/en/).,World Health Organization,"hxl, indicators",2024-06-26T00:18:14.205235,2025-02-07T17:25:36.216368,https://data.humdata.org/dataset/who-historical-data-for-lbr,1,Other
+lbr,Liberia,ba4ad052-2675-46c7-bc10-4b50a9a3c723,liberia-acled-conflict-data,Liberia - Conflict Events,"A weekly dataset providing the total number of reported political violence, civilian-targeting, and demonstration events in Liberia. Note: These are aggregated data files organized by country-year and country-month. To access full event data, please [register](https://acleddata.com/register/) to use the [Data Export Tool](https://acleddata.com/data-export-tool/) and [API](https://acleddata.com/download/2833/) on the ACLED website.",Armed Conflict Location & Event Data Project (ACLED),conflict-violence,2021-12-15T01:05:22.298122,2026-02-04T17:32:14.201796,https://data.humdata.org/dataset/liberia-acled-conflict-data,3,Other
+lbr,Liberia,dc678459-35d2-4254-9e5a-18848e4dd348,liberia-mpi,Liberia Multidimensional Poverty Index,"The global Multidimensional Poverty Index provides the only comprehensive measure available for non-income poverty, which has become a critical underpinning of the SDGs. The global Multidimensional Poverty Index (MPI) measures multidimensional poverty in over 100 developing countries, using internationally comparable datasets and is updated annually. The measure captures the acute deprivations that each person faces at the same time using information from 10 indicators, which are grouped into th",Oxford Poverty & Human Development Initiative,"development, education, health, hxl, indicators, mortality, nutrition, poverty, socioeconomics, sustainable development goals-sdg, water sanitation and hygiene-wash",2020-09-10T11:36:16.105326,2025-11-13T19:36:51.793130,https://data.humdata.org/dataset/liberia-mpi,2,Public Domain / No restrictions (CC0)
+lbr,Liberia,27023de3-6a62-4480-b69d-5f59cce8e836,faostat-food-prices-for-liberia,Liberia - Food Prices,"Food Prices for Liberia.
+
+Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json) covering the following categories: Consumer Price Indices, Deflators, Exchange rates",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators",2020-05-04T08:57:59.960660,2026-02-02T12:07:41.309280,https://data.humdata.org/dataset/faostat-food-prices-for-liberia,4,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,4f15091b-5d60-4eee-a9bf-53fa7ef0b597,hdx-hapi-lbr,HDX HAPI Data for Liberia,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,"baseline population, climate-weather, conflict-violence, economics, education, food security, funding, hazards and risk, health, indicators, markets, poverty, refugees, returnees",2024-10-24T21:45:45.848897,2026-02-05T08:50:34.663321,https://data.humdata.org/dataset/hdx-hapi-lbr,11,Other
+lbr,Liberia,4504b20c-734b-4bc3-ba17-eb03a04d6377,liberia-railways,Liberia - Railways,"Railway network of Liberia
+
+This dataset was extracted by UNMIL GIS Unit from NIMA Vmap L1 railrd feature class. The attributes indicate the name, statut and description of the line.
+",OCHA Liberia (inactive),"facilities-infrastructure, geodata, transportation",2015-09-01T02:14:33.710339,2025-02-24T18:52:03.664784,https://data.humdata.org/dataset/liberia-railways,1,Other
+lbr,Liberia,a12a6340-fda2-495e-b72c-d5c35a2f7e20,unhcr-lbr-sens-2013,Liberia - Standardized Expanded Nutrition Survey - 2013,"The UNHCR Standardized Expanded Nutrition Surveys (SENS) provide regular nutrition data that play a key role in delivering effective and timely interventions to ensure good nutritional outcomes among populations affected by forced displacement. This survey took place  in the four Ivorian refugee camps (Bahn, PTP, Solo, and Little Wlebo) in Nimba, Grand Gedeh and Maryland Counties along the border with Cote d'Ivoire from November to December 2013. UNHCR and the World Food Programme (WFP) organize",UNHCR - The UN Refugee Agency,"development, disease, food security, health, malnutrition, nutrition, water sanitation and hygiene-wash",2021-07-04T01:24:20.668138,2026-02-05T14:35:12.276751,https://data.humdata.org/dataset/unhcr-lbr-sens-2013,2,Other
+lbr,Liberia,f920b412-6f72-490e-baa8-44a3cf39e0ad,unhcr-lbr-sens-2012,Liberia - Standardized Expanded Nutrition Survey - 2012,"The UNHCR Standardized Expanded Nutrition Surveys (SENS) provide regular nutrition data that play a key role in delivering effective and timely interventions to ensure good nutritional outcomes among populations affected by forced displacement. This survey was conducted in October 2012 in Liberia in three counties (Maryland, Grand Gedeh, and Nimba) and in five refugee camp (Little Wlebo in Maryland; Solo, PTP, and Dougee in Grand Gedeh; and in Bahn camp in Nimba) hosting refugees from Côte d'Ivo",UNHCR - The UN Refugee Agency,"health, malnutrition, nutrition",2021-07-04T01:24:21.433958,2026-02-05T14:35:17.251461,https://data.humdata.org/dataset/unhcr-lbr-sens-2012,2,Other
+lbr,Liberia,4ad16374-602f-42fa-903c-6054e9ba28a2,unhcr-lbr-sens-2015,Liberia - Standardized Expanded Nutrition Survey - 2015,"The UNHCR Standardized Expanded Nutrition Surveys (SENS) provide regular nutrition data that plays a key role in delivering effective and timely interventions to ensure good nutritional outcomes among populations affected by forced displacement. This survey was conducted in Bahn, PTP and Little Wlebo camps, which are located in Maryland, Grand Gedeh and Nimba counties lying along the border of Liberia and Côte d'Ivoire. The three camps were hosting close to 29,000 Ivorian refugees including appr",UNHCR - The UN Refugee Agency,"development, disease, food security, health, malnutrition, nutrition, water sanitation and hygiene-wash",2021-07-04T01:24:19.885924,2026-02-05T14:35:07.397245,https://data.humdata.org/dataset/unhcr-lbr-sens-2015,2,Other
+lbr,Liberia,76f2a2ea-ba50-40f5-b79c-db95d668b843,relative-wealth-index,Relative Wealth Index,"The Relative Wealth Index predicts the relative standard of living within countries using de-identified connectivity data, satellite imagery and other nontraditional data sources. The data is provided for 93 low and middle-income countries at 2.4km resolution.  Please cite / attribute any use of this dataset using the following: 
+Microestimates of wealth for all low- and middle-income countries
+Guanghua Chi, Han Fang, Sourav Chatterjee, Joshua E. Blumenstock
+Proceedings of the National Academ",AI and Data for Good at Meta,"economics, poverty, socioeconomics",2021-04-08T16:55:20.067275,2025-11-26T15:55:15.675313,https://data.humdata.org/dataset/relative-wealth-index,112,Other
+lbr,Liberia,27e3d1c6-c57a-4159-85a4-adb6b7aca6b9,cod-ps-global,OCHA Global Subnational Population Statistics,"Latest COD population statistics compiled at the admin level. The CSV files contain subnational p-codes, their corresponding administrative names, source organization, and reference dates where available. These are constructed from individual country level population files, which can be found using [this search](https://data.humdata.org/dataset/?dataseries_name=COD+-+Subnational+Population+Statistics) on HDX.",HDX,"baseline population, gender and age disaggregated data-gadd, hxl",2024-11-07T17:07:08.144858,2026-02-05T10:57:42.638159,https://data.humdata.org/dataset/cod-ps-global,5,Creative Commons Attribution International (CC BY)
+lbr,Liberia,891e6f72-d0b5-44b5-bd4c-5b177d157424,hdx-hapi-data-availability,HDX HAPI - Metadata: Data Availability,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,e9942071-bf80-4216-9175-044720b82e6f,fao-diem-monitoring-system-household-surveys-aggregated-data,FAO Data in Emergencies Monitoring System (DIEM),"The Food and Agriculture Organization of the United Nations (FAO) has developed a monitoring system in 26 food crisis countries to better understand the impacts of various shocks on agricultural livelihoods, food security and local value chains.  
+The Monitoring System consists of primary data collected from households on a periodic basis (more or less every four months, depending on seasonality). Data are collected through Computer-Assisted Telephone Interviews (CATI) and in-person surveys whe",Food and Agriculture Organization (FAO) of the United Nations,"agriculture-livestock, complex emergency-conflict-security, food security, livelihoods",2022-04-19T13:13:28.284549,2026-02-06T02:02:31.941679,https://data.humdata.org/dataset/fao-diem-monitoring-system-household-surveys-aggregated-data,4,Other
+lbr,Liberia,9b2e1d5b-0d0b-49a7-9668-c8f5e2ee9081,hdx-hapi-population,HDX HAPI - Geography & Infrastructure: Baseline Population,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+
+Warnings typically i",HDX Humanitarian API Data,"baseline population, gender and age disaggregated data-gadd, hxl",2024-10-24T21:32:52.767230,2026-02-05T10:57:44.847090,https://data.humdata.org/dataset/hdx-hapi-population,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,8bd3d109-d33d-4349-90c4-464c9d7ccb66,future-of-business-survey-aggregated-data,Small Business Surveys - Aggregated Data,"More than 200 million businesses use Facebook globally. The goal of our Small Business Surveys has been to learn about the unique perspectives, challenges and opportunities of small and medium-sized businesses (SMBs). Through 2022, the Future of Business Survey and the Global State of Small Business (GSoSB) Survey were conducted in partnership with the World Bank and Organisation for Economic Cooperation and Development.
+
+
+Aggregated country level data for each survey wave is available to the",AI and Data for Good at Meta,"covid-19, economics, gender, trade, water sanitation and hygiene-wash",2019-03-19T12:02:06.426498,2025-11-19T10:29:31.325980,https://data.humdata.org/dataset/future-of-business-survey-aggregated-data,36,Creative Commons Attribution International (CC BY)
+lbr,Liberia,856c326d-748c-43c2-89e4-8b25098a7340,hdx-hapi-national-risk,HDX HAPI - Coordination & Context: National Risk,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,hazards and risk,2024-10-24T21:27:58.820492,2026-02-05T08:39:53.216157,https://data.humdata.org/dataset/hdx-hapi-national-risk,1,Creative Commons Attribution International (CC BY)
+lbr,Liberia,5308e99f-5e32-4bdf-a1ff-7b140326293d,hdx-hapi-poverty-rate,"HDX HAPI - Food Security, Nutrition & Poverty: Poverty Rate","This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,"education, health, hxl, indicators, poverty",2024-10-24T21:32:56.963830,2025-11-13T19:36:04.715230,https://data.humdata.org/dataset/hdx-hapi-poverty-rate,1,Public Domain / No restrictions (CC0)
+lbr,Liberia,1dcb8557-2586-4834-bc53-920cf029507e,whosonfirst-data-admin-lbr,Liberia: WOF Administrative Subdivisions and Human Settlements,"This dataset contains administrative polygons grouped by country (admin-0) with the following subdivisions according to Who's On First placetypes:  
+- macroregion (admin-1 including region)  
+- region (admin-2 including state, province, department, governorate)  
+- macrocounty (admin-3 including arrondissement)  
+- county (admin-4 including prefecture, sub-prefecture, regency, canton, commune)  
+- localadmin (admin-5 including municipality, local government area, unitary authority, commune, subu",Who's On First,"administrative boundaries-divisions, geodata, populated places-settlements, population",2024-04-12T13:53:57.243530,2025-10-01T14:08:36.092295,https://data.humdata.org/dataset/whosonfirst-data-admin-lbr,1,Creative Commons Attribution International (CC BY)
+lbr,Liberia,c8cef888-53dd-48dc-ad51-ef30428b0f44,wpdx_lbr,Water Point Data Exchange (LBR),"WPdx is a platform to compile crowdsourced data focused on rural water points (wells, springs, tapstands) with contributions from governments, NGOs, and researchers. Shared data is cleaned and harmonized using the [WPdx Data Standard](https://www.waterpointdata.org/share-data)  to create a robust analysis-ready dataset. There are [two primary datasets](https://www.waterpointdata.org/access-data) available from WPdx. The first is WPdx-Basic, which includes all records shared with the platform. Th",Water Point Data Exchange,"geodata, hxl, water sanitation and hygiene-wash",2023-08-02T09:49:06.217413,2025-12-14T00:10:48.179533,https://data.humdata.org/dataset/wpdx_lbr,2,Creative Commons Attribution Share-Alike
+lbr,Liberia,24524afd-b934-4d55-8bc1-f35b0e47fcdc,liberia-level-1-exposure-data,Liberia: Level 1 Exposure Data,"This data was developed as part of the Modelling Exposure Through Earth
+Observation Routines (METEOR) project and is a Level 1, or a global-quality
+exposure data set. Minimal country-specific data was collected. The data is
+intended for CAT modeling and loss estimation. Repurposing this data for any
+reason other than assessing risk is not recommended. The data presents the
+estimated number of buildings, building area, and rebuilding value at a
+15-arcsecond grid resolution (approximately 50",Global Earthquake Model Foundation,"disaster risk reduction-drr, hazards and risk",2021-04-02T10:09:55.561597,2025-04-10T14:37:51.033340,https://data.humdata.org/dataset/liberia-level-1-exposure-data,1,Other
+lbr,Liberia,cc654a01-aa51-441f-bc33-41e40fdee660,world-bank-science-and-technology-indicators-for-liberia,Liberia - Science and Technology,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-liberia) on HDX.
+
+Technological innovation, often fueled by governments, drives industrial growth and helps raise living standards. Data here aims to shed light on countries technology base: research and development, scientific and technical journal articles, high-technology exports, royalty and license f",World Bank Group,"economics, hxl, indicators",2019-11-19T18:32:08.004545,2026-01-27T19:55:53.659978,https://data.humdata.org/dataset/world-bank-science-and-technology-indicators-for-liberia,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,34bd8e77-3784-4190-b82e-144d17ab8f0e,world-bank-energy-and-mining-indicators-for-liberia,Liberia - Energy and Mining,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-liberia) on HDX.
+
+The world economy needs ever-increasing amounts of energy to sustain economic growth, raise living standards, and reduce poverty. But today's trends in energy use are not sustainable. As the world's population grows and economies become more industrialized, nonrenewable energy sources wi",World Bank Group,"development, energy, hxl, indicators",2019-11-19T18:31:00.119139,2026-01-27T19:54:52.776694,https://data.humdata.org/dataset/world-bank-energy-and-mining-indicators-for-liberia,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,61c4f1ca-fcf4-4b42-8ad0-24c102d06cdf,liberia-accessibility-indicators,Liberia - Accessibility Indicators,"This dataset provides insights into spatial accessibility to healthcare and
+education services across Liberia. It has been created using free and
+open tools such as [openrouteservice](https://openrouteservice.org/) and open
+data sources, primarily [OpenStreetMap](https://www.openstreetmap.org/) (OSM).
+
+
+To assess accessibility to education and healthcare, we use travel-time 
+isochrones—polygons representing areas reachable within a given time or distance by 
+car. We overlay these isochrones with",HeiGIT (Heidelberg Institute for Geoinformation Technology),"education, health facilities, transportation",2025-12-19T22:02:45.879568,2026-01-04T22:12:46.919316,https://data.humdata.org/dataset/liberia-accessibility-indicators,9,Creative Commons Attribution Share-Alike (CC BY-SA)
+lbr,Liberia,31e5e358-284a-4f21-9af7-03c755eee555,cod-ps-lbr,Liberia - Subnational Population Statistics,"The excel file represents the population statisics of Liberia (Projection 2020).
+
+REFERENCE YEAR:  2020
+
+These tables are suitable for database or GIS linkage to the [Liberia - Subnational Administrative Boundaries]().https://data.humdata.org/dataset/cod-ab-lbr
+
+VERSION HISTORY
+18 March 2020
+2020 projections update
+
+7 November 2019
+ITOS gazetteer added
+
+18 July 2019
+2019 projection updates
+CSV file uploads
+
+5 April 2018
+Initial upload
+",OCHA West and Central Africa (ROWCA),"baseline population, gazetteer, gender and age disaggregated data-gadd",2018-04-05T10:22:01.813340,2025-07-22T20:39:25.026902,https://data.humdata.org/dataset/cod-ps-lbr,5,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,d61ca512-ebd4-467a-b88d-c8086cf9b2b4,faostat-food-security-indicators-for-liberia,Liberia - Food Security and Nutrition Indicators,"Food Security and Nutrition Indicators for Liberia.
+
+Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json).",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators, nutrition",2019-03-10T11:06:21.766523,2026-02-02T12:07:47.155278,https://data.humdata.org/dataset/faostat-food-security-indicators-for-liberia,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,e9988552-74e4-4ff4-943f-c782ac8bca87,social-connectedness-index,Facebook Social Connectedness Index,"We use an anonymized snapshot of all active Facebook users and their friendship networks to measure the intensity of connectedness between locations. The Social Connectedness Index (SCI) quantifies the relative probability that two individuals from different geographies are Facebook friends, providing a large-scale measure of social ties across regions.
+
+This release updates the SCI with substantially expanded global coverage and finer geographic resolution, including new subnational units acr",AI and Data for Good at Meta,social media data,2020-06-02T14:34:04.892167,2026-02-05T17:26:52.973747,https://data.humdata.org/dataset/social-connectedness-index,10,Public Domain / No restrictions (CC0)
+lbr,Liberia,b20cd345-93fb-43bd-9c6e-7bc7d87b63eb,west-and-central-africa-administrative-boundaries-levels,West and Central Africa - Administrative boundaries levels 0 - 2 and Settlements,"West and Central Africa Administrative boundaries, administrative level 0 to 2. Notice: The boundaries and names shown and the designations used on these shapefiles do not imply official endorsement or acceptance by the United Nations.
+West and Central Africa settlements with administrative capitals",OCHA West and Central Africa (ROWCA),"africa, central africa, geodata, populated places-settlements, west africa",2017-09-26T12:53:39.581307,2025-05-05T11:09:54.170464,https://data.humdata.org/dataset/west-and-central-africa-administrative-boundaries-levels,8,Creative Commons Attribution International (CC BY)
+lbr,Liberia,b138131c-52d0-48c0-8351-ee1c21cadf34,cross-gender-ties,Cross Gender Ties,"Data from the paper ""Cross-Gender Social Ties Around the World"", which is available [here](https://drew-johnston.com/files/cross_gender_ties/Cross-Gender_Social_Ties_Around_the_World.pdf). ",AI and Data for Good at Meta,"economics, gender, men, social media data, socioeconomics, women",2025-01-22T15:26:20.362720,2026-02-04T14:02:38.332501,https://data.humdata.org/dataset/cross-gender-ties,12,Creative Commons Attribution International (CC BY)
+lbr,Liberia,eb1ba830-9464-43c8-9370-28cee0c99f5d,health-facilities-in-sub-saharan-africa,Health Facilities in Sub-Saharan Africa,"This master list of health facilities was developed from a variety of government and non-government sources from 50 countries in sub-Saharan Africa. It uses multiple geocoding methods to provide a comprehensive spatial inventory of 98 745 public health facilities. Each data record represents a health facility and has 8 descriptive variables – Location identifiers including: country, first level administrative division, latitude, longitude and LL source (source of the coordinates). Coordinates ar",HDX,"facilities-infrastructure, geodata, health, health facilities",2020-02-10T16:10:10.710718,2025-05-05T11:07:32.602087,https://data.humdata.org/dataset/health-facilities-in-sub-saharan-africa,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,c3c3d829-a51f-4844-b405-ef02f7746fb8,sind-aid-worker-kka-dataset,"Aid Worker KIKA (Killed, Injured, Kidnapped or Arrested) Data","This page contains agency- and publicly-reported data for events in which an [aid worker was killed, injured, kidnapped, or arrested (KIKA)](https://insecurityinsight.org/projects/aid-in-danger/aid-security-digests). Categorized by country.
+
+Please get in touch if you are interested in curated datasets: info@insecurityinsight.org",Insecurity Insight,"aid worker security, aid workers, conflict-violence, hxl, indicators",2018-02-28T09:25:08.380664,2025-08-11T13:00:44.058709,https://data.humdata.org/dataset/sind-aid-worker-kka-dataset,3,Creative Commons Attribution Share-Alike (CC BY-SA)
+lbr,Liberia,fff65227-6585-4861-8ffe-ca2a688ee4d2,liberia-planet-road-surface-data,"Liberia: Planet Road Surface, Width, and Passability Data","This dataset provides AI-derived road surface type, road width, road surface change (unpaved -> paved), and a Humanitarian Passability Index (HPI) using PlanetScope satellite imagery (2020 & 2024). The analysis focuses on the global arterial road network, defined as OSM highways classified as motorway, trunk, primary, and secondary, including their associated _link classes. These road types form the backbone of long-distance, high-capacity transportation and national connectivity.
+
+**This datase",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, rural, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2025-11-18T16:44:37.412914,2025-11-26T10:09:19.031865,https://data.humdata.org/dataset/liberia-planet-road-surface-data,2,Other
+lbr,Liberia,7b2839f0-a31c-4b12-a62e-85ecd5ca15e7,food-insecurity-mapping-west-africa-october-december-2014,Food Insecurity Mapping - West Africa (October - December 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on November 13, 2014. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* WA201304_ML1	Most likely food security outcome for October-December 2014
+* WA201304_ML2	Most likely food security outc",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:27:22.652815,2025-08-26T13:51:51.103737,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-october-december-2014,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,c93bc3ee-98a2-4113-ba3b-00ae89dcc0bd,kontur-boundaries-liberia,Liberia: Administrative Division with Aggregated Population,"Liberia administrative division with aggregated population. Built from [Kontur Population: Global Population Density for 400m H3 Hexagons](https://data.humdata.org/dataset/kontur-population-dataset) on top of [OpenStreetMap](https://www.openstreetmap.org) administrative boundaries data. Enriched with HASC codes for regions taken from Wikidata.  
+Global version of boundaries dataset: [Kontur Boundaries: Global administrative division with aggregated population](https://data.humdata.org/dataset/k",Kontur,"administrative boundaries-divisions, baseline population, geodata",2022-04-14T07:55:35.361355,2025-08-26T16:09:20.506960,https://data.humdata.org/dataset/kontur-boundaries-liberia,3,Open Database License (ODC-ODbL)
+lbr,Liberia,7946919e-a743-488c-8c25-fa8aaef98a5b,ucdp-data-for-liberia,Liberia - Data on Conflict Events,"This dataset is UCDP's most disaggregated dataset, covering individual events of organized violence (phenomena of lethal violence occurring at a given time and place). These events are sufficiently fine-grained to be geo-coded down to the level of individual villages, with temporal durations disaggregated to single, individual days.  
+Sundberg, Ralph, and Erik Melander, 2013, “Introducing the UCDP Georeferenced Event Dataset”, Journal of Peace Research, vol.50, no.4, 523-532  
+Högbladh Stina, 20",HDX,"conflict-violence, hxl",2019-09-16T10:19:59.121504,2026-02-03T14:18:42.375455,https://data.humdata.org/dataset/ucdp-data-for-liberia,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,f7be8188-c3b5-4a7f-aa21-afb541c750f5,food-insecurity-mapping-west-africa-july-september-2015,Food Insecurity Mapping - West Africa (July - September 2015),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **East Africa**.
+
+It was last updated on September 30, 2015. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* westafrica201304_ML1	Most likely food security outcome for July-September 2015
+* westafrica201304_ML2	Most likely foo",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, el nino-el nina, food security",2015-10-14T19:47:00.910001,2025-08-26T17:17:02.421688,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-july-september-2015,1,Creative Commons Attribution International (CC BY)
+lbr,Liberia,cf660232-00f8-47e8-bad4-df3506887d4e,food-insecurity-mapping-west-africa-april-june-2015,Food Insecurity Mapping - West Africa (April - June 2015),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **East Africa**.
+
+It was last updated on June 30, 2015. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* westafrica201304_ML1	Most likely food security outcome for April-June 2015
+* westafrica201304_ML2	Most likely food securit",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, el nino-el nina, food security",2015-10-14T19:37:32.136148,2025-08-26T16:09:22.357567,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-april-june-2015,1,Creative Commons Attribution International (CC BY)
+lbr,Liberia,da9ff40b-217b-413b-b1e8-e82c1100deea,food-insecurity-mapping-west-africa-january-march-2015,Food Insecurity Mapping - West Africa (January - March 2015),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on March 25, 2015. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* westafrica201304_ML1	Most likely food security outcome for January-March 2015
+* westafrica201304_ML2	Most likely food sec",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, el nino-el nina, food security",2015-10-14T19:32:24.444572,2025-08-26T16:29:24.669005,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-january-march-2015,1,Creative Commons Attribution International (CC BY)
+lbr,Liberia,e25b355f-0afa-4ee4-a7cb-78c729841a0b,food-insecurity-mapping-west-africa-july-september-2014,Food Insecurity Mapping - West Africa (July - September 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on September 29, 2014. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* WA201304_ML1	Most likely food security outcome for July-September 2014
+* WA201304_ML2	Most likely food security outco",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:24:06.355105,2025-08-26T16:56:23.563156,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-july-september-2014,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,1d2dc3fc-12f9-415a-979b-6ed15a270ae7,food-insecurity-mapping-west-africa-april-june-2014,Food Insecurity Mapping - West Africa (April - June 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **East Africa**.
+
+It was last updated on July 17, 2014. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* WA201304_ML1	Most likely food security outcome for April-June 2014
+* WA201304_ML2	Most likely food security outcome for Ju",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:20:45.514105,2025-08-26T11:36:15.270215,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-april-june-2014,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,bd62c449-9f06-407a-808e-017326061789,food-insecurity-mapping-west-africa-january-march-2014,Food Insecurity Mapping - West Africa (January - March 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **East Africa**.
+
+It was last updated on January 19, 2014. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* xx201401_ML1	Most likely food security outcome for January-March 2014
+* xx201401_ML2	Most likely food security outcome ",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:13:45.232650,2025-08-26T15:48:08.874383,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-january-march-2014,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,cb4ff74d-0b79-4d4b-b90b-e339b8a25a87,food-insecurity-mapping-west-africa-october-december-2013,Food Insecurity Mapping - West Africa (October - December 2013),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on November 14, 2013. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* xx201304_ML1	Most likely food security outcome for October-December 2013
+* xx201304_ML2	Most likely food security outc",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:09:18.814989,2025-08-26T16:09:21.428890,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-october-december-2013,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,c74d1089-08a2-487c-a27e-bcf309013c9b,food-insecurity-mapping-west-africa-july-september-2013,Food Insecurity Mapping - West Africa (July - September 2013),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **East Africa**.
+
+It was last updated on July 14, 2013. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* xx201304_ML1	Most likely food security outcome for July-September 2013
+* xx201304_ML2	Most likely food security outcome fo",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:04:53.458909,2025-08-26T16:09:10.470445,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-july-september-2013,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,4cb76b4f-600a-4386-a3cb-6d69a9fa19cb,food-insecurity-mapping-west-africa-april-june-2013,Food Insecurity Mapping - West Africa (April - June 2013),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on June 14, 2013. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* xx201304_ML1	Most likely food security outcome for April-June 2013
+* xx201304_ML2	Most likely food security outcome for Ju",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T18:55:17.372035,2025-08-26T12:45:24.955775,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-april-june-2013,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,a7032c98-a326-479e-aa35-7599629e6fea,food-insecurity-mapping-west-africa-january-march-2013,Food Insecurity Mapping - West Africa (January - March 2013),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on January 14, 2013. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* xx201304_ML1	Most likely food security outcome for January-March 2013
+* xx201304_ML2	Most likely food security outcome ",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T18:45:12.061845,2025-08-26T15:25:34.498952,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-january-march-2013,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,8eca09ab-f3c2-4442-9bdf-006d3936e5d8,lbr-ndvi-subnational,Liberia: NDVI at Subnational Level,"This dataset contains dekadal NDVI indicators computed from NASA's Moderate Resolution Imaging Spectroradiometer (MODIS) collection 6.1 from the Aqua and Terra satellite aggregated by sub-national administrative units.
+
+Included indicators are (for each dekad):
+
+- 10 day NDVI (`vim`)  
+- NDVI long term average (`vim_lta`)
+- 10 day NDVI anomaly [%] (`viq`)
+
+The administrative units used for aggregation are based on WFP data and contain a Pcode reference attributed to each unit. The number",WFP - World Food Programme,"climate-weather, environment",2023-07-13T12:09:49.267471,2026-02-03T12:46:53.004384,https://data.humdata.org/dataset/lbr-ndvi-subnational,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,80033341-69e4-4389-ba78-ad06e573cc03,west-african-health-centres,West African Health Centres - 3 word addresses,"We have provided the 3 word addresses of each health centre within the West African Region. 
+
+what3words is a simple, real-time, location referencing system which solves many of the key logistical issues facing aid and humanitarian organisations, for whom street addresses, GPS co-ordinates, and other systems don't exist or are problematic.
+
+Using words means non-technical people can find any location more accurately and most importantly, communicate it more quickly, more easily and with less",what3words (inactive),"africa, disease, geodata, health, health facilities, west africa",2015-02-10T22:33:36.132031,2025-09-05T01:59:48.693958,https://data.humdata.org/dataset/west-african-health-centres,2,Public Domain / No restrictions (CC0)
+lbr,Liberia,a1f60b8a-51ff-4ee7-87ab-897983714595,lbr-rainfall-subnational,Liberia: Rainfall Indicators at Subnational Level,"This dataset contains dekadal rainfall indicators, computed from Climate Hazards Group InfraRed Precipitation satellite imagery with insitu Station data (CHIRPS) version 2 and the CHIRPS-GEFS short term rainfall forecasts, aggregated by subnational administrative units. 
+
+Included indicators are (for each dekad):
+
+- 10 day rainfall [mm] (`rfh`)  
+- rainfall 1-month rolling aggregation [mm] (`r1h`)
+- rainfall 3-month rolling aggregation [mm] (`r3h`)
+- rainfall long term average [mm] (`rfh_",WFP - World Food Programme,"climate-weather, environment",2023-07-13T12:09:22.106644,2026-02-03T13:40:22.330734,https://data.humdata.org/dataset/lbr-rainfall-subnational,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,b37594b4-aa01-43f1-a3f7-2cb7992d8f39,worldpop-age-and-gender-structures-2015-2030-lbr,Liberia - Age and Gender Structures (2015-2030),"Estimates of total number of people per grid square broken down by gender and age groupings (including 0-1 and by 5-year up to 90+) for Liberia, R2025A version v1. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are estimated number of male, female or both in each age group per grid square.&nbsp;  
+  
+More information can be found in the [Release Statement](https:",WorldPop,"baseline population, demographics, gender and age disaggregated data-gadd, geodata",2025-03-14T04:50:40.850943,2025-09-04T11:27:10.590096,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-2015-2030-lbr,32,Other
+lbr,Liberia,17a4da27-e185-4395-9eb3-65178c0bef90,liberia-road-surface-data,Liberia: Road Surface Data,"
+                
+                This dataset provides detailed information on road surfaces from OpenStreetMap (OSM) data, distinguishing between **paved** and **unpaved** surfaces across the region.
+                This information is based on road surface prediction derived from hybrid deep learning approach. For more information on Methods, refer to the [paper](http://arxiv.org/abs/2410.19874)
+                
+                  
+Roughly 0.0434 million km of roads are mapped in OSM in this r",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2024-11-19T10:20:47.227344,2025-08-26T11:37:12.974488,https://data.humdata.org/dataset/liberia-road-surface-data,2,odc-odbl
+lbr,Liberia,32d5ab44-40ca-4edc-be7e-bec2060eab6b,liberia-motorised-travel-time-in-seconds-to-nearest-health-centre,Liberia Motorised Travel Time (in seconds) to nearest health centre,"A 100 m spatial resolution geotiff of motorised travel time in seconds to nearest health facility in Liberia. The data was generated using the Child Poverty and Access to Services (CPAS) software (10.5281/zenodo.4638563) and was created as part of the CPAS project within the Data for Children Collaborative. The travel time is calculated assuming driving speeds of local public transport options on all-weather roads/asphalt roads and walking speeds on all other roads, tracks, paths and land cover ",Data for Children Collaborative,"africa, geodata, health facilities, transportation",2024-12-09T21:28:14.369678,2025-11-18T11:18:12.516891,https://data.humdata.org/dataset/liberia-motorised-travel-time-in-seconds-to-nearest-health-centre,1,Creative Commons Attribution International (CC BY)
+lbr,Liberia,dda2302e-6f14-42fc-9b46-9cb78f97b3d7,liberia-walking-travel-time-to-nearest-level-iv-health-centre,Liberia Walking Travel Time to nearest Level IV health centre,"A 100 m spatial resolution geotiff of walking travel time in seconds to nearest health facility in Liberia. The data was generated using the Child Poverty and Access to Services (CPAS) software (10.5281/zenodo.4638563) and was created as part of the CPAS project within the Data for Children Collaborative. The travel time is calculated assuming walking speeds on all roads, tracks, paths and land cover types. A full description is available [here](https://doi.org/10.1038/s41597-022-01274-w) a vide",Data for Children Collaborative,"africa, geodata, health facilities, transportation",2024-12-09T21:28:13.658668,2025-10-29T02:11:26.163767,https://data.humdata.org/dataset/liberia-walking-travel-time-to-nearest-level-iv-health-centre,1,Creative Commons Attribution International (CC BY)
+lbr,Liberia,c25366cc-4d2f-435d-bc47-3f6681e920c3,global-humanitarian-overview-2024-figures,Humanitarian Needs and Funding 2010-2024,"This dataset shows the number of People in Need (PiN), funds required, and funds received by country over the years, from 2010 to 2024.",OCHA HQ,"funding, people in need-pin",2019-12-13T13:17:52.160521,2026-02-05T10:28:28.747620,https://data.humdata.org/dataset/global-humanitarian-overview-2024-figures,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,ce876595-1263-4df6-a8ca-459f92c532e4,health-facilities-in-guinea-liberia-mali-and-sierra-leone,"Health facilities in Guinea, Liberia, Mali and Sierra Leone","This dataset contains a link to a Google Spreadsheet containing lists of the health facilities (including the facility name, status, facility type, location etc) in Guinea, Liberia, Mali and Sierra Leone.  The data was compiled by the Standby Task Force from various sources.",Standby Task Force (inactive),"disease, facilities-infrastructure, geodata, health, hxl",2014-10-24T20:11:47.224475,2023-09-14T02:43:24.249154,https://data.humdata.org/dataset/health-facilities-in-guinea-liberia-mali-and-sierra-leone,5,Public Domain / No restrictions (CC0)
+lbr,Liberia,00ac2053-349b-4e30-9ca5-e43ad00b9444,liberia-real-time-prices,Liberia - Real Time Prices,"Real Time Prices (RTP) is a live dataset compiled and updated weekly by the World Bank Development Economics Data Group (DECDG) using a combination of direct price measurement and Machine Learning estimation of missing price data. The historical and current estimates are based on price information gathered from the World Food Program (WFP), UN-Food and Agricultural Organization (FAO), select National Statistical Offices, and are continually updated and revised as more price information becomes a",World Bank Group,"energy, food security",2025-09-05T01:51:03.597873,2026-02-06T05:55:48.471862,https://data.humdata.org/dataset/liberia-real-time-prices,3,Creative Commons Attribution International (CC BY)
+lbr,Liberia,5cbe4556-0f62-43fe-89a9-2a498ed00cbc,evd-cases-by-district,EVD Cases by district,"This data is made available from the WHO - Global Health Observatory.  Data on new probable and confirmed cases by epi week and district. There is a file for each country Liberia, Sierra Leone, and Guinea.
+
+All the data from the countries can be found at:
+ http://apps.who.int/gho/data/node.ebola-sitrep.ebola-country?lang=en
+
+There are 2 values for each district. One is from the Ministry of Health SitRep. The other is from the patient database maintained in country. There is latency in getti",World Health Organization,"disease, health",2014-11-20T13:10:13.420081,2025-09-08T01:25:25.490437,https://data.humdata.org/dataset/evd-cases-by-district,4,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,12837fa2-01c5-4a1e-b319-2956f3956813,rumors-tracking-liberia-mar-sept-2015,Liberia - Rumors Tracking - Ebola 2015,This data was collected via mobile phones by a network of CHW and journalists in Liberia between March and September 2015.,Internews (inactive),"affected population, community engagement, disease",2017-05-03T10:53:28.313350,2023-03-02T22:24:38.458082,https://data.humdata.org/dataset/rumors-tracking-liberia-mar-sept-2015,1,Creative Commons Attribution Share-Alike (CC BY-SA)
+lbr,Liberia,65990bfa-b571-4c97-a66b-312337b569a7,ebola-treatment-units-with-3-word-addresses,Ebola Treatment Units - 3 Word Addresses,The Ebola Treatment Units collected by UNMEER now with 3 word addresses so that partners can communicate the precise location of each unit quickly and easily. ,what3words (inactive),"disease, geodata, health",2015-02-11T17:54:13.492664,2025-08-26T13:31:20.518352,https://data.humdata.org/dataset/ebola-treatment-units-with-3-word-addresses,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+lbr,Liberia,6c41f36b-6488-4969-ace8-a90a58b7e562,world-bank-external-debt-indicators-for-liberia,Liberia - External Debt,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-liberia) on HDX.
+
+Debt statistics provide a detailed picture of debt stocks and flows of developing countries. Data presented as part of the Quarterly External Debt Statistics takes a closer look at the external debt of high-income countries and emerging markets to enable a more complete understanding of ",World Bank Group,"economics, hxl, indicators",2019-11-19T18:32:47.355743,2026-01-27T19:56:15.429250,https://data.humdata.org/dataset/world-bank-external-debt-indicators-for-liberia,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,962861e3-8e26-4c60-9ce8-ff7defb53ee0,world-bank-climate-change-indicators-for-liberia,Liberia - Climate Change,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-liberia) on HDX.
+
+Climate change is expected to hit developing countries the hardest. Its effects—higher temperatures, changes in precipitation patterns, rising sea levels, and more frequent weather-related disasters—pose risks for agriculture, food, and water supplies. At stake are recent gains in the fi",World Bank Group,"climate-weather, hxl, indicators",2019-11-19T18:32:35.612880,2026-01-27T19:56:10.032727,https://data.humdata.org/dataset/world-bank-climate-change-indicators-for-liberia,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,98ecce33-6b0b-483b-b0a8-dbe7e41197bb,world-bank-financial-sector-indicators-for-liberia,Liberia - Financial Sector,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-liberia) on HDX.
+
+An economy's financial markets are critical to its overall development. Banking systems and stock markets enhance growth, the main factor in poverty reduction. Strong financial systems provide reliable and accessible information that lowers transaction costs, which in turn bolsters resou",World Bank Group,"economics, hxl, indicators",2019-11-19T18:31:13.654836,2026-01-27T19:55:01.032841,https://data.humdata.org/dataset/world-bank-financial-sector-indicators-for-liberia,2,Creative Commons Attribution International (CC BY)
+lbr,Liberia,b5daf138-1c90-47bd-bf14-5f05f74eba5f,worldpop-population-counts-2015-2030-lbr,Liberia - Spatial Distribution of Population (2015-2030),"Estimates, total number of people per grid-cell. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are number of people per pixel. The mapping approach is Random Forest-based dasymetric redistribution.  
+  
+More information can be found in the [Release Statement](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf) ",WorldPop,"baseline population, geodata",2025-03-14T04:50:38.748236,2025-09-04T11:27:05.030693,https://data.humdata.org/dataset/worldpop-population-counts-2015-2030-lbr,32,Other

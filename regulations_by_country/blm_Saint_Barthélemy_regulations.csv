@@ -1,0 +1,101 @@
+country_code,country_name,dataset_id,dataset_name,title,description,organization,tags,created,modified,url,num_resources,license
+blm,Saint Barthélemy,2194d87e-e94f-474d-ab56-0086f4e80264,worldpop-pregnancies-for-saint-barthelemy,Saint Barthélemy - Pregnancies,"The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of pregnancies to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age, age-specific fertility rates, still births and abortions to map the estimated distributions of pregnancies for each 1x1km grid square across all low and middle income countries. Furt",WorldPop,"geodata, maternity",2019-05-27T12:58:28.623124,2025-08-26T12:06:07.536402,https://data.humdata.org/dataset/worldpop-pregnancies-for-saint-barthelemy,1,Other
+blm,Saint Barthélemy,43987ffc-b74b-484b-abce-86402abfee86,worldpop-births-for-saint-barthelemy,Saint Barthélemy - Births,"The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of live births to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age and age-specific fertility rates to map the estimated distributions of births for each 1x1km grid square across all low and middle income countries. Further details on the methods can",WorldPop,"births, geodata",2019-05-27T12:53:51.350779,2025-08-26T12:46:44.886664,https://data.humdata.org/dataset/worldpop-births-for-saint-barthelemy,1,Other
+blm,Saint Barthélemy,1cdc25c4-a87c-4689-b143-42deb0f2467e,worldpop-population-density-for-saint-barthelemy,Saint Barthélemy - Population Density,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>
+Datasets are available to download in Geotiff and ASCII XYZ format at a <u>resolution of 30 arc-seconds (approximately 1km at the equator)</u>
+<br/> 
+
+-Unconstraine",WorldPop,"baseline population, geodata",2020-11-23T20:04:11.849148,2025-08-26T11:39:59.645696,https://data.humdata.org/dataset/worldpop-population-density-for-saint-barthelemy,20,Other
+blm,Saint Barthélemy,fc923218-7894-4fb4-b1cd-6767ae71cdd9,worldpop-population-counts-for-saint-barthelemy,Saint Barthélemy - Population Counts,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+Bespoke methods used to produce datasets for specific individual countries are available through the <b>WorldPop Open Population Repository (WOPR)</b> link below. ",WorldPop,"baseline population, geodata",2019-05-27T12:46:55.947321,2025-08-26T17:21:05.465850,https://data.humdata.org/dataset/worldpop-population-counts-for-saint-barthelemy,32,Other
+blm,Saint Barthélemy,085d0188-ab8d-4ae2-97ba-dae9513ec89c,worldpop-age-and-gender-structures-for-saint-barthelemy,Saint Barthélemy - Age and gender structures,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+
+A description of the modelling methods used for age and gender structures can be found in 
+<a href=""https://pophealthmetrics.biomedcentral.com/articles/10.1186/1478-7954-11-11"" target=""",WorldPop,"baseline population, demographics, geodata",2019-05-27T13:04:35.095534,2025-08-26T11:13:24.664736,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-for-saint-barthelemy,180,Other
+blm,Saint Barthélemy,2557f713-e8af-4ae8-9baf-8af5b9c28e8c,facebook-business-activity-trends-during-covid19,Facebook Business Activity Trends during COVID19,"Business Activity Trends During COVID-19 uses the rate that businesses post on Facebook compared to pre-crisis levels to measure how crisis events are affecting different economic sectors each day.
+
+Learn more details here: https://dataforgood.facebook.com/dfg/tools/business-activity-trends
+and 
+https://dataforgood.facebook.com/dfg/resources/business-activity-trends-methodology-paper",AI and Data for Good at Meta,"covid-19, economics",2023-05-15T20:30:27.885112,2025-11-19T10:30:26.106524,https://data.humdata.org/dataset/facebook-business-activity-trends-during-covid19,1,Creative Commons Attribution International (CC BY)
+blm,Saint Barthélemy,1669aff6-098a-41fc-9455-8bac0d0b0b0f,idmc-event-data-for-blm,Saint Barthélemy - Internal Displacements Updates (IDU) (event data),"**Resource has no data rows!** No conflict and disaster population movement (flows) data recorded for Saint Barthélemy in the last 180 days.  
+  
+The **IDU (Internal Displacement Updates) dataset**, provided by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), offers timely event data and provisional information on new internal displacements caused by conflicts and disasters. Representing the most recent available information over a 180-day time period",Internal Displacement Monitoring Centre (IDMC),"displacement, internally displaced persons-idp",2023-12-14T02:41:53.588277,2026-02-05T11:22:10.933277,https://data.humdata.org/dataset/idmc-event-data-for-blm,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+blm,Saint Barthélemy,96d35469-0538-4b6c-84c6-446a9d9bb86d,idmc-idp-data-blm,Saint Barthélemy - Internally displaced persons - IDPs,"Internally displaced persons are defined according to the 1998 Guiding Principles (http://www.internal-displacement.org/publications/1998/ocha-guiding-principles-on-internal-displacement) as people or groups of people who have been forced or obliged to flee or to leave their homes or places of habitual residence, in particular as a result of armed conflict, or to avoid the effects of armed conflict, situations of generalized violence, violations of human rights, or natural or human-made disaster",Internal Displacement Monitoring Centre (IDMC),"conflict-violence, displacement, hxl, internally displaced persons-idp",2022-05-30T23:29:16.095714,2023-09-19T06:02:31.996424,https://data.humdata.org/dataset/idmc-idp-data-blm,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+blm,Saint Barthélemy,2c38caa0-6bef-4aa5-a618-eae0ec9ae39b,unesco-data-for-saint-barthelemy,Saint Barthélemy - Education Indicators,"Education indicators for Saint Barthélemy.
+
+Contains data from the UNESCO Institute for Statistics [bulk data service](http://data.uis.unesco.org) covering the following categories: SDG 4 Global and Thematic (made 2025 February), Other Policy Relevant Indicators (made 2025 February), Demographic and Socio-economic (made 2025 February)",UNESCO,"demographics, education, hxl, indicators, socioeconomics, sustainable development, sustainable development goals-sdg",2021-08-03T23:23:59.448050,2025-05-09T00:49:28.488000,https://data.humdata.org/dataset/unesco-data-for-saint-barthelemy,8,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+blm,Saint Barthélemy,49b4736b-e248-4a95-840b-ba079eb3a957,blm-ghsl,Saint Barthélemy: Copernicus Global Human Settlement Layer (GHSL),"Open and free data for assessing the human presence on the planet.  
+The Global Human Settlement Layer (GHSL) project produces global spatial information, evidence-based analytics, and knowledge describing the human presence on the planet. The GHSL relies on the design and implementation of spatial data processing technologies that allow automatic data analytics and information extraction from large amounts of heterogeneous geospatial data including global, fine-scale satellite image data strea",Copernicus,"facilities-infrastructure, populated places-settlements, population",2025-01-09T15:56:10.741246,2025-01-09T15:56:12.207564,https://data.humdata.org/dataset/blm-ghsl,2,Creative Commons Attribution International (CC BY)
+blm,Saint Barthélemy,561d2c98-aa5b-4d33-8468-45ca6516ed04,hdx-hapi-blm,HDX HAPI Data for Saint Barthélemy,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,"baseline population, conflict-violence, indicators",2024-10-24T21:35:50.752586,2026-02-05T08:49:03.499493,https://data.humdata.org/dataset/hdx-hapi-blm,3,Other
+blm,Saint Barthélemy,56c7f129-e984-4c39-97b6-04ddbbd9dad7,saint-barthelemy-acled-conflict-data,Saint-Barthelemy - Conflict Events,"A weekly dataset providing the total number of reported political violence, civilian-targeting, and demonstration events in Saint-Barthelemy. Note: These are aggregated data files organized by country-year and country-month. To access full event data, please [register](https://acleddata.com/register/) to use the [Data Export Tool](https://acleddata.com/data-export-tool/) and [API](https://acleddata.com/download/2833/) on the ACLED website.",Armed Conflict Location & Event Data Project (ACLED),conflict-violence,2021-12-15T01:22:16.540409,2026-02-04T17:50:39.407534,https://data.humdata.org/dataset/saint-barthelemy-acled-conflict-data,3,Other
+blm,Saint Barthélemy,27e3d1c6-c57a-4159-85a4-adb6b7aca6b9,cod-ps-global,OCHA Global Subnational Population Statistics,"Latest COD population statistics compiled at the admin level. The CSV files contain subnational p-codes, their corresponding administrative names, source organization, and reference dates where available. These are constructed from individual country level population files, which can be found using [this search](https://data.humdata.org/dataset/?dataseries_name=COD+-+Subnational+Population+Statistics) on HDX.",HDX,"baseline population, gender and age disaggregated data-gadd, hxl",2024-11-07T17:07:08.144858,2026-02-05T10:57:42.638159,https://data.humdata.org/dataset/cod-ps-global,5,Creative Commons Attribution International (CC BY)
+blm,Saint Barthélemy,891e6f72-d0b5-44b5-bd4c-5b177d157424,hdx-hapi-data-availability,HDX HAPI - Metadata: Data Availability,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+blm,Saint Barthélemy,f4092930-f954-4403-b245-b833e2019c7a,whosonfirst-data-admin-blm,Saint Barthélemy: WOF Administrative Subdivisions and Human Settlements,"This dataset contains administrative polygons grouped by country (admin-0) with the following subdivisions according to Who's On First placetypes:  
+- macroregion (admin-1 including region)  
+- region (admin-2 including state, province, department, governorate)  
+- macrocounty (admin-3 including arrondissement)  
+- county (admin-4 including prefecture, sub-prefecture, regency, canton, commune)  
+- localadmin (admin-5 including municipality, local government area, unitary authority, commune, subu",Who's On First,"administrative boundaries-divisions, geodata, populated places-settlements, population",2024-04-12T13:52:37.923440,2025-10-01T14:06:35.546567,https://data.humdata.org/dataset/whosonfirst-data-admin-blm,1,Creative Commons Attribution International (CC BY)
+blm,Saint Barthélemy,2c978fb9-2a40-4d68-86b9-926d4f78a3b1,cod-ps-blm,Saint Barthélemy - Subnational Population Statistics,"Saint Barthélemy administrative level 0 (overseas collectivity) and 1 (parish) 2016 sex and age disaggregated population statistics
+
+REFERENCE YEAR:  2016",OCHA Latin America and the Caribbean (ROLAC),"baseline population, gazetteer, gender and age disaggregated data-gadd",2020-02-21T08:59:53.824638,2025-07-22T20:39:05.483652,https://data.humdata.org/dataset/cod-ps-blm,4,Other
+blm,Saint Barthélemy,41f80e67-f140-494b-9b34-7861c4951364,cod-ab-blm,Saint Barthélemy - Subnational Administrative Boundaries,"Saint Barthélemy administrative level 0 boundaries (COD-AB) dataset.
+
+The date that these administrative boundaries were established is unknown.
+
+NOTE:  Saint Barthélemy is an overseas collectivity and as such an administrative level 1 unit of France equivalent to the metropolitan regions.
+
+This COD-AB was most recently reviewed for accuracy and necessary changes in December 2024.  
+
+Sourced from www.gadm.org
+
+Vetting by Information Technology Outreach Services (ITOS) with funding from",OCHA Field Information Services Section (FISS),administrative boundaries-divisions,2017-09-08T13:03:26.593038,2025-06-27T10:02:45.452258,https://data.humdata.org/dataset/cod-ab-blm,3,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+blm,Saint Barthélemy,5dff64bc-a671-48da-aa87-2ca40d7abf02,novel-coronavirus-2019-ncov-cases,Novel Coronavirus (COVID-19) Cases Data,"######JHU Has Stopped Collecting Data As Of 03/10/2023
+>###### After three years of around-the-clock tracking of COVID-19 data from around the world, Johns Hopkins has discontinued the Coronavirus Resource Center’s operations. 
+>######The site’s two raw data repositories will remain accessible for information collected from 1/22/20 to 3/10/23 on cases, deaths, vaccines, testing and demographics.
+
+Novel Corona Virus (COVID-19) epidemiological data since 22 January 2020. The data is compiled b",Johns Hopkins University Center for Systems Science and Engineering,"affected population, covid-19, disease, epidemics-outbreaks, fatalities, health, hxl",2020-02-07T09:41:09.963195,2025-07-24T06:33:06.226377,https://data.humdata.org/dataset/novel-coronavirus-2019-ncov-cases,9,Creative Commons Attribution International (CC BY)
+blm,Saint Barthélemy,4f665570-53c2-4dde-9b37-b30c68cd5c41,saint-barthelemy-planet-road-surface-data,"Saint Barthélemy: Planet Road Surface, Width, and Passability Data","This dataset provides AI-derived road surface type, road width, road surface change (unpaved -> paved), and a Humanitarian Passability Index (HPI) using PlanetScope satellite imagery (2020 & 2024). The analysis focuses on the global arterial road network, defined as OSM highways classified as motorway, trunk, primary, and secondary, including their associated _link classes. These road types form the backbone of long-distance, high-capacity transportation and national connectivity.
+
+**This datase",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, rural, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2025-11-18T16:46:01.697824,2025-11-26T10:15:25.846660,https://data.humdata.org/dataset/saint-barthelemy-planet-road-surface-data,2,Other
+blm,Saint Barthélemy,8054fc83-c48d-4088-831c-611158ecf8c3,kontur-boundaries-saint-barthelemy,Saint Barthélemy: Administrative Division with Aggregated Population,"Saint Barthélemy administrative division with aggregated population. Built from [Kontur Population: Global Population Density for 400m H3 Hexagons](https://data.humdata.org/dataset/kontur-population-dataset) on top of [OpenStreetMap](https://www.openstreetmap.org) administrative boundaries data. Enriched with HASC codes for regions taken from Wikidata.  
+Global version of boundaries dataset: [Kontur Boundaries: Global administrative division with aggregated population](https://data.humdata.org/",Kontur,"administrative boundaries-divisions, baseline population, geodata",2022-04-15T07:39:10.116726,2025-08-26T14:22:54.120832,https://data.humdata.org/dataset/kontur-boundaries-saint-barthelemy,3,Open Database License (ODC-ODbL)
+blm,Saint Barthélemy,acce0244-875d-4fb6-be3c-8f19bc52086e,worldpop-age-and-gender-structures-2015-2030-blm,Saint Barthélemy - Age and Gender Structures (2015-2030),"Estimates of total number of people per grid square broken down by gender and age groupings (including 0-1 and by 5-year up to 90+) for Saint Barthélemy (Fr.), R2025A version v1. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are estimated number of male, female or both in each age group per grid square.&nbsp;  
+  
+More information can be found in the [Release St",WorldPop,"baseline population, demographics, gender and age disaggregated data-gadd, geodata",2025-03-14T04:41:19.655907,2025-09-04T11:29:39.524669,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-2015-2030-blm,32,Other
+blm,Saint Barthélemy,934ff014-1336-4ec6-b97e-65e3ef30ab30,saint-barthelemy-road-surface-data,Saint Barthélemy: Road Surface Data,"
+                
+                This dataset provides detailed information on road surfaces from OpenStreetMap (OSM) data, distinguishing between **paved** and **unpaved** surfaces across the region.
+                This information is based on road surface prediction derived from hybrid deep learning approach. For more information on Methods, refer to the [paper](http://arxiv.org/abs/2410.19874)
+                
+                  
+Roughly 0.0 million km of roads are mapped in OSM in this regi",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2024-11-19T10:18:30.021553,2025-08-26T14:53:16.168027,https://data.humdata.org/dataset/saint-barthelemy-road-surface-data,2,odc-odbl
+blm,Saint Barthélemy,4044ebe6-6ac0-4a87-a7df-88ef0761e8c1,worldpop-population-counts-2015-2030-blm,Saint Barthélemy - Spatial Distribution of Population (2015-2030),"Estimates, total number of people per grid-cell. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are number of people per pixel. The mapping approach is Random Forest-based dasymetric redistribution.  
+  
+More information can be found in the [Release Statement](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf) ",WorldPop,"baseline population, geodata",2025-03-14T04:41:17.721593,2025-09-04T10:40:38.011891,https://data.humdata.org/dataset/worldpop-population-counts-2015-2030-blm,32,Other

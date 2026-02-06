@@ -1,0 +1,39 @@
+country_code,country_name,dataset_id,dataset_name,title,description,organization,tags,created,modified,url,num_resources,license
+ala,Åland Islands,601632d2-6b0d-4ac1-8e18-a888fc544249,worldpop-population-density-for-aland-islands,Åland Islands - Population Density,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>
+Datasets are available to download in Geotiff and ASCII XYZ format at a <u>resolution of 30 arc-seconds (approximately 1km at the equator)</u>
+<br/> 
+
+-Unconstraine",WorldPop,"baseline population, geodata",2020-11-23T18:19:17.175264,2025-08-26T13:31:18.984214,https://data.humdata.org/dataset/worldpop-population-density-for-aland-islands,10,Other
+ala,Åland Islands,c11ff8c0-2254-4c09-8961-4df477e879e1,worldpop-population-counts-for-aland-islands,Åland Islands - Population Counts,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+Bespoke methods used to produce datasets for specific individual countries are available through the <b>WorldPop Open Population Repository (WOPR)</b> link below. ",WorldPop,"baseline population, geodata",2020-06-29T05:07:39.618680,2025-08-26T16:13:01.977481,https://data.humdata.org/dataset/worldpop-population-counts-for-aland-islands,16,Other
+ala,Åland Islands,130b6e15-17da-4342-afd5-b0d261062c6f,worldpop-age-and-gender-structures-for-aland-islands,Åland Islands - Age and gender structures,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+
+A description of the modelling methods used for age and gender structures can be found in 
+<a href=""https://pophealthmetrics.biomedcentral.com/articles/10.1186/1478-7954-11-11"" target=""",WorldPop,"baseline population, demographics, geodata",2020-06-29T05:07:44.767964,2025-08-26T11:38:21.414254,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-for-aland-islands,180,Other
+ala,Åland Islands,2557f713-e8af-4ae8-9baf-8af5b9c28e8c,facebook-business-activity-trends-during-covid19,Facebook Business Activity Trends during COVID19,"Business Activity Trends During COVID-19 uses the rate that businesses post on Facebook compared to pre-crisis levels to measure how crisis events are affecting different economic sectors each day.
+
+Learn more details here: https://dataforgood.facebook.com/dfg/tools/business-activity-trends
+and 
+https://dataforgood.facebook.com/dfg/resources/business-activity-trends-methodology-paper",AI and Data for Good at Meta,"covid-19, economics",2023-05-15T20:30:27.885112,2025-11-19T10:30:26.106524,https://data.humdata.org/dataset/facebook-business-activity-trends-during-covid19,1,Creative Commons Attribution International (CC BY)
+ala,Åland Islands,e751543c-1228-426b-bb43-16eb5a441461,idmc-event-data-for-ala,Åland Islands - Internal Displacements Updates (IDU) (event data),"**Resource has no data rows!** No conflict and disaster population movement (flows) data recorded for Åland Islands in the last 180 days.  
+  
+The **IDU (Internal Displacement Updates) dataset**, provided by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), offers timely event data and provisional information on new internal displacements caused by conflicts and disasters. Representing the most recent available information over a 180-day time period, t",Internal Displacement Monitoring Centre (IDMC),"displacement, internally displaced persons-idp",2023-12-14T02:41:36.686291,2026-02-05T11:22:06.420064,https://data.humdata.org/dataset/idmc-event-data-for-ala,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ala,Åland Islands,933248ad-a850-4a6f-9dd5-11ce6ea3ef5c,idmc-idp-data-ala,Åland Islands - Internally displaced persons - IDPs,"Internally displaced persons are defined according to the 1998 Guiding Principles (http://www.internal-displacement.org/publications/1998/ocha-guiding-principles-on-internal-displacement) as people or groups of people who have been forced or obliged to flee or to leave their homes or places of habitual residence, in particular as a result of armed conflict, or to avoid the effects of armed conflict, situations of generalized violence, violations of human rights, or natural or human-made disaster",Internal Displacement Monitoring Centre (IDMC),"conflict-violence, displacement, hxl, internally displaced persons-idp",2022-05-30T23:27:46.116760,2023-09-19T06:02:15.626241,https://data.humdata.org/dataset/idmc-idp-data-ala,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ala,Åland Islands,287cdccf-d501-41e8-bf9b-b88dfffad1f1,unesco-data-for-aland-islands,Åland Islands - Education Indicators,"Education indicators for Åland Islands.
+
+Contains data from the UNESCO Institute for Statistics [bulk data service](http://data.uis.unesco.org) covering the following categories: SDG 4 Global and Thematic (made 2025 February), Other Policy Relevant Indicators (made 2025 February)",UNESCO,"demographics, education, hxl, indicators, socioeconomics, sustainable development, sustainable development goals-sdg",2021-08-03T23:09:14.897698,2025-05-09T00:10:34.028464,https://data.humdata.org/dataset/unesco-data-for-aland-islands,5,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ala,Åland Islands,015fdaf3-6637-4266-ae58-17b02126a153,faostat-food-prices-for-aland-islands,Åland Islands - Food Prices,"Food Prices for Åland Islands.
+
+Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json) covering the following categories: Consumer Price Indices, Exchange rates",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators",2020-05-04T07:24:45.674623,2026-02-02T10:50:28.201237,https://data.humdata.org/dataset/faostat-food-prices-for-aland-islands,3,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ala,Åland Islands,94b58494-a0f9-49df-aa14-ef1392e9e280,whosonfirst-data-admin-ala,Åland Islands: WOF Administrative Subdivisions and Human Settlements,"This dataset contains administrative polygons grouped by country (admin-0) with the following subdivisions according to Who's On First placetypes:  
+- macroregion (admin-1 including region)  
+- region (admin-2 including state, province, department, governorate)  
+- macrocounty (admin-3 including arrondissement)  
+- county (admin-4 including prefecture, sub-prefecture, regency, canton, commune)  
+- localadmin (admin-5 including municipality, local government area, unitary authority, commune, subu",Who's On First,"administrative boundaries-divisions, geodata, populated places-settlements, population",2024-04-12T13:52:30.070558,2025-10-01T14:06:22.916180,https://data.humdata.org/dataset/whosonfirst-data-admin-ala,1,Creative Commons Attribution International (CC BY)

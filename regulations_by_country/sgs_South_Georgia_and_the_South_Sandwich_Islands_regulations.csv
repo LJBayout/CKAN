@@ -1,0 +1,47 @@
+country_code,country_name,dataset_id,dataset_name,title,description,organization,tags,created,modified,url,num_resources,license
+sgs,South Georgia and the South Sandwich Islands,3f03620c-e41c-489d-8592-499840578d69,worldpop-population-counts-for-south-georgia-and-the-south-sandwich-islands,South Georgia and the South Sandwich Islands - Population Counts,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+Bespoke methods used to produce datasets for specific individual countries are available through the <b>WorldPop Open Population Repository (WOPR)</b> link below. ",WorldPop,"baseline population, geodata",2019-05-27T12:50:11.532977,2025-08-26T12:27:47.640843,https://data.humdata.org/dataset/worldpop-population-counts-for-south-georgia-and-the-south-sandwich-islands,5,Other
+sgs,South Georgia and the South Sandwich Islands,7e545c7c-fe4e-4c11-b5f3-5c8f7c0ce37b,idmc-idp-data-sgs,South Georgia and the South Sandwich Islands - Internally displaced persons - IDPs,"Internally displaced persons are defined according to the 1998 Guiding Principles (http://www.internal-displacement.org/publications/1998/ocha-guiding-principles-on-internal-displacement) as people or groups of people who have been forced or obliged to flee or to leave their homes or places of habitual residence, in particular as a result of armed conflict, or to avoid the effects of armed conflict, situations of generalized violence, violations of human rights, or natural or human-made disaster",Internal Displacement Monitoring Centre (IDMC),"conflict-violence, displacement, hxl, internally displaced persons-idp",2022-05-30T23:41:44.770860,2023-09-19T06:04:03.118747,https://data.humdata.org/dataset/idmc-idp-data-sgs,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+sgs,South Georgia and the South Sandwich Islands,24280cf7-6a35-4467-8c2b-eb05dfd546f2,idmc-event-data-for-sgs,South Georgia and the South Sandwich Islands - Internal Displacements Updates (IDU) (event data),"**Resource has no data rows!** No conflict and disaster population movement (flows) data recorded for South Georgia and the South Sandwich Islands in the last 180 days.  
+  
+The **IDU (Internal Displacement Updates) dataset**, provided by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), offers timely event data and provisional information on new internal displacements caused by conflicts and disasters. Representing the most recent available informatio",Internal Displacement Monitoring Centre (IDMC),"displacement, internally displaced persons-idp",2023-12-14T02:43:33.420887,2026-02-05T11:22:41.431511,https://data.humdata.org/dataset/idmc-event-data-for-sgs,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+sgs,South Georgia and the South Sandwich Islands,f7ed5c11-d34d-4b59-978d-6057d7b0c4b5,hdx-hapi-sgs,HDX HAPI Data for South Georgia and the South Sandwich Islands,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,"conflict-violence, indicators",2024-10-24T21:52:49.227408,2026-02-05T08:51:44.243667,https://data.humdata.org/dataset/hdx-hapi-sgs,2,Other
+sgs,South Georgia and the South Sandwich Islands,ba18048d-d0a6-4171-a187-0db2662894b9,south-georgia-and-the-south-sandwich-islands-acled-conflict-data,South Georgia and the South Sandwich Islands - Conflict Events,"A weekly dataset providing the total number of reported political violence, civilian-targeting, and demonstration events in South Georgia and the South Sandwich Islands. Note: These are aggregated data files organized by country-year and country-month. To access full event data, please [register](https://acleddata.com/register/) to use the [Data Export Tool](https://acleddata.com/data-export-tool/) and [API](https://acleddata.com/download/2833/) on the ACLED website.",Armed Conflict Location & Event Data Project (ACLED),conflict-violence,2021-12-15T01:26:47.636729,2026-02-04T17:52:46.506190,https://data.humdata.org/dataset/south-georgia-and-the-south-sandwich-islands-acled-conflict-data,3,Other
+sgs,South Georgia and the South Sandwich Islands,891e6f72-d0b5-44b5-bd4c-5b177d157424,hdx-hapi-data-availability,HDX HAPI - Metadata: Data Availability,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+sgs,South Georgia and the South Sandwich Islands,d53a93b2-0b40-4962-b6be-7871043fc55f,whosonfirst-data-admin-sgs,South Georgia and the South Sandwich Islands: WOF Administrative Subdivisions and Human Settlements,"This dataset contains administrative polygons grouped by country (admin-0) with the following subdivisions according to Who's On First placetypes:  
+- macroregion (admin-1 including region)  
+- region (admin-2 including state, province, department, governorate)  
+- macrocounty (admin-3 including arrondissement)  
+- county (admin-4 including prefecture, sub-prefecture, regency, canton, commune)  
+- localadmin (admin-5 including municipality, local government area, unitary authority, commune, subu",Who's On First,"administrative boundaries-divisions, geodata, populated places-settlements, population",2024-04-12T13:53:23.874742,2025-10-01T14:07:51.069422,https://data.humdata.org/dataset/whosonfirst-data-admin-sgs,1,Creative Commons Attribution International (CC BY)
+sgs,South Georgia and the South Sandwich Islands,12a4f6ee-2a56-420b-951d-88eea49248fc,kontur-boundaries-south-georgia-and-south-s-s,South Georgia And South S.S.: Administrative Division with Aggregated Population,"South Georgia And South S.S. administrative division with aggregated population. Built from [Kontur Population: Global Population Density for 400m H3 Hexagons](https://data.humdata.org/dataset/kontur-population-dataset) on top of [OpenStreetMap](https://www.openstreetmap.org) administrative boundaries data. Enriched with HASC codes for regions taken from Wikidata.  
+Global version of boundaries dataset: [Kontur Boundaries: Global administrative division with aggregated population](https://data.",Kontur,"administrative boundaries-divisions, baseline population, geodata",2022-04-15T11:10:46.266235,2025-08-26T11:37:04.117087,https://data.humdata.org/dataset/kontur-boundaries-south-georgia-and-south-s-s,3,Open Database License (ODC-ODbL)
+sgs,South Georgia and the South Sandwich Islands,550bebb2-500a-487f-9cae-ca2212e4b54f,south-georgia-and-the-south-sandwich-islands-road-surface-data,South Georgia and the South Sandwich Islands: Road Surface Data,"
+                
+                This dataset provides detailed information on road surfaces from OpenStreetMap (OSM) data, distinguishing between **paved** and **unpaved** surfaces across the region.
+                This information is based on road surface prediction derived from hybrid deep learning approach. For more information on Methods, refer to the [paper](http://arxiv.org/abs/2410.19874)
+                
+                  
+Roughly 0.0 million km of roads are mapped in OSM in this regi",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2024-11-19T10:22:17.857054,2025-08-26T13:07:08.799097,https://data.humdata.org/dataset/south-georgia-and-the-south-sandwich-islands-road-surface-data,2,odc-odbl

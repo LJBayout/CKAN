@@ -1,0 +1,63 @@
+country_code,country_name,dataset_id,dataset_name,title,description,organization,tags,created,modified,url,num_resources,license
+nepal-earthquake,Nepal Earthquake,bc439892-bf4a-479f-b24f-4077e38d7700,response-plan-coverage-nepal-earthquake,Response Plan Coverage - Nepal Earthquake,"Dataset with time-series indicators of FTS summary data. There are five indicators available:
+
+* Total Funding to the Emergency: Nepal Earthquake - April 2015 (Pledges)
+* Total Funding to the Emergency: Nepal Earthquake - April 2015 (Funding)
+* Nepal Earthquake Flash Appeal 2015 - Overview of Requirements and Funding (Requested)
+* Nepal Earthquake Flash Appeal 2015 - Overview of Requirements and Funding (Funding)
+* Nepal Earthquake Flash Appeal 2015 - Overview of Requirements and Funding (",HDX,"earthquake-tsunami, funding",2015-04-30T14:03:08.463381,2025-03-10T23:38:15.578173,https://data.humdata.org/dataset/response-plan-coverage-nepal-earthquake,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+nepal-earthquake,Nepal Earthquake,f10984bd-f80d-48c0-85d1-0ea1c0da6a8b,p-codes-of-administrative-units-nepal,P-codes of Administrative Units (Nepal),Excel worksheet with the p-codes for level 3 administrative units in Nepal.,ACAPS,"earthquake-tsunami, geodata",2015-04-25T18:53:49.578804,2024-05-29T13:57:34.171085,https://data.humdata.org/dataset/p-codes-of-administrative-units-nepal,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+nepal-earthquake,Nepal Earthquake,8d183bdd-db41-459c-ad0c-1b46cc1d0559,nepal-consolidated-3w,Nepal consolidated 3W,"Consolidated 3W data from OCHA Nepal, collected from the clusters and organisations involved in the response. Includes P-codes down to the District (ADM3) level, with some down to the VDC (ADM4) level.",OCHA Nepal (inactive),"earthquake-tsunami, hxl, who is doing what and where-3w-4w-5w",2015-05-06T12:31:43.850738,2023-05-02T10:24:29.231935,https://data.humdata.org/dataset/nepal-consolidated-3w,7,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+nepal-earthquake,Nepal Earthquake,50fce656-9dcd-41df-8ba9-ee2367651b29,radio-stations-in-earthquake-affected-areas,Radio Stations Status in Areas Affected by 2015 Nepal Earthquake,"This assessment of the radio stations in the areas affected by the Nepal earthquake includes information on station name, location, operating status, damage, and contact information. ",Internews (inactive),"affected population, earthquake-tsunami",2015-06-05T01:35:19.988364,2023-05-02T10:25:25.912908,https://data.humdata.org/dataset/radio-stations-in-earthquake-affected-areas,3,Creative Commons Attribution Share-Alike (CC BY-SA)
+nepal-earthquake,Nepal Earthquake,832bf772-c4df-4632-8160-cc7fd307c29c,nepal-digital-model-elevation-dem,Nepal Digital Model Elevation (DEM),This is Nepal digital model elevation with 90 meter resolution based on Shuttle Radar Topography Mission imagery clipped to Nepal boundary.,HDX,"earthquake-tsunami, geodata, topography",2015-04-28T15:36:04.324451,2025-03-10T23:37:55.736258,https://data.humdata.org/dataset/nepal-digital-model-elevation-dem,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+nepal-earthquake,Nepal Earthquake,a6df7be3-8fc9-4a55-8472-8cc567584b2d,nepal-landslides-location,Nepal: Landslides location,"Geodata of landslides from earthquake on 25 April, 2015. East of Dharapani, Manang District, Nepal (50 Kilometers Northwest of Epicenter)",HDX,"earthquake-tsunami, geodata, natural disasters",2015-05-06T16:18:51.552586,2025-03-10T23:40:14.736962,https://data.humdata.org/dataset/nepal-landslides-location,3,Public Domain / No restrictions (CC0)
+nepal-earthquake,Nepal Earthquake,2c626380-4c70-4396-b467-36d8916960cf,io,Nepal - IOM DTM Earthquake Dataset - Site assessment data,This data is about a preliminary assessment to displacement sites in Nepal 2015. This dataset contains rounds 1 through 5.,International Organization for Migration (IOM),"camp coordination and camp management-cccm, displacement, earthquake-tsunami, internally displaced persons-idp",2015-05-01T08:58:41.318547,2023-06-24T20:35:07.633852,https://data.humdata.org/dataset/io,2,Other
+nepal-earthquake,Nepal Earthquake,973b9d19-293e-4b77-bc88-2d543dae9ee2,disaster-atlas,Nepal Earthquake Disaster Atlas,Web Map for access and download of MGRS based Disaster Atlases in support of ongoing Nepal Earthquake operations,US National Geospatial-Intelligence Agency (inactive),"earthquake-tsunami, geodata, natural disasters",2015-05-04T16:29:12.905245,2023-08-29T13:38:15.062263,https://data.humdata.org/dataset/disaster-atlas,1,Public Domain / No restrictions (CC0)
+nepal-earthquake,Nepal Earthquake,498670ca-dc8e-4799-b639-1371fb74894f,http-nepal-nga-opendata-arcgis-com-datasets-eb0bba9bbb0d46c69b4bdf541ea2300e-0,Latest NGA Damage Assessments Points,"NGA Damage Assessment Centroids, IDP Camps, Coverd Roads Nepal Earthquake",US National Geospatial-Intelligence Agency (inactive),"damage assessment, earthquake-tsunami, geodata, internally displaced persons-idp",2015-04-30T03:39:32.742053,2023-08-29T13:31:56.563503,https://data.humdata.org/dataset/http-nepal-nga-opendata-arcgis-com-datasets-eb0bba9bbb0d46c69b4bdf541ea2300e-0,1,Public Domain / No restrictions (CC0)
+nepal-earthquake,Nepal Earthquake,517cc2d6-d8a8-4595-96b4-37723623e2e9,nep-earthquake-topline-figure,Nepal Earthquake Topline Figures,"Topline figures dataset for the Nepal Earthquake crisis page.
+
+Figures for Number of People in Need of Assistance are sourced from the UN RCO (Nepal) [situation reports](https://www.humanitarianresponse.info/en/operations/nepal/documents/document-type/situation-report/organizations/united-nations-resident-coordinators-office/organizations/united-nations-office-coordination-humanitarian-affairs).
+
+",HDX,"earthquake-tsunami, indicators",2015-04-25T16:11:01.076330,2025-09-05T02:00:11.500536,https://data.humdata.org/dataset/nep-earthquake-topline-figure,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+nepal-earthquake,Nepal Earthquake,59269deb-c9fa-4f29-9ce3-c494a4046a95,scnepal-agency-data,Shelter Cluster Nepal Agency Data Tracker & Reports,"The Shelter Cluster Nepal agency data tracker and reports file is a compilation of all partner agency data on distribution, training, and cash and the planning status of these items for the 2015 Nepal Earthquake. The data has been submitted in the Shelter Cluster template since the beginning to the the most recent update is updated every Tuesday and Friday. This data is going through an ongoing validation process to identify inaccurate data, missing agencies and quality control. We would greatly",Global Shelter Cluster (inactive),"cluster system, earthquake-tsunami, shelter",2015-06-05T06:20:25.294468,2023-05-02T10:25:31.307927,https://data.humdata.org/dataset/scnepal-agency-data,1,Open Database License (ODC-ODbL)
+nepal-earthquake,Nepal Earthquake,957ec564-8075-460d-aa65-6222480c76e3,earthquake-mapping-from-drones-in-gairagaun-pubichauki-rural-municipality-ward-3-doti-nepal,"Earthquake impact mapping from drones in Gairagaun, Pubichauki rural municipality ward-3, Doti, Nepal (November 2022)","Earthquake impacts mapping from drone data in Nepal (Gairagaun, Pubichauki rural municipality ward-3, Doti) from GLOBHE Crowddroner. The dataset includes high-resolution actionable drone data showing the area impacted from the earthquakes of early November 2022.
+
+Reference: https://reliefweb.int/disaster/eq-2022-000358-npl
+
+MORE CROWDDRONING BY GLOBHE
+
+Web: https://globhe.com/
+
+Facebook: https://www.facebook.com/Crowddroning
+
+Twitter: https://twitter.com/globhedrones
+
+Instagram: http",Globhe Drones,,2022-12-16T16:30:54.377362,2023-03-10T13:52:23.914741,https://data.humdata.org/dataset/earthquake-mapping-from-drones-in-gairagaun-pubichauki-rural-municipality-ward-3-doti-nepal,1,Creative Commons Attribution International (CC BY)
+nepal-earthquake,Nepal Earthquake,d7b1a27c-dd13-42d4-bb79-1416691da55f,earthquake-impacts-mapping-in-nepal-november-2022,"Earthquake impact mapping from drones in Sayapada, Chaurpati-0, Achham, Nepal (November 2022)","Earthquake impacts mapping in Nepal (Sayapada, Chaurpati-0, Achham) from GLOBHE Crowddroner. The dataset includes high-resolution actionable drone data showing the area impacted from the earthquakes of early November 2022.
+
+Reference: https://reliefweb.int/disaster/eq-2022-000358-npl
+
+MORE CROWDDRONING BY GLOBHE
+
+Web: https://globhe.com/
+
+Facebook: https://www.facebook.com/Crowddroning
+
+Twitter: https://twitter.com/globhedrones
+
+Instagram: https://www.instagram.com/globhedrones/
+
+L",Globhe Drones,,2022-12-16T16:05:39.008191,2023-03-10T13:51:09.558003,https://data.humdata.org/dataset/earthquake-impacts-mapping-in-nepal-november-2022,4,Creative Commons Attribution International (CC BY)
+nepal-earthquake,Nepal Earthquake,15375f57-9a9a-4449-95aa-5e8a76ba3c11,earthquake-impact-mapping-from-drones-in-sanfebagar-achham-district-nepal-november-2022,"Earthquake impact mapping from drones in Sanfebagar, Achham District, Nepal (November 2022)","Earthquake impacts mapping from drone data in Nepal (Sanfebagar, Achham District, Sudurpashchim Province) from GLOBHE Crowddroner. The dataset includes high-resolution actionable drone data showing the area impacted from the earthquakes of early November 2022.
+
+Reference: https://reliefweb.int/disaster/eq-2022-000358-npl 
+
+MORE CROWDDRONING BY GLOBHE
+
+Web: https://globhe.com/
+
+Facebook: https://www.facebook.com/Crowddroning
+
+Twitter: https://twitter.com/globhedrones
+
+Instagram: https",Globhe Drones,,2022-12-19T17:46:01.239352,2023-03-10T13:48:46.881298,https://data.humdata.org/dataset/earthquake-impact-mapping-from-drones-in-sanfebagar-achham-district-nepal-november-2022,5,Creative Commons Attribution International (CC BY)

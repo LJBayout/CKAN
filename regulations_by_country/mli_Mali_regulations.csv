@@ -1,0 +1,487 @@
+country_code,country_name,dataset_id,dataset_name,title,description,organization,tags,created,modified,url,num_resources,license
+mli,Mali,15d76388-51ee-4321-9b60-c30a123ac745,worldpop-population-density-for-mali,Mali - Population Density,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>
+Datasets are available to download in Geotiff and ASCII XYZ format at a <u>resolution of 30 arc-seconds (approximately 1km at the equator)</u>
+<br/> 
+
+-Unconstraine",WorldPop,"baseline population, geodata",2020-11-24T05:54:06.167370,2025-08-26T11:40:14.652097,https://data.humdata.org/dataset/worldpop-population-density-for-mali,20,Other
+mli,Mali,b4b957c5-46d2-47dd-911b-00f9d003e94c,who-data-for-mali,Mali - Health Indicators,"This dataset contains data from WHO's [data portal](https://www.who.int/gho/en/) covering the following categories:  
+  
+Air pollution, Antimicrobial resistance (AMR), Assistive technology, Child mortality, Dementia diagnosis, treatment and care, Dementia policy and legislation, Environment and health, Foodborne Diseases Estimates, Global Dementia Observatory (GDO), Global Health Estimates: Life expectancy and leading causes of death and disability, Global Information System on Alcohol and Healt",World Health Organization,"disability, disease, environment, health, hxl, indicators, malaria, maternity, mental health, nutrition, vaccination-immunization, women",2024-06-27T13:04:19.446269,2025-02-07T17:29:41.788433,https://data.humdata.org/dataset/who-data-for-mali,38,Other
+mli,Mali,23219f38-e296-4aa8-9cc6-a3f0381efa2e,emdat-country-profiles-mli,"EM-DAT - Country Profiles, Mali","# Aggregated figures for natural hazard related events in EM-DAT: *Mali*
+
+Documentation on the Country Profiles [available here](https://doc.emdat.be/docs/data-accessibility/#the-humanitarian-data-exchange-hdx-em-dat-country-profiles)
+
+How to cite the EM-DAT Project [here](https://doc.emdat.be/docs/introduction/#how-to-cite)
+
+Main dataset on HDX: [EM-DAT - Country Profiles](https://data.humdata.org/dataset/emdat-country-profiles)
+
+More on the EM-DAT database :  [website](https://www.emdat.be) / ",Centre for Research on the Epidemiology of Disasters,"affected population, economics, fatalities, hxl, natural disasters",2025-06-17T10:54:21.488492,2026-02-06T02:00:46.002158,https://data.humdata.org/dataset/emdat-country-profiles-mli,1,Other
+mli,Mali,955eb805-cf29-4228-83a6-571e7029d463,world-bank-private-sector-indicators-for-mali,Mali - Private Sector,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-mali) on HDX.
+
+Private markets drive economic growth, tapping initiative and investment to create productive jobs and raise incomes. Trade is also a driver of economic growth as it integrates developing countries into the world economy and generates benefits for their people.  Data on the private sector a",World Bank Group,"economics, hxl, indicators",2019-11-19T19:29:26.700699,2026-01-27T21:54:53.329224,https://data.humdata.org/dataset/world-bank-private-sector-indicators-for-mali,2,Creative Commons Attribution International (CC BY)
+mli,Mali,a87b1a42-6798-4683-b60f-dfd98802ccbe,who-data-for-mli,Mali - Health Indicators,"This dataset contains data from WHO's [data portal](https://www.who.int/gho/en/) covering the following categories:  
+  
+Adolescent, Ageing, Air pollution, Assistive technology, Child, Child mortality, Cross-cutting, Dementia diagnosis, treatment and care, Environment and health, Food safety, Global Dementia Observatory (GDO), Global Health Estimates: Life expectancy and leading causes of death and disability, Global Information System on Alcohol and Health, Global Patient Safety Observatory, Gl",World Health Organization,"disability, disease, environment, health, hxl, indicators, malaria, maternity, mental health, nutrition, vaccination-immunization",2017-07-27T17:15:41.045271,2026-01-15T17:37:14.995100,https://data.humdata.org/dataset/who-data-for-mli,35,Other
+mli,Mali,294d2472-78d4-4532-aea8-0234986a27ef,worldpop-pregnancies-for-mali,Mali - Pregnancies,"The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of pregnancies to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age, age-specific fertility rates, still births and abortions to map the estimated distributions of pregnancies for each 1x1km grid square across all low and middle income countries. Furt",WorldPop,"geodata, maternity",2019-05-27T12:55:33.953188,2025-08-26T12:06:28.853606,https://data.humdata.org/dataset/worldpop-pregnancies-for-mali,2,Other
+mli,Mali,69b250df-848e-4de3-a475-d67d90f7a26b,worldpop-births-for-mali,Mali - Births,"The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of live births to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age and age-specific fertility rates to map the estimated distributions of births for each 1x1km grid square across all low and middle income countries. Further details on the methods can",WorldPop,"births, geodata",2019-05-27T12:51:00.489101,2025-08-26T13:30:26.333394,https://data.humdata.org/dataset/worldpop-births-for-mali,2,Other
+mli,Mali,b7b2cb51-e29c-4bcb-96f8-6954aa5bb9ec,worldpop-population-counts-for-mali,Mali - Population Counts,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+Bespoke methods used to produce datasets for specific individual countries are available through the <b>WorldPop Open Population Repository (WOPR)</b> link below. ",WorldPop,"baseline population, geodata",2017-07-20T09:03:19.388796,2025-08-26T15:51:06.423403,https://data.humdata.org/dataset/worldpop-population-counts-for-mali,32,Other
+mli,Mali,295d3049-7f05-4c1b-bc43-79ce03bbad47,worldpop-age-and-gender-structures-for-mali,Mali - Age and gender structures,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+
+A description of the modelling methods used for age and gender structures can be found in 
+<a href=""https://pophealthmetrics.biomedcentral.com/articles/10.1186/1478-7954-11-11"" target=""",WorldPop,"baseline population, demographics, geodata",2019-05-27T13:03:13.509895,2025-11-25T09:06:12.609611,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-for-mali,180,Other
+mli,Mali,0d089fa0-3567-4b01-9c03-39d340ff34e3,ebola-cases-2014,Number of Ebola Cases and Deaths in Affected Countries,"Total number of probable, confirmed and suspected Ebola cases and deaths in Guinea, Liberia, Sierra Leone, Nigeria, Senegal, Mali, Spain USA, UK and Italy according to [Ebola Data and Statistics](http://apps.who.int/ebola/ebola-situation-reports). 
+
+* The resources contain two references to Liberia: Liberia and Liberia 2. Liberia contain reported before May 9, 2015. **Liberia 2 refers to cases reported after May 9, 2015.**
+* The resources contain two references to Guinea: Guinea and Guinea 2.",HDX,"disease, epidemics-outbreaks, health",2014-09-04T21:24:40.916754,2025-03-10T23:39:08.979792,https://data.humdata.org/dataset/ebola-cases-2014,3,Other
+mli,Mali,fb62939f-3ace-40c3-bd84-265f92b3d0cf,dhs-subnational-data-for-mali,Mali - Subnational Demographic and Health Data,"Contains data from the [DHS data portal](https://api.dhsprogram.com/). There is also a dataset containing [Mali - National Demographic and Health Data](https://data.humdata.org/dataset/dhs-data-for-mali) on HDX.
+
+The DHS Program Application Programming Interface (API) provides software developers access to aggregated indicator data from The Demographic and Health Surveys (DHS) Program. The API can be used to create various applications to help analyze, visualize, explore and disseminate data on ",The DHS Program,"demographics, health, hxl",2020-01-27T18:34:43.270842,2026-01-20T15:42:29.437945,https://data.humdata.org/dataset/dhs-subnational-data-for-mali,45,Other
+mli,Mali,2826c3fc-1f30-4742-aad5-7053f8c6535e,world-bank-gender-indicators-for-mali,Mali - Gender,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-mali) on HDX.
+
+Gender equality is a core development objective in its own right. It is also smart development policy and sound business practice. It is integral to economic growth, business growth and good development outcomes. Gender equality can boost productivity, enhance prospects for the next generat",World Bank Group,"gender, hxl, indicators",2019-11-19T19:29:57.440954,2026-01-27T21:55:14.497163,https://data.humdata.org/dataset/world-bank-gender-indicators-for-mali,2,Creative Commons Attribution International (CC BY)
+mli,Mali,2ae89a4b-c30f-4f55-b7ba-a860ee873034,world-bank-public-sector-indicators-for-mali,Mali - Public Sector,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-mali) on HDX.
+
+Effective governments improve people's standard of living by ensuring access to essential services –  health, education, water and sanitation, electricity, transport – and the opportunity to live and work in peace and security. Data here includes World Bank staff assessments of country perf",World Bank Group,"economics, hxl, indicators",2019-11-19T19:29:34.117855,2026-01-27T21:54:58.292859,https://data.humdata.org/dataset/world-bank-public-sector-indicators-for-mali,2,Creative Commons Attribution International (CC BY)
+mli,Mali,5ffb79be-a48e-4d68-a345-3617745fa1c4,number-of-health-care-workers-deaths-by-edv,Number of ebola health-care worker deaths,"Cumulative number of health-care workers that died from Ebola infection. Extracted from [WHO: Ebola Response Roadmap Situation Reports](http://apps.who.int/ebola/ebola-situation-reports), the latest of which was on [4 November 2015](http://apps.who.int/ebola/current-situation/ebola-situation-report-4-november-2015).",HDX,"disease, epidemics-outbreaks, health",2014-10-30T22:26:42.892427,2025-03-10T23:38:05.991369,https://data.humdata.org/dataset/number-of-health-care-workers-deaths-by-edv,2,Other
+mli,Mali,2f564400-943b-4c46-9c65-a447355c8587,number-of-health-care-workers-infected-with-edv,Number of health-care workers infected with Ebola,"Cumulative number of health-care workers infected with Ebola. Extracted from [WHO: Ebola Response Roadmap Situation Reports](http://apps.who.int/ebola/ebola-situation-reports), the last of which was on [4 November 2015](http://apps.who.int/ebola/current-situation/ebola-situation-report-4-november-2015).",HDX,"disease, epidemics-outbreaks, health",2014-10-28T17:43:08.565490,2025-03-10T23:37:26.751184,https://data.humdata.org/dataset/number-of-health-care-workers-infected-with-edv,2,Other
+mli,Mali,bea325c2-b95e-4f8b-b266-6486c9d42f83,dhs-data-for-mali,Mali - National Demographic and Health Data,"Contains data from the [DHS data portal](https://api.dhsprogram.com/). There is also a dataset containing [Mali - Subnational Demographic and Health Data](https://data.humdata.org/dataset/dhs-subnational-data-for-mali) on HDX.
+
+The DHS Program Application Programming Interface (API) provides software developers access to aggregated indicator data from The Demographic and Health Surveys (DHS) Program. The API can be used to create various applications to help analyze, visualize, explore and disse",The DHS Program,"demographics, health, hxl",2019-08-08T11:56:58.901886,2026-01-20T15:39:28.216786,https://data.humdata.org/dataset/dhs-data-for-mali,47,Other
+mli,Mali,2557f713-e8af-4ae8-9baf-8af5b9c28e8c,facebook-business-activity-trends-during-covid19,Facebook Business Activity Trends during COVID19,"Business Activity Trends During COVID-19 uses the rate that businesses post on Facebook compared to pre-crisis levels to measure how crisis events are affecting different economic sectors each day.
+
+Learn more details here: https://dataforgood.facebook.com/dfg/tools/business-activity-trends
+and 
+https://dataforgood.facebook.com/dfg/resources/business-activity-trends-methodology-paper",AI and Data for Good at Meta,"covid-19, economics",2023-05-15T20:30:27.885112,2025-11-19T10:30:26.106524,https://data.humdata.org/dataset/facebook-business-activity-trends-during-covid19,1,Creative Commons Attribution International (CC BY)
+mli,Mali,ff44e27d-0496-4fbe-ae1b-c1e7cd6d4473,idmc-event-data-for-mli,Mali - Internal Displacements Updates (IDU) (event data),"Conflict and disaster population movement (flows) data for Mali.   
+  
+The **IDU (Internal Displacement Updates) dataset**, provided by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), offers timely event data and provisional information on new internal displacements caused by conflicts and disasters. Representing the most recent available information over a 180-day time period, the IDU is updated daily and focuses on ""flows"" (new displacements).  
+  ",Internal Displacement Monitoring Centre (IDMC),"conflict-violence, displacement, internally displaced persons-idp",2023-12-14T02:37:43.521893,2026-02-05T11:23:58.689299,https://data.humdata.org/dataset/idmc-event-data-for-mli,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,3b2b880d-ca72-4114-8394-411bcc3107db,idmc-idp-data-mli,Mali - Internal Displacements (New Displacements) – IDPs,"The [Global Internal Displacement Database (GIDD)](http://www.internal-displacement.org/database/displacement-data), maintained by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), provides comprehensive, validated annual estimates of internal displacement worldwide. It defines internally displaced persons (IDPs) in line with the [1998 Guiding Principles](https://www.internal-displacement.org/internal-displacement/guiding-principles-on-internal-displac",Internal Displacement Monitoring Centre (IDMC),"conflict-violence, displacement, hxl, internally displaced persons-idp, natural disasters",2017-09-04T10:08:19.347575,2025-07-21T07:51:28.399131,https://data.humdata.org/dataset/idmc-idp-data-mli,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,a2034ec0-979a-4fc3-b491-4f71223be660,ngenirs-project-passive-case-detection-in-mopti-mali,"NgenIRS Project passive case detection in Mopti, Mali","Monthly malaria surveillance data from DHIS2.
+",Private Sector for Resilience and Collaboration,"disease, health",2021-05-07T17:27:27.940735,2025-04-10T14:44:53.112796,https://data.humdata.org/dataset/ngenirs-project-passive-case-detection-in-mopti-mali,1,Other
+mli,Mali,3f9393fc-c6f6-485c-ac54-f2cb15fe795a,ngenirs-project-passive-case-detection-in-segou-mali,"NgenIRS Project passive case detection in Segou, Mali","Monthly malaria surveillance data from DHIS2.
+",Private Sector for Resilience and Collaboration,"disease, health",2021-05-07T17:22:08.039444,2025-04-10T14:44:52.707088,https://data.humdata.org/dataset/ngenirs-project-passive-case-detection-in-segou-mali,1,Other
+mli,Mali,4138b16e-f67d-457d-9698-2283472aa6e1,grid3-mli-settlement-extents-v3-0,GRID3 MLI - Settlement Extents v3.0,"The GRID3 MLI - Settlement Extents v3.0 consists of a geographic representation of settlements in Mali, in two forms:
+(1) settlement polygons, and 
+(2) spatial points depicting the centroids of settled grid cells at 3-arc seconds (or ~100 meters) contained within settlement polygons. 
+
+Both layers include attributes as described in the codebooks. 
+
+The current version supersedes GRID3 Mali Settlement Extents, Version 02; the following changes were made:
+(1) Development of a new methodolog",GRID3,"geodata, populated places-settlements",2024-11-25T17:10:31.669720,2025-04-15T17:12:26.495574,https://data.humdata.org/dataset/grid3-mli-settlement-extents-v3-0,3,Creative Commons Attribution Share-Alike (CC BY-SA)
+mli,Mali,84187908-5f1a-4e2a-ada4-b4d441200853,gar15-global-exposure-dataset-for-mali,GAR15 Global Exposure Dataset for Mali,"The GAR15 global exposure database is based on a top-down approach where statistical information including socio-economic, building type, and capital stock at a national level are transposed onto the grids of 5x5 or 1x1 using geographic distribution of population data and gross domestic product (GDP) as proxies.",United Nations Office for Disaster Risk Reduction (UNDRR),"disaster risk reduction-drr, geodata, hazards and risk",2016-01-14T11:08:24.475600,2023-05-16T04:19:17.691740,https://data.humdata.org/dataset/gar15-global-exposure-dataset-for-mali,1,Other
+mli,Mali,7e59f09f-dd29-42d9-8018-632fa6d1ce72,unesco-data-for-mali,Mali - Education Indicators,"Education indicators for Mali.
+
+Contains data from the UNESCO Institute for Statistics [bulk data service](http://data.uis.unesco.org) covering the following categories: SDG 4 Global and Thematic (made 2025 February), Other Policy Relevant Indicators (made 2025 February), Demographic and Socio-economic (made 2025 February)",UNESCO,"demographics, education, hxl, indicators, socioeconomics, sustainable development, sustainable development goals-sdg",2019-09-21T10:51:26.601099,2025-05-09T06:01:42.091829,https://data.humdata.org/dataset/unesco-data-for-mali,9,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,e52dc8e3-8813-447c-bc34-0c67cdd8a041,afdb-country-policy-and-institutional-assessment-2013,"AfDB Country Policy and Institutional Assessment, 2013","AfDB Country Policy and Institutional Assessment, 2013
+",African Development Bank Group,africa,2016-11-08T18:34:49.655064,2021-09-22T14:02:14.911833,https://data.humdata.org/dataset/afdb-country-policy-and-institutional-assessment-2013,1,Creative Commons Attribution International (CC BY)
+mli,Mali,dc9f2ca4-8b62-4747-89b1-db426ce617a0,climate-change-opinion-survey,Climate Change Opinion Survey,"In partnership with Yale, Meta launched a climate change opinion survey that explores public climate change knowledge, attitudes, policy preferences, and behaviors. 2023 aggregated survey responses now available.
+
+ The 2022 survey includes respondents from nearly 200 countries and territories. We are sharing country level data from this survey, providing policymakers, research institutions, and nonprofits with an international view of public climate change opinion.
+
+For more information plea",AI and Data for Good at Meta,"climate-weather, environment",2021-06-24T19:32:44.994175,2025-11-19T10:30:08.097998,https://data.humdata.org/dataset/climate-change-opinion-survey,6,Public Domain / No restrictions (CC0)
+mli,Mali,42b16840-3a56-4a20-9314-7aa171f1136c,global-mpi,Global Multidimensional Poverty Index,"The global Multidimensional Poverty Index provides the only comprehensive measure available for non-income poverty, which has become a critical underpinning of the SDGs. The global Multidimensional Poverty Index (MPI) measures multidimensional poverty in over 100 developing countries, using internationally comparable datasets and is updated annually. The measure captures the acute deprivations that each person faces at the same time using information from 10 indicators, which are grouped into th",Oxford Poverty & Human Development Initiative,"development, education, health, hxl, indicators, mortality, nutrition, poverty, socioeconomics, sustainable development goals-sdg, water sanitation and hygiene-wash",2024-11-05T12:48:36.172250,2025-11-13T19:36:00.119882,https://data.humdata.org/dataset/global-mpi,5,Public Domain / No restrictions (CC0)
+mli,Mali,30806e5d-18ea-43ff-ba0c-2c897cc5662b,mali-acled-conflict-data,Mali - Conflict Events,"A weekly dataset providing the total number of reported political violence, civilian-targeting, and demonstration events in Mali. Note: These are aggregated data files organized by country-year and country-month. To access full event data, please [register](https://acleddata.com/register/) to use the [Data Export Tool](https://acleddata.com/data-export-tool/) and [API](https://acleddata.com/download/2833/) on the ACLED website.",Armed Conflict Location & Event Data Project (ACLED),conflict-violence,2021-12-15T01:08:29.562354,2026-02-04T17:33:40.775788,https://data.humdata.org/dataset/mali-acled-conflict-data,3,Other
+mli,Mali,ea0b70b3-e4a1-4c03-8a33-c6cb6bfbe9d4,pastoral-sentinels,West and Central Africa - Pastoral Sentinels,"Data from pastoral sentinel sites collected as part of the Pastoral Early Warning and Surveillance System (PEWS).
+
+These data are freely accessible for humanitarian or research purposes. Any commercial exploitation of this data is prohibited. No compensation can be demanded in exchange for the dissemination of this data.
+
+Action Against Hunger (ACF), Veterinaries Without Borders Belgium (VSF-B), The World Bank, the Albert II of Monaco Foundation, the ACF Research Fund, the European Union, Ac",Action Against Hunger ACF - Regional Office for West and Central Africa ROWCA,agriculture-livestock,2025-08-15T08:37:20.212710,2026-01-28T10:37:30.277208,https://data.humdata.org/dataset/pastoral-sentinels,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,83e137dc-7b11-465a-af28-02671b70bac2,hdro-data-for-mali,Mali - Human Development Indicators,"The aim of the Human Development Report is to stimulate global, regional and national policy-relevant discussions on issues pertinent to human development. Accordingly, the data in the Report require the highest standards of data quality, consistency, international comparability and transparency. The Human Development Report Office (HDRO) fully subscribes to the Principles governing international statistical activities.
+
+The HDI was created to emphasize that people and their capabilities should ",UNDP Human Development Reports Office (HDRO),"demographics, development, education, gender, health, indicators, socioeconomics",2020-04-29T10:41:42.659064,2026-01-01T11:00:05.154003,https://data.humdata.org/dataset/hdro-data-for-mali,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,740bc5ee-5215-43f6-851d-ae21eb4cd92e,unhabitat-ml-indicators,"Mali - Demographic, Health, Education and Transport indicators","The urban indicators data available here are analyzed, compiled and published by UN-Habitat’s Global Urban Observatory which supports governments, local authorities and civil society organizations to develop urban indicators, data and statistics. Urban statistics are collected through household surveys and censuses conducted by national statistics authorities. Global Urban Observatory team analyses and compiles urban indicators statistics from surveys and censuses.  Additionally, Local urban obs","United Nations Human Settlements Programmes, Data and Analytics Section","baseline population, education, health, hxl, indicators, transportation",2018-09-28T13:06:57.403123,2024-03-28T14:27:39.271649,https://data.humdata.org/dataset/unhabitat-ml-indicators,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,6c093977-569e-47b5-a91f-018ce3089fa5,hdx-hapi-mli,HDX HAPI Data for Mali,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,"baseline population, climate-weather, conflict-violence, displacement, economics, education, food security, funding, hazards and risk, health, humanitarian needs overview-hno, indicators, internally displaced persons-idp, markets, migration, operational presence, people in need-pin, poverty, refugees, returnees, who is doing what and where-3w-4w-5w",2024-10-24T21:47:28.558160,2026-02-05T08:50:53.903650,https://data.humdata.org/dataset/hdx-hapi-mli,14,Other
+mli,Mali,e376a58e-406a-4c7e-ab81-3e40a9d1f08a,world-bank-trade-indicators-for-mali,Mali - Trade,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-mali) on HDX.
+
+Trade is a key means to fight poverty and achieve the Millennium Development Goals, specifically by improving developing country access to markets, and supporting a rules based, predictable trading system. In cooperation with other international development partners, the World Bank launched",World Bank Group,"hxl, indicators, trade",2019-11-19T19:30:30.045804,2026-01-27T21:58:52.583448,https://data.humdata.org/dataset/world-bank-trade-indicators-for-mali,2,Creative Commons Attribution International (CC BY)
+mli,Mali,352671b2-4ac3-47e1-b0b1-c71bafdcf639,world-bank-poverty-indicators-for-mali,Mali - Poverty,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-mali) on HDX.
+
+For countries with an active poverty monitoring program, the World Bank—in collaboration with national institutions, other development agencies, and civil society—regularly conducts analytical work to assess the extent and causes of poverty and inequality, examine the impact of growth and p",World Bank Group,"hxl, indicators, poverty",2019-11-19T19:29:18.408146,2026-01-27T21:54:47.920859,https://data.humdata.org/dataset/world-bank-poverty-indicators-for-mali,2,Creative Commons Attribution International (CC BY)
+mli,Mali,0d6f43f1-f3b2-4443-894e-bc3e10109474,world-bank-economy-and-growth-indicators-for-mali,Mali - Economy and Growth,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-mali) on HDX.
+
+Economic growth is central to economic development. When national income grows, real people benefit. While there is no known formula for stimulating economic growth, data can help policy-makers better understand their countries' economic situations and guide any work toward improvement. Dat",World Bank Group,"economics, hxl, indicators",2019-11-19T19:27:44.237374,2026-01-27T21:51:22.564192,https://data.humdata.org/dataset/world-bank-economy-and-growth-indicators-for-mali,2,Creative Commons Attribution International (CC BY)
+mli,Mali,38a214f3-83a9-455b-957b-4866c659ad25,mli-ghsl,Mali: Copernicus Global Human Settlement Layer (GHSL),"Open and free data for assessing the human presence on the planet.  
+The Global Human Settlement Layer (GHSL) project produces global spatial information, evidence-based analytics, and knowledge describing the human presence on the planet. The GHSL relies on the design and implementation of spatial data processing technologies that allow automatic data analytics and information extraction from large amounts of heterogeneous geospatial data including global, fine-scale satellite image data strea",Copernicus,"facilities-infrastructure, populated places-settlements, population",2025-01-09T17:11:12.178926,2025-01-09T17:11:15.607227,https://data.humdata.org/dataset/mli-ghsl,2,Creative Commons Attribution International (CC BY)
+mli,Mali,089b167e-8657-4741-9d40-6c58d37f459b,who-historical-data-for-mli,Mali - Historical Health Indicators,This dataset contains historical data from WHO's [data portal](https://www.who.int/gho/en/).,World Health Organization,"hxl, indicators",2024-06-26T00:39:27.105885,2025-02-07T17:25:16.677093,https://data.humdata.org/dataset/who-historical-data-for-mli,1,Other
+mli,Mali,c2708b53-33be-45a9-b847-80217ae21308,mali-mpi,Mali Multidimensional Poverty Index,"The global Multidimensional Poverty Index provides the only comprehensive measure available for non-income poverty, which has become a critical underpinning of the SDGs. The global Multidimensional Poverty Index (MPI) measures multidimensional poverty in over 100 developing countries, using internationally comparable datasets and is updated annually. The measure captures the acute deprivations that each person faces at the same time using information from 10 indicators, which are grouped into th",Oxford Poverty & Human Development Initiative,"development, education, health, hxl, indicators, mortality, nutrition, poverty, socioeconomics, sustainable development goals-sdg, water sanitation and hygiene-wash",2020-09-10T13:51:46.514417,2025-11-13T19:36:58.796727,https://data.humdata.org/dataset/mali-mpi,2,Public Domain / No restrictions (CC0)
+mli,Mali,c8ce7ed3-ef5f-46fc-821f-6fa6d566e075,faostat-food-prices-for-mali,Mali - Food Prices,"Food Prices for Mali.
+
+Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json) covering the following categories: Consumer Price Indices, Deflators, Exchange rates, Producer Prices",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators",2020-05-04T09:12:56.422840,2026-02-02T12:19:49.432714,https://data.humdata.org/dataset/faostat-food-prices-for-mali,5,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,9c1d5a4d-af05-48b2-b2d5-cbbb4547c5b9,wfp_ica_mli_2017,"Mali: Integrated Context Analysis (ICA), 2017","
+    The ICA is a process of consultations supported by mapped-out data that produces a strategic plan describing where different combinations of programme themes are appropriate to achieve goals of reducing food insecurity and climate related shock risk.
+
+The ICA combines multi-year food security trends with natural shock risk data to highlight sub-national areas where different programme strategies make sense. Food security trend maps shows areas where safety nets can address regular food inse",WFP - World Food Programme,"geodata, hazards and risk",2023-10-24T10:07:26.519254,2025-12-11T10:12:14.012400,https://data.humdata.org/dataset/wfp_ica_mli_2017,29,Open Database License (ODC-ODbL)
+mli,Mali,8326ed53-8f3a-47f9-a2aa-83ab4ecee476,global-hpc-hno,"Global Humanitarian Programme Cycle, Humanitarian Needs","This dataset contains standardised Humanitarian Needs Overview data taken from the OCHA HPC Tools system which is under active development. For more detailed but less standardized data on humanitarian needs, see the [Humanitarian Needs Overview data series](https://data.humdata.org/dataset/?dataseries_name=Humanitarian+Needs+Overview).",OCHA Humanitarian Programme Cycle Tools (HPC Tools),"humanitarian needs overview-hno, hxl, people in need-pin",2024-08-14T00:01:21.675285,2026-02-05T10:31:05.043163,https://data.humdata.org/dataset/global-hpc-hno,3,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,76f2a2ea-ba50-40f5-b79c-db95d668b843,relative-wealth-index,Relative Wealth Index,"The Relative Wealth Index predicts the relative standard of living within countries using de-identified connectivity data, satellite imagery and other nontraditional data sources. The data is provided for 93 low and middle-income countries at 2.4km resolution.  Please cite / attribute any use of this dataset using the following: 
+Microestimates of wealth for all low- and middle-income countries
+Guanghua Chi, Han Fang, Sourav Chatterjee, Joshua E. Blumenstock
+Proceedings of the National Academ",AI and Data for Good at Meta,"economics, poverty, socioeconomics",2021-04-08T16:55:20.067275,2025-11-26T15:55:15.675313,https://data.humdata.org/dataset/relative-wealth-index,112,Other
+mli,Mali,27e3d1c6-c57a-4159-85a4-adb6b7aca6b9,cod-ps-global,OCHA Global Subnational Population Statistics,"Latest COD population statistics compiled at the admin level. The CSV files contain subnational p-codes, their corresponding administrative names, source organization, and reference dates where available. These are constructed from individual country level population files, which can be found using [this search](https://data.humdata.org/dataset/?dataseries_name=COD+-+Subnational+Population+Statistics) on HDX.",HDX,"baseline population, gender and age disaggregated data-gadd, hxl",2024-11-07T17:07:08.144858,2026-02-05T10:57:42.638159,https://data.humdata.org/dataset/cod-ps-global,5,Creative Commons Attribution International (CC BY)
+mli,Mali,d2ec62bb-5a93-436d-8297-88b3ee9b6818,cod-ab-mli,Mali - Subnational Administrative Boundaries,"Mali administrative level 0-2 boundaries (COD-AB) dataset version 03.  
+  
+This dataset is structured into 2 levels:  
+- Admin 1: 20 Région  
+- Admin 2: 160 Cercle  
+  
+  
+Note: The normal administrative level 2 feature type(s) are region (20 features) and cercle (160units).  
+  
+  
+Dates associated with this dataset:  
+- 10 June 2025: dataset reviewed for accuracy and completeness  
+- 04 September 2025: valid for use by the humanitarian community  
+- 13 May 2025: last edit to the dataset before",OCHA Field Information Services Section (FISS),"administrative boundaries-divisions, gazetteer, geodata",2015-01-30T13:54:46.637106,2026-01-27T13:35:54.001720,https://data.humdata.org/dataset/cod-ab-mli,4,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,891e6f72-d0b5-44b5-bd4c-5b177d157424,hdx-hapi-data-availability,HDX HAPI - Metadata: Data Availability,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,e9942071-bf80-4216-9175-044720b82e6f,fao-diem-monitoring-system-household-surveys-aggregated-data,FAO Data in Emergencies Monitoring System (DIEM),"The Food and Agriculture Organization of the United Nations (FAO) has developed a monitoring system in 26 food crisis countries to better understand the impacts of various shocks on agricultural livelihoods, food security and local value chains.  
+The Monitoring System consists of primary data collected from households on a periodic basis (more or less every four months, depending on seasonality). Data are collected through Computer-Assisted Telephone Interviews (CATI) and in-person surveys whe",Food and Agriculture Organization (FAO) of the United Nations,"agriculture-livestock, complex emergency-conflict-security, food security, livelihoods",2022-04-19T13:13:28.284549,2026-02-06T02:02:31.941679,https://data.humdata.org/dataset/fao-diem-monitoring-system-household-surveys-aggregated-data,4,Other
+mli,Mali,b704f489-6705-499a-b5f0-22eeb1184b0b,floodscan,FloodScan: Near Real-Time and Historical Flood Mapping,"FloodScan uses satellite data to map and monitor floods daily, helping compare current flood conditions with historical averages. This dataset contains two resources:   
+  
+ The first (hdx_floodscan_zonal_stats.xlsx) is a daily tabular dataset providing average FloodScan Standard Flood Extent Depiction (SFED) flood fraction (0-100%) per admin 1  and 2 level. Historical baseline values (SFED_BASELINE) are calculated per day-of-year from the last 10 years of historical data (non-inclusive of curre",JANUS Atmospheric and Environmental Research,"climate hazards, climate-weather, flooding, hydrology, natural disasters",2025-01-31T00:24:20.366932,2026-02-05T14:32:25.615005,https://data.humdata.org/dataset/floodscan,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,9b2e1d5b-0d0b-49a7-9668-c8f5e2ee9081,hdx-hapi-population,HDX HAPI - Geography & Infrastructure: Baseline Population,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+
+Warnings typically i",HDX Humanitarian API Data,"baseline population, gender and age disaggregated data-gadd, hxl",2024-10-24T21:32:52.767230,2026-02-05T10:57:44.847090,https://data.humdata.org/dataset/hdx-hapi-population,2,Creative Commons Attribution International (CC BY)
+mli,Mali,5ebd91f3-91e0-4ebf-828f-7d93b26977c1,hdx-hapi-humanitarian-needs,HDX HAPI - Affected People: Humanitarian Needs,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+
+Warnings typically i",HDX Humanitarian API Data,"humanitarian needs overview-hno, hxl, people in need-pin",2024-10-24T21:24:47.995044,2026-02-05T10:31:09.599688,https://data.humdata.org/dataset/hdx-hapi-humanitarian-needs,3,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,02995168-3644-4b78-92be-cdf67275b39d,shcchealthcare-dataset,Attacks on Health Care in Countries in Conflict (SHCC) Data,"This dataset contains agency- and open source events published in the Attacks on Health Care News Brief and included in the Safeguarding Health in Conflict Coalition (SHCC) annual reporting on violence against or obstruction of health care. This page is managed by SHCC member Insecurity Insight.
+
+Please get in touch if you are interested in curated datasets: info@insecurityinsight.org",Insecurity Insight,"aid worker security, conflict-violence, crisis-opt-israel-hostilities, health, health facilities, hxl, indicators",2018-05-16T18:35:39.876380,2025-05-20T11:54:59.376129,https://data.humdata.org/dataset/shcchealthcare-dataset,19,Creative Commons Attribution Share-Alike (CC BY-SA)
+mli,Mali,8bd3d109-d33d-4349-90c4-464c9d7ccb66,future-of-business-survey-aggregated-data,Small Business Surveys - Aggregated Data,"More than 200 million businesses use Facebook globally. The goal of our Small Business Surveys has been to learn about the unique perspectives, challenges and opportunities of small and medium-sized businesses (SMBs). Through 2022, the Future of Business Survey and the Global State of Small Business (GSoSB) Survey were conducted in partnership with the World Bank and Organisation for Economic Cooperation and Development.
+
+
+Aggregated country level data for each survey wave is available to the",AI and Data for Good at Meta,"covid-19, economics, gender, trade, water sanitation and hygiene-wash",2019-03-19T12:02:06.426498,2025-11-19T10:29:31.325980,https://data.humdata.org/dataset/future-of-business-survey-aggregated-data,36,Creative Commons Attribution International (CC BY)
+mli,Mali,856c326d-748c-43c2-89e4-8b25098a7340,hdx-hapi-national-risk,HDX HAPI - Coordination & Context: National Risk,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,hazards and risk,2024-10-24T21:27:58.820492,2026-02-05T08:39:53.216157,https://data.humdata.org/dataset/hdx-hapi-national-risk,1,Creative Commons Attribution International (CC BY)
+mli,Mali,ce21c7db-d8f0-40f8-adc2-452d2d2d105c,cod-ps-mli,Mali - Subnational Population Statistics,"Population of Mali 2018, disaggregated by admin 1 to 3 and by gender
+
+REFERENCE YEAR:  2018
+
+These tables are suitable for database or GIS linkage to the [Mali - Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-mli) layers.
+
+Projection based on 2009 population census
+
+Update history
+
+8 August 2019
+Addition of CSV files
+
+7 March 2018
+Initial upload
+
+Version history:
+
+7 August 2019
+Dataset renamed.  Administrative levels 0-2 established.
+
+10 May 2",OCHA Mali,"baseline population, gazetteer, gender and age disaggregated data-gadd",2018-03-07T09:52:03.417297,2025-07-22T20:39:28.144489,https://data.humdata.org/dataset/cod-ps-mli,6,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,1542b2e2-ffd1-4835-bc6f-a9e6dcf7421d,mali-settlements,Mali - Settlements,"The settlements dataset contains the location of cities, towns and villages in Mali.
+",OCHA Mali,"geodata, populated places-settlements",2015-09-01T02:58:41.623672,2025-09-08T01:25:40.601886,https://data.humdata.org/dataset/mali-settlements,3,Other
+mli,Mali,5308e99f-5e32-4bdf-a1ff-7b140326293d,hdx-hapi-poverty-rate,"HDX HAPI - Food Security, Nutrition & Poverty: Poverty Rate","This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,"education, health, hxl, indicators, poverty",2024-10-24T21:32:56.963830,2025-11-13T19:36:04.715230,https://data.humdata.org/dataset/hdx-hapi-poverty-rate,1,Public Domain / No restrictions (CC0)
+mli,Mali,5b89fc55-586d-485f-8526-3c7a9a1b0d90,hdx-hapi-operational-presence,HDX HAPI - Coordination & Context: Operational Presence,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+
+Warnings typically i",HDX Humanitarian API Data,"hxl, operational presence, who is doing what and where-3w-4w-5w",2024-10-24T21:24:55.471319,2026-02-03T18:15:14.220326,https://data.humdata.org/dataset/hdx-hapi-operational-presence,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,ea41f7c7-2ebe-456b-b5eb-e3e0ac8d708b,mali-baseline-assessment-data-iom-dtm,"Mali Displacement - [IDPs, Returnees] - Baseline Assessment [IOM DTM]","The dataset contains IDPs, returnees at sub national level. The dataset also has reason of displacement, origin and dates of multiple displacements.
+The context of displacement in Mali remains complex and fluid. Movements of IDPs currently residing in the southern regions to the northern regions continue to be reported. While some have indicated that they have returned definitively, other IDPs say they travel back and forth between the place of travel and the place of origin.",International Organization for Migration (IOM),"affected population, baseline population, displacement, hxl, internally displaced persons-idp, migration, populated places-settlements, refugees, returnees",2018-03-11T22:22:53.222499,2025-12-02T11:38:44.183910,https://data.humdata.org/dataset/mali-baseline-assessment-data-iom-dtm,44,Creative Commons Attribution International (CC BY)
+mli,Mali,dafa5639-d31d-4c7e-b3d9-d3ebdb676e56,mali-level-1-exposure-data,Mali: Level 1 Exposure Data,"This data was developed as part of the Modelling Exposure Through Earth
+Observation Routines (METEOR) project and is a Level 1, or a global-quality
+exposure data set. Minimal country-specific data was collected. The data is
+intended for CAT modeling and loss estimation. Repurposing this data for any
+reason other than assessing risk is not recommended. The data presents the
+estimated number of buildings, building area, and rebuilding value at a
+15-arcsecond grid resolution (approximately 50",Global Earthquake Model Foundation,"disaster risk reduction-drr, hazards and risk",2021-04-02T10:36:37.526006,2025-04-10T14:37:56.463974,https://data.humdata.org/dataset/mali-level-1-exposure-data,1,Other
+mli,Mali,8561fa86-b7bf-490e-a706-92f583ca6aaf,world-bank-science-and-technology-indicators-for-mali,Mali - Science and Technology,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-mali) on HDX.
+
+Technological innovation, often fueled by governments, drives industrial growth and helps raise living standards. Data here aims to shed light on countries technology base: research and development, scientific and technical journal articles, high-technology exports, royalty and license fees",World Bank Group,"economics, hxl, indicators",2019-11-19T19:29:38.269179,2026-01-27T21:55:00.307787,https://data.humdata.org/dataset/world-bank-science-and-technology-indicators-for-mali,2,Creative Commons Attribution International (CC BY)
+mli,Mali,57b70b26-62ad-421c-8834-a063359cb567,world-bank-energy-and-mining-indicators-for-mali,Mali - Energy and Mining,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-mali) on HDX.
+
+The world economy needs ever-increasing amounts of energy to sustain economic growth, raise living standards, and reduce poverty. But today's trends in energy use are not sustainable. As the world's population grows and economies become more industrialized, nonrenewable energy sources will ",World Bank Group,"development, energy, hxl, indicators",2019-11-19T19:28:27.366313,2026-01-27T21:51:59.714818,https://data.humdata.org/dataset/world-bank-energy-and-mining-indicators-for-mali,2,Creative Commons Attribution International (CC BY)
+mli,Mali,53dc3f10-6be3-4646-aa7e-fbfb96a11879,whosonfirst-data-admin-mli,Mali: WOF Administrative Subdivisions and Human Settlements,"This dataset contains administrative polygons grouped by country (admin-0) with the following subdivisions according to Who's On First placetypes:  
+- macroregion (admin-1 including region)  
+- region (admin-2 including state, province, department, governorate)  
+- macrocounty (admin-3 including arrondissement)  
+- county (admin-4 including prefecture, sub-prefecture, regency, canton, commune)  
+- localadmin (admin-5 including municipality, local government area, unitary authority, commune, subu",Who's On First,"administrative boundaries-divisions, geodata, populated places-settlements, population",2024-04-12T13:54:07.819453,2025-10-01T14:08:47.147672,https://data.humdata.org/dataset/whosonfirst-data-admin-mli,1,Creative Commons Attribution International (CC BY)
+mli,Mali,e959fe14-32dc-47ff-8b2b-708c51ca6c56,mali-accessibility-indicators,Mali - Accessibility Indicators,"This dataset provides insights into spatial accessibility to healthcare and
+education services across Mali. It has been created using free and
+open tools such as [openrouteservice](https://openrouteservice.org/) and open
+data sources, primarily [OpenStreetMap](https://www.openstreetmap.org/) (OSM).
+
+
+To assess accessibility to education and healthcare, we use travel-time 
+isochrones—polygons representing areas reachable within a given time or distance by 
+car. We overlay these isochrones with [W",HeiGIT (Heidelberg Institute for Geoinformation Technology),"education, health facilities, transportation",2025-12-19T19:35:53.361441,2026-01-04T22:13:17.194326,https://data.humdata.org/dataset/mali-accessibility-indicators,9,Creative Commons Attribution Share-Alike (CC BY-SA)
+mli,Mali,902b7c7d-d90a-4c52-8201-48af241ffc2c,faostat-food-security-indicators-for-mali,Mali - Food Security and Nutrition Indicators,"Food Security and Nutrition Indicators for Mali.
+
+Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json).",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators, nutrition",2019-03-10T11:06:58.193118,2026-02-02T12:19:55.396693,https://data.humdata.org/dataset/faostat-food-security-indicators-for-mali,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,4840229e-3375-4775-a858-8bbc2a3ee627,geodata-of-goudoubou-refugee-camp-seno-province-burkina-faso-january-14-2016,"Geodata of Goudoubou Refugee Camp, Seno Province, Burkina Faso","This map illustrates satellite detected shelters at the Goudoubou Refugee Camp in Seno Province, Burkina Faso, which hosts people from neighbouring Mali. As seen by the GeoEye-1 satellite on 30 October 2015, the camp contains a total of 2,669 structures within its 235.5 hectares. Of these structures, 476 are likely camp infrastructure buildings, 385 are improvised shelter structures, and 1,808 are identified as tent shelters. This is a preliminary analysis and has not yet been validated in the f",United Nations Satellite Centre (UNOSAT),"complex emergency-conflict-security, geodata",2016-02-18T23:06:47.560418,2025-11-21T09:23:13.528927,https://data.humdata.org/dataset/geodata-of-goudoubou-refugee-camp-seno-province-burkina-faso-january-14-2016,2,Other
+mli,Mali,d5ae7128-d30a-4917-b04f-ef0796f9cb86,geodata-of-mentao-refugee-camp-in-soum-district-sahel-province-burkina-faso-january-15-2016,"Geodata of Mentao Refugee camp in Soum District, Sahel Province, Burkina Faso","This map illustrates satellite-detected shelters and other buildings at the Mentao refugee camp in Soum District, Sahel Province, Burkina Faso as seen by the Pleiades satellite on 14 October 2015. The camp lies approximatively 50 km south of the Mali border and covers a total of 327 hectares.UNOSAT analyzed a total of  2,417 camp structures,  including 2,117 tent shelters and 201 improvised shelters as well as 99 administrative structures. This is a preliminary analysis and has not yet been vali",United Nations Satellite Centre (UNOSAT),"complex emergency-conflict-security, geodata",2016-02-18T23:06:49.289198,2025-11-21T10:23:40.673114,https://data.humdata.org/dataset/geodata-of-mentao-refugee-camp-in-soum-district-sahel-province-burkina-faso-january-15-2016,2,Other
+mli,Mali,66fd2ba6-65ec-43df-b693-0f83d2b65fd5,geodata-of-mbera-refugee-camp-bassikounou-south-eastern-mauritania-december-10-2015,"Geodata of Mbera Refugee Camp, Bassikounou, South-Eastern Mauritania","This map illustrates satellite-detected shelters and other buildings at the Mbera refugee camp in South Eastern Mauritania. As of 14 August 2015 a total of 11,327 shelters were detected, consisting of 497 administrative buildings, 2,968  improvised shelters and 7,862 tent shelters. The camp covers  a total of approximately 415.01 hectares. A variety of clinics, nutrition centers, schools, and other important features are also identified on the map, and based on information from UNHCR. This is a ",United Nations Satellite Centre (UNOSAT),"complex emergency-conflict-security, geodata",2015-12-21T19:45:25.595946,2025-08-26T13:31:49.019190,https://data.humdata.org/dataset/geodata-of-mbera-refugee-camp-bassikounou-south-eastern-mauritania-december-10-2015,2,Other
+mli,Mali,1c2d23cc-5431-407e-8a8b-85e27e0b3f19,wfp_ica_mli_2014,"Mali: Integrated Context Analysis (ICA), 2014","
+    The ICA is a process of consultations supported by mapped-out data that produces a strategic plan describing where different combinations of programme themes are appropriate to achieve goals of reducing food insecurity and climate related shock risk.
+
+The ICA combines multi-year food security trends with natural shock risk data to highlight sub-national areas where different programme strategies make sense. Food security trend maps shows areas where safety nets can address regular food inse",WFP - World Food Programme,"geodata, hazards and risk",2023-10-24T10:05:42.894126,2025-08-26T12:46:20.074848,https://data.humdata.org/dataset/wfp_ica_mli_2014,9,Open Database License (ODC-ODbL)
+mli,Mali,e9988552-74e4-4ff4-943f-c782ac8bca87,social-connectedness-index,Facebook Social Connectedness Index,"We use an anonymized snapshot of all active Facebook users and their friendship networks to measure the intensity of connectedness between locations. The Social Connectedness Index (SCI) quantifies the relative probability that two individuals from different geographies are Facebook friends, providing a large-scale measure of social ties across regions.
+
+This release updates the SCI with substantially expanded global coverage and finer geographic resolution, including new subnational units acr",AI and Data for Good at Meta,social media data,2020-06-02T14:34:04.892167,2026-02-05T17:26:52.973747,https://data.humdata.org/dataset/social-connectedness-index,10,Public Domain / No restrictions (CC0)
+mli,Mali,b20cd345-93fb-43bd-9c6e-7bc7d87b63eb,west-and-central-africa-administrative-boundaries-levels,West and Central Africa - Administrative boundaries levels 0 - 2 and Settlements,"West and Central Africa Administrative boundaries, administrative level 0 to 2. Notice: The boundaries and names shown and the designations used on these shapefiles do not imply official endorsement or acceptance by the United Nations.
+West and Central Africa settlements with administrative capitals",OCHA West and Central Africa (ROWCA),"africa, central africa, geodata, populated places-settlements, west africa",2017-09-26T12:53:39.581307,2025-05-05T11:09:54.170464,https://data.humdata.org/dataset/west-and-central-africa-administrative-boundaries-levels,8,Creative Commons Attribution International (CC BY)
+mli,Mali,b138131c-52d0-48c0-8351-ee1c21cadf34,cross-gender-ties,Cross Gender Ties,"Data from the paper ""Cross-Gender Social Ties Around the World"", which is available [here](https://drew-johnston.com/files/cross_gender_ties/Cross-Gender_Social_Ties_Around_the_World.pdf). ",AI and Data for Good at Meta,"economics, gender, men, social media data, socioeconomics, women",2025-01-22T15:26:20.362720,2026-02-04T14:02:38.332501,https://data.humdata.org/dataset/cross-gender-ties,12,Creative Commons Attribution International (CC BY)
+mli,Mali,eb1ba830-9464-43c8-9370-28cee0c99f5d,health-facilities-in-sub-saharan-africa,Health Facilities in Sub-Saharan Africa,"This master list of health facilities was developed from a variety of government and non-government sources from 50 countries in sub-Saharan Africa. It uses multiple geocoding methods to provide a comprehensive spatial inventory of 98 745 public health facilities. Each data record represents a health facility and has 8 descriptive variables – Location identifiers including: country, first level administrative division, latitude, longitude and LL source (source of the coordinates). Coordinates ar",HDX,"facilities-infrastructure, geodata, health, health facilities",2020-02-10T16:10:10.710718,2025-05-05T11:07:32.602087,https://data.humdata.org/dataset/health-facilities-in-sub-saharan-africa,2,Creative Commons Attribution International (CC BY)
+mli,Mali,61e24978-04cd-42fe-8c96-075e98bb7680,mli-ndvi-subnational,Mali: NDVI at Subnational Level,"This dataset contains dekadal NDVI indicators computed from NASA's Moderate Resolution Imaging Spectroradiometer (MODIS) collection 6.1 from the Aqua and Terra satellite aggregated by sub-national administrative units.
+
+Included indicators are (for each dekad):
+
+- 10 day NDVI (`vim`)  
+- NDVI long term average (`vim_lta`)
+- 10 day NDVI anomaly [%] (`viq`)
+
+The administrative units used for aggregation are based on WFP data and contain a Pcode reference attributed to each unit. The number",WFP - World Food Programme,"climate-weather, environment",2022-12-13T17:13:30.546927,2026-02-03T12:45:27.089104,https://data.humdata.org/dataset/mli-ndvi-subnational,2,Creative Commons Attribution International (CC BY)
+mli,Mali,c3c3d829-a51f-4844-b405-ef02f7746fb8,sind-aid-worker-kka-dataset,"Aid Worker KIKA (Killed, Injured, Kidnapped or Arrested) Data","This page contains agency- and publicly-reported data for events in which an [aid worker was killed, injured, kidnapped, or arrested (KIKA)](https://insecurityinsight.org/projects/aid-in-danger/aid-security-digests). Categorized by country.
+
+Please get in touch if you are interested in curated datasets: info@insecurityinsight.org",Insecurity Insight,"aid worker security, aid workers, conflict-violence, hxl, indicators",2018-02-28T09:25:08.380664,2025-08-11T13:00:44.058709,https://data.humdata.org/dataset/sind-aid-worker-kka-dataset,3,Creative Commons Attribution Share-Alike (CC BY-SA)
+mli,Mali,44da9888-81dc-4b9a-b0d9-1d4c2e515318,mli-rainfall-subnational,Mali: Rainfall Indicators at Subnational Level,"This dataset contains dekadal rainfall indicators, computed from Climate Hazards Group InfraRed Precipitation satellite imagery with insitu Station data (CHIRPS) version 2 and the CHIRPS-GEFS short term rainfall forecasts, aggregated by subnational administrative units. 
+
+Included indicators are (for each dekad):
+
+- 10 day rainfall [mm] (`rfh`)  
+- rainfall 1-month rolling aggregation [mm] (`r1h`)
+- rainfall 3-month rolling aggregation [mm] (`r3h`)
+- rainfall long term average [mm] (`rfh_",WFP - World Food Programme,"climate-weather, environment",2022-12-13T17:14:05.389780,2026-02-03T13:17:52.761197,https://data.humdata.org/dataset/mli-rainfall-subnational,2,Creative Commons Attribution International (CC BY)
+mli,Mali,c188d79c-fc74-44dd-aa46-adebb6b340d5,sahel-subnational-administrative-boundaries,Sahel - Subnational Administrative Boundaries,"Administrative level 3 boundaries for selected Sahel countries edge-matched and derived from respective COD-AB datasets.
+
+P-codes match source datasets.",OCHA West and Central Africa (ROWCA),,2020-09-11T09:24:27.530744,2025-11-13T10:08:25.388348,https://data.humdata.org/dataset/sahel-subnational-administrative-boundaries,2,Other
+mli,Mali,6fb0f258-90c4-4df7-87b7-87502557bb8f,mali-planet-road-surface-data,"Mali: Planet Road Surface, Width, and Passability Data","This dataset provides AI-derived road surface type, road width, road surface change (unpaved -> paved), and a Humanitarian Passability Index (HPI) using PlanetScope satellite imagery (2020 & 2024). The analysis focuses on the global arterial road network, defined as OSM highways classified as motorway, trunk, primary, and secondary, including their associated _link classes. These road types form the backbone of long-distance, high-capacity transportation and national connectivity.
+
+**This datase",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, rural, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2025-11-18T16:45:07.175309,2025-11-26T10:11:15.173346,https://data.humdata.org/dataset/mali-planet-road-surface-data,2,Other
+mli,Mali,7b2839f0-a31c-4b12-a62e-85ecd5ca15e7,food-insecurity-mapping-west-africa-october-december-2014,Food Insecurity Mapping - West Africa (October - December 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on November 13, 2014. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* WA201304_ML1	Most likely food security outcome for October-December 2014
+* WA201304_ML2	Most likely food security outc",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:27:22.652815,2025-08-26T13:51:51.103737,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-october-december-2014,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,416c94c3-d161-48ea-b87c-b1cc9d724afd,kontur-boundaries-mali,Mali: Administrative Division with Aggregated Population,"Mali administrative division with aggregated population. Built from [Kontur Population: Global Population Density for 400m H3 Hexagons](https://data.humdata.org/dataset/kontur-population-dataset) on top of [OpenStreetMap](https://www.openstreetmap.org) administrative boundaries data. Enriched with HASC codes for regions taken from Wikidata.  
+Global version of boundaries dataset: [Kontur Boundaries: Global administrative division with aggregated population](https://data.humdata.org/dataset/kont",Kontur,"administrative boundaries-divisions, baseline population, geodata",2022-04-14T09:23:04.658003,2025-08-26T12:46:07.714402,https://data.humdata.org/dataset/kontur-boundaries-mali,3,Open Database License (ODC-ODbL)
+mli,Mali,9a029524-81e0-407c-a2d6-8042a37c1dec,ucdp-data-for-mali,Mali - Data on Conflict Events,"This dataset is UCDP's most disaggregated dataset, covering individual events of organized violence (phenomena of lethal violence occurring at a given time and place). These events are sufficiently fine-grained to be geo-coded down to the level of individual villages, with temporal durations disaggregated to single, individual days.  
+Sundberg, Ralph, and Erik Melander, 2013, “Introducing the UCDP Georeferenced Event Dataset”, Journal of Peace Research, vol.50, no.4, 523-532  
+Högbladh Stina, 20",HDX,"conflict-violence, hxl",2019-09-16T10:20:26.379419,2026-02-03T14:18:47.418193,https://data.humdata.org/dataset/ucdp-data-for-mali,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,f7be8188-c3b5-4a7f-aa21-afb541c750f5,food-insecurity-mapping-west-africa-july-september-2015,Food Insecurity Mapping - West Africa (July - September 2015),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **East Africa**.
+
+It was last updated on September 30, 2015. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* westafrica201304_ML1	Most likely food security outcome for July-September 2015
+* westafrica201304_ML2	Most likely foo",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, el nino-el nina, food security",2015-10-14T19:47:00.910001,2025-08-26T17:17:02.421688,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-july-september-2015,1,Creative Commons Attribution International (CC BY)
+mli,Mali,cf660232-00f8-47e8-bad4-df3506887d4e,food-insecurity-mapping-west-africa-april-june-2015,Food Insecurity Mapping - West Africa (April - June 2015),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **East Africa**.
+
+It was last updated on June 30, 2015. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* westafrica201304_ML1	Most likely food security outcome for April-June 2015
+* westafrica201304_ML2	Most likely food securit",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, el nino-el nina, food security",2015-10-14T19:37:32.136148,2025-08-26T16:09:22.357567,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-april-june-2015,1,Creative Commons Attribution International (CC BY)
+mli,Mali,da9ff40b-217b-413b-b1e8-e82c1100deea,food-insecurity-mapping-west-africa-january-march-2015,Food Insecurity Mapping - West Africa (January - March 2015),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on March 25, 2015. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* westafrica201304_ML1	Most likely food security outcome for January-March 2015
+* westafrica201304_ML2	Most likely food sec",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, el nino-el nina, food security",2015-10-14T19:32:24.444572,2025-08-26T16:29:24.669005,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-january-march-2015,1,Creative Commons Attribution International (CC BY)
+mli,Mali,e25b355f-0afa-4ee4-a7cb-78c729841a0b,food-insecurity-mapping-west-africa-july-september-2014,Food Insecurity Mapping - West Africa (July - September 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on September 29, 2014. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* WA201304_ML1	Most likely food security outcome for July-September 2014
+* WA201304_ML2	Most likely food security outco",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:24:06.355105,2025-08-26T16:56:23.563156,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-july-september-2014,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,1d2dc3fc-12f9-415a-979b-6ed15a270ae7,food-insecurity-mapping-west-africa-april-june-2014,Food Insecurity Mapping - West Africa (April - June 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **East Africa**.
+
+It was last updated on July 17, 2014. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* WA201304_ML1	Most likely food security outcome for April-June 2014
+* WA201304_ML2	Most likely food security outcome for Ju",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:20:45.514105,2025-08-26T11:36:15.270215,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-april-june-2014,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,bd62c449-9f06-407a-808e-017326061789,food-insecurity-mapping-west-africa-january-march-2014,Food Insecurity Mapping - West Africa (January - March 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **East Africa**.
+
+It was last updated on January 19, 2014. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* xx201401_ML1	Most likely food security outcome for January-March 2014
+* xx201401_ML2	Most likely food security outcome ",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:13:45.232650,2025-08-26T15:48:08.874383,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-january-march-2014,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,cb4ff74d-0b79-4d4b-b90b-e339b8a25a87,food-insecurity-mapping-west-africa-october-december-2013,Food Insecurity Mapping - West Africa (October - December 2013),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on November 14, 2013. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* xx201304_ML1	Most likely food security outcome for October-December 2013
+* xx201304_ML2	Most likely food security outc",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:09:18.814989,2025-08-26T16:09:21.428890,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-october-december-2013,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,c74d1089-08a2-487c-a27e-bcf309013c9b,food-insecurity-mapping-west-africa-july-september-2013,Food Insecurity Mapping - West Africa (July - September 2013),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **East Africa**.
+
+It was last updated on July 14, 2013. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* xx201304_ML1	Most likely food security outcome for July-September 2013
+* xx201304_ML2	Most likely food security outcome fo",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T19:04:53.458909,2025-08-26T16:09:10.470445,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-july-september-2013,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,4cb76b4f-600a-4386-a3cb-6d69a9fa19cb,food-insecurity-mapping-west-africa-april-june-2013,Food Insecurity Mapping - West Africa (April - June 2013),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on June 14, 2013. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* xx201304_ML1	Most likely food security outcome for April-June 2013
+* xx201304_ML2	Most likely food security outcome for Ju",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T18:55:17.372035,2025-08-26T12:45:24.955775,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-april-june-2013,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,a7032c98-a326-479e-aa35-7599629e6fea,food-insecurity-mapping-west-africa-january-march-2013,Food Insecurity Mapping - West Africa (January - March 2013),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **West Africa**.
+
+It was last updated on January 14, 2013. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* xx201304_ML1	Most likely food security outcome for January-March 2013
+* xx201304_ML2	Most likely food security outcome ",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-14T18:45:12.061845,2025-08-26T15:25:34.498952,https://data.humdata.org/dataset/food-insecurity-mapping-west-africa-january-march-2013,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,d3e64dda-e80c-48c3-876a-0127bfe53cd0,mali-road-surface-data,Mali: Road Surface Data,"
+                
+                This dataset provides detailed information on road surfaces from OpenStreetMap (OSM) data, distinguishing between **paved** and **unpaved** surfaces across the region.
+                This information is based on road surface prediction derived from hybrid deep learning approach. For more information on Methods, refer to the [paper](http://arxiv.org/abs/2410.19874)
+                
+                  
+Roughly 0.4783 million km of roads are mapped in OSM in this r",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2024-11-19T10:20:51.390992,2025-08-26T16:30:04.992597,https://data.humdata.org/dataset/mali-road-surface-data,2,odc-odbl
+mli,Mali,fcfb2cf7-c1e6-4db4-9cae-1cd231ab5cc1,2014-nutrition-smart-survey-results-and-2015-trends,2014 Nutrition SMART Survey results and 2015 trends,The data set contains the results of the 2014 Nutrition SMART Survey and the 2015 projections of the caseload for Mali,OCHA Mali,nutrition,2015-02-01T22:12:17.238130,2022-09-09T12:36:31.970929,https://data.humdata.org/dataset/2014-nutrition-smart-survey-results-and-2015-trends,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,80033341-69e4-4389-ba78-ad06e573cc03,west-african-health-centres,West African Health Centres - 3 word addresses,"We have provided the 3 word addresses of each health centre within the West African Region. 
+
+what3words is a simple, real-time, location referencing system which solves many of the key logistical issues facing aid and humanitarian organisations, for whom street addresses, GPS co-ordinates, and other systems don't exist or are problematic.
+
+Using words means non-technical people can find any location more accurately and most importantly, communicate it more quickly, more easily and with less",what3words (inactive),"africa, disease, geodata, health, health facilities, west africa",2015-02-10T22:33:36.132031,2025-09-05T01:59:48.693958,https://data.humdata.org/dataset/west-african-health-centres,2,Public Domain / No restrictions (CC0)
+mli,Mali,92b0a801-4cbf-4091-9201-84155e5b5f33,worldpop-age-and-gender-structures-2015-2030-mli,Mali - Age and Gender Structures (2015-2030),"Estimates of total number of people per grid square broken down by gender and age groupings (including 0-1 and by 5-year up to 90+) for Mali, R2025A version v1. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are estimated number of male, female or both in each age group per grid square.&nbsp;  
+  
+More information can be found in the [Release Statement](https://d",WorldPop,"baseline population, demographics, gender and age disaggregated data-gadd, geodata",2025-02-03T04:08:17.508155,2025-09-04T11:24:03.787807,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-2015-2030-mli,32,Other
+mli,Mali,a0377818-d93a-43b5-8fc5-d0726a83bef2,mali-walking-travel-time-to-nearest-level-iv-health-centre,Mali Walking Travel Time to nearest Level IV health centre,"A 100 m spatial resolution geotiff of walking travel time in seconds to nearest health facility in Mali. The data was generated using the Child Poverty and Access to Services (CPAS) software (10.5281/zenodo.4638563) and was created as part of the CPAS project within the Data for Children Collaborative. The travel time is calculated assuming walking speeds on all roads, tracks, paths and land cover types. A full description is available [here](https://doi.org/10.1038/s41597-022-01274-w) a video d",Data for Children Collaborative,"africa, geodata, health facilities, transportation",2024-12-09T21:28:21.816733,2025-10-29T02:11:32.736273,https://data.humdata.org/dataset/mali-walking-travel-time-to-nearest-level-iv-health-centre,1,Creative Commons Attribution International (CC BY)
+mli,Mali,bc29d263-ba81-4c56-9cb0-6f589591a59b,mali-motorised-travel-time-in-seconds-to-nearest-health-centre,Mali Motorised Travel Time (in seconds) to nearest health centre,"A 100 m spatial resolution geotiff of motorised travel time in seconds to nearest health facility in Mali. The data was generated using the Child Poverty and Access to Services (CPAS) software (10.5281/zenodo.4638563) and was created as part of the CPAS project within the Data for Children Collaborative. The travel time is calculated assuming driving speeds of local public transport options on all-weather roads/asphalt roads and walking speeds on all other roads, tracks, paths and land cover typ",Data for Children Collaborative,"africa, geodata, health facilities, transportation",2024-12-09T21:28:22.429294,2025-10-29T02:11:33.164666,https://data.humdata.org/dataset/mali-motorised-travel-time-in-seconds-to-nearest-health-centre,1,Creative Commons Attribution International (CC BY)
+mli,Mali,3feaf6d7-8b21-4db1-a097-fa8a2b680a89,mali-admin-boundaries-level-1-2-and-3-including-2017-population-desagregated-by-sexe,Mali - Administrative boundaries (levels 1-3)  with population figures,These dataset include the admin boundaries (levels 1 - 3) and the population figures desagregated by sexe. The zip files include shape file which can be used in GIS softwares.,OCHA Mali,"administrative boundaries-divisions, baseline population, geodata",2017-03-20T14:48:07.960347,2025-02-25T20:25:44.333267,https://data.humdata.org/dataset/mali-admin-boundaries-level-1-2-and-3-including-2017-population-desagregated-by-sexe,1,Creative Commons Attribution International (CC BY)
+mli,Mali,f24cd828-1d81-427f-9f5a-c569f781b3a4,mali-roads,Mali: Bamako Roads Network,"The geodata represents the roads network in Bamako, Mali. The data is provided by MINUSMA GIS.
+",OCHA Mali,"facilities-infrastructure, geodata, logistics, roads",2015-09-01T02:59:14.176258,2025-05-05T11:04:18.216973,https://data.humdata.org/dataset/mali-roads,2,Other
+mli,Mali,e42b2bf3-9567-42d3-ab64-eca166397af7,mali-formation-sanitaires,Mali: Formation Sanitaires,Accessibilite et fonctionalite des formations sanitaires au Mali en 2023.,OCHA Mali,"health, health facilities",2023-12-14T12:08:12.189200,2025-04-28T08:56:48.316754,https://data.humdata.org/dataset/mali-formation-sanitaires,2,Creative Commons Attribution International (CC BY)
+mli,Mali,c25366cc-4d2f-435d-bc47-3f6681e920c3,global-humanitarian-overview-2024-figures,Humanitarian Needs and Funding 2010-2024,"This dataset shows the number of People in Need (PiN), funds required, and funds received by country over the years, from 2010 to 2024.",OCHA HQ,"funding, people in need-pin",2019-12-13T13:17:52.160521,2026-02-05T10:28:28.747620,https://data.humdata.org/dataset/global-humanitarian-overview-2024-figures,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,1b37a9a4-f749-4664-8bd9-82437bad6908,mali-real-time-prices,Mali - Real Time Prices,"Real Time Prices (RTP) is a live dataset compiled and updated weekly by the World Bank Development Economics Data Group (DECDG) using a combination of direct price measurement and Machine Learning estimation of missing price data. The historical and current estimates are based on price information gathered from the World Food Program (WFP), UN-Food and Agricultural Organization (FAO), select National Statistical Offices, and are continually updated and revised as more price information becomes a",World Bank Group,"energy, food security",2025-09-05T01:51:22.009085,2026-02-06T06:06:55.241720,https://data.humdata.org/dataset/mali-real-time-prices,2,Creative Commons Attribution International (CC BY)
+mli,Mali,a92ca34c-2a28-4986-8213-95e6477e5dd6,surveillance-agricole-a-tombouctou-et-youwarou-au-mali,Mali - Surveillance Agricole à Tombouctou et Youwarou,"Ces données sont accessibles librement à des fins humanitaires ou de recherche. L'exploitation commerciale de tout ou partie de ces données est interdite. Aucune compensation ne peut être exigée en échange de la diffusion de ces données.
+Action Contre la Faim (ACF), International Rescue Committee (IRC) et la Direction du Développement et de la Coopération Suisse (DDC) doivent être mentionnés pour l'utilisation de ces données.
+
+Pour plus d'informations, veuillez visiter : www.sigsahel.info
+
+",Action Against Hunger ACF - Regional Office for West and Central Africa ROWCA,"agriculture-livestock, climate hazards",2024-05-15T05:59:08.386096,2025-08-19T17:33:23.145814,https://data.humdata.org/dataset/surveillance-agricole-a-tombouctou-et-youwarou-au-mali,3,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,2f85ff8c-5a58-4b26-bf45-091c3a35c954,world-bank-climate-change-indicators-for-mali,Mali - Climate Change,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-mali) on HDX.
+
+Climate change is expected to hit developing countries the hardest. Its effects—higher temperatures, changes in precipitation patterns, rising sea levels, and more frequent weather-related disasters—pose risks for agriculture, food, and water supplies. At stake are recent gains in the fight",World Bank Group,"climate-weather, hxl, indicators",2019-11-19T19:30:09.538362,2026-01-27T21:58:41.805974,https://data.humdata.org/dataset/world-bank-climate-change-indicators-for-mali,2,Creative Commons Attribution International (CC BY)
+mli,Mali,3e1df421-58a7-4d00-86d3-f5962f184c65,aid-worker-security-database-mli,Mali - Aid Worker Security Database,"This dataset shows aid worker security incidents in Mali. Annually, the data for the previous year undergoes a verification process. Data for the current year is provisional. For incident descriptions, please download data directly from [www.aidworkersecurity.org](www.aidworkersecurity.org)
+",Humanitarian Outcomes,"aid worker security, aid workers, conflict-violence",2023-11-22T17:07:29.576945,2026-02-05T12:04:12.998144,https://data.humdata.org/dataset/aid-worker-security-database-mli,1,Creative Commons Attribution International (CC BY)
+mli,Mali,79cad2d1-db5b-46fc-a9ee-4c6824f3a9f8,cod-em-mli,Mali - Subnational Edge-matched Administrative Boundaries,"Mali administrative level 0-2 edge-matched gazetteer, shapefiles, geodatabase, and geoservice.
+
+COD-EM datasets do not replace the authoritative [COD-AB available here](https://data.humdata.org/dataset/cod-ab-mli); however COD-EM datasets may be preferred for cartographic purposes.  See caveats.
+
+
+These layers are suitable for database or GIS linkage to the [Mali - Subnational Population Statistics](https://data.humdata.org/dataset/cod-ps-mli) tables.
+
+Vetting by Information Technology Ou",OCHA Field Information Services Section (FISS),administrative boundaries-divisions,2022-05-25T09:34:09.690256,2025-06-24T21:17:55.035224,https://data.humdata.org/dataset/cod-em-mli,3,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,ce876595-1263-4df6-a8ca-459f92c532e4,health-facilities-in-guinea-liberia-mali-and-sierra-leone,"Health facilities in Guinea, Liberia, Mali and Sierra Leone","This dataset contains a link to a Google Spreadsheet containing lists of the health facilities (including the facility name, status, facility type, location etc) in Guinea, Liberia, Mali and Sierra Leone.  The data was compiled by the Standby Task Force from various sources.",Standby Task Force (inactive),"disease, facilities-infrastructure, geodata, health, hxl",2014-10-24T20:11:47.224475,2023-09-14T02:43:24.249154,https://data.humdata.org/dataset/health-facilities-in-guinea-liberia-mali-and-sierra-leone,5,Public Domain / No restrictions (CC0)
+mli,Mali,d637ad0e-5b3d-488e-bbf9-901532e36da1,mali-need-comparison-tool-2017,Mali Need comparison tool 2017,Need comparison tools (NCT) used by the Eight clusters in Mali 2017.,OCHA Mali,"education, health",2016-11-03T11:09:19.506289,2023-03-02T23:12:44.682911,https://data.humdata.org/dataset/mali-need-comparison-tool-2017,11,Creative Commons Attribution International (CC BY)
+mli,Mali,d6f5da02-9b35-4c03-9917-67587f4621f9,mali-situation-des-inondations,Mali: Situation des inondations,"This dataset outlines the population and household figures affected by flooding, categorized by gender, in Mali for the year 2024 at the administrative level 1.",Mali WASH Cluster,"affected population, climate-weather, flooding, gender and age disaggregated data-gadd, hazards and risk",2025-07-23T09:58:34.041998,2025-08-06T13:05:02.275855,https://data.humdata.org/dataset/mali-situation-des-inondations,1,Creative Commons Attribution International (CC BY)
+mli,Mali,60f9f23a-c5d4-45f3-8e14-49d77c30fc1e,worldpop-population-counts-2015-2030-mli,Mali - Spatial Distribution of Population (2015-2030),"Estimates, total number of people per grid-cell. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are number of people per pixel. The mapping approach is Random Forest-based dasymetric redistribution.  
+  
+More information can be found in the [Release Statement](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf) ",WorldPop,"baseline population, geodata",2025-01-31T04:25:02.829185,2025-09-04T10:58:05.839651,https://data.humdata.org/dataset/worldpop-population-counts-2015-2030-mli,32,Other
+mli,Mali,e30303d8-3029-404c-881b-35963fcd4213,population-of-mali-disaggregated-by-age,Mali: Disaggregated population by age and by region,The data regards the Population of Mali disaggregated by age for each region in Mali (2010 - 2035 official projections),OCHA Mali,"baseline population, demographics, gender, gender and age disaggregated data-gadd",2014-11-25T09:08:09.101773,2025-07-22T20:41:01.404620,https://data.humdata.org/dataset/population-of-mali-disaggregated-by-age,1,Public Domain / No restrictions (CC0)
+mli,Mali,65192f34-f686-42fe-96bb-48aa969c3df7,population-of-mali-disaggregated-by-gender-and-by-commune-2015,Population of Mali disaggregated by gender and by commune (2015),The data regards the Population of Mali disaggregated by gender for each commune (sub district) in Mali,OCHA Mali,"baseline population, gender, gender and age disaggregated data-gadd",2015-06-25T17:18:26.767921,2025-07-22T20:41:02.264144,https://data.humdata.org/dataset/population-of-mali-disaggregated-by-gender-and-by-commune-2015,1,Public Domain / No restrictions (CC0)
+mli,Mali,19ed73b5-9f91-4568-a0f3-48b7fa8c1796,climate-change-impact-in-mali,Disaster Loss Data for Mali,"Number of Deaths, Injured, Missing, Houses Destroyed, Houses Damaged, Victims Affected, Relocated, Evacuated, Losses and Damages in crops by climate change event",United Nations Office for Disaster Risk Reduction (UNDRR),"affected population, climate-weather, fatalities, geodata, humanitarian needs overview-hno",2016-01-04T18:00:53.265504,2023-05-16T04:18:04.599828,https://data.humdata.org/dataset/climate-change-impact-in-mali,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,d6d5cf58-a873-4328-bc6a-e46c2f7d33b0,population-of-mali-disaggregated-by-sex,Population of Mali disaggregated by sex for 2013,The data of the population of Mali is disaggregated by sex in this file. The data is at the Communes level (Admin 3). The data was compiled in May 2013 by the DNP and is an official estimation based on the 2009 official census for Mali.,OCHA Mali,"baseline population, female, gender, gender and age disaggregated data-gadd, men",2014-11-25T11:16:39.944793,2025-07-22T20:41:03.003247,https://data.humdata.org/dataset/population-of-mali-disaggregated-by-sex,1,Public Domain / No restrictions (CC0)
+mli,Mali,79cb2001-e386-4dfc-a99e-e97a6f6db18c,country-framework,Sahel ORS Country Framework,The dataset contains the cluster frameworks of the 9 Sahel countries as defined during the SRP 2015 process by each cluster. The cluster framework includes a set of activities and indicators identified by cluster/sector focal points in each country and are linked to the Sahel Strategic Objectives. Partners uploading projects on OPS would see the activity indicators and select the activities they will be undertaking for their projects and define project targets.,Sahel ORS (inactive),"cluster system, sahel",2015-04-14T23:09:35.572313,2021-07-26T10:09:07.590483,https://data.humdata.org/dataset/country-framework,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,9828479f-bdcf-47af-8149-e984f7f312a6,mali-suivi-des-inondations,Mali: Suivi des Inondations,Les données contiennent les impacts causés par les inondations et les fortes pluies au Mali.,OCHA Mali,"affected population, climate-weather, damage assessment, flooding, hxl, migration, population",2022-11-24T09:30:29.161413,2025-05-05T10:54:47.766135,https://data.humdata.org/dataset/mali-suivi-des-inondations,2,Creative Commons Attribution International (CC BY)
+mli,Mali,9f98ac4f-f61b-4e2a-b1f4-3394a826dbbb,people-in-need-idps-refugees-and-returnees-in-2020,"People in Need, IDPs, Refugees and Returnees figures in 2020","This data contains the number of people in need, internally displaced persons (IDPs), returnees and refugees for 25 countries.",OCHA HQ,"hxl, internally displaced persons-idp, people in need-pin, refugees, returnees",2020-05-06T13:36:44.837270,2025-05-05T11:15:00.844857,https://data.humdata.org/dataset/people-in-need-idps-refugees-and-returnees-in-2020,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,c14e2503-5fe1-4873-90a3-90e8d9295ce8,interagency-response-plans,Interagency Response Plans,The 2024 GHO launched in December 2023 required $46.6 billion to assist 181 million of the 301 million people in need of aid in 73 countries.,HDX,"humanitarian response plan-hrp, hxl, people in need-pin",2021-10-12T15:45:49.968115,2025-08-26T19:51:40.841421,https://data.humdata.org/dataset/interagency-response-plans,3,Creative Commons Attribution International (CC BY)
+mli,Mali,85c33a03-4968-418e-b01b-ce81880f7cdc,constraints-faced-by-people-due-to-covid-19-outbreak,Humanitarian Access Constraints due to COVID-19 Pandemic,The new and emerging access constraints that people are currently experiencing because of the COVID-19 outbreak.,OCHA HQ,"covid-19, humanitarian access, hxl",2020-05-26T14:52:51.907649,2026-01-14T09:51:50.074842,https://data.humdata.org/dataset/constraints-faced-by-people-due-to-covid-19-outbreak,2,Creative Commons Attribution International (CC BY)
+mli,Mali,7bfa67bf-70e3-4ad9-b927-7b8b48978668,covid-19-vaccine-doses-in-hrp-countries,COVID-19 Vaccine Doses in HRP Countries,"This dataset contains COVID-19 vaccine dose availability forecasts as well as actual deliveries for countries with Humanitarian Response Plans. The data on vaccine availability forecasts was manually extracted from the COVAX Facility Interim Distribution Forecast as announced by COVAX on 3 February 2021. Figures for actual deliveries through channels other than COVAX are compiled by OCHA from press reports. The source(s) press releases, official announcements or articles for each such vaccine de",HDX,"covid-19, epidemics-outbreaks, health, hxl, vaccination-immunization",2021-02-19T15:45:08.533417,2025-10-02T11:11:34.836005,https://data.humdata.org/dataset/covid-19-vaccine-doses-in-hrp-countries,3,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+mli,Mali,66b49958-36dd-470e-b574-dcf1897ce188,world-bank-external-debt-indicators-for-mali,Mali - External Debt,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-mali) on HDX.
+
+Debt statistics provide a detailed picture of debt stocks and flows of developing countries. Data presented as part of the Quarterly External Debt Statistics takes a closer look at the external debt of high-income countries and emerging markets to enable a more complete understanding of glo",World Bank Group,"economics, hxl, indicators",2019-11-19T19:30:22.201189,2026-01-27T21:58:47.934463,https://data.humdata.org/dataset/world-bank-external-debt-indicators-for-mali,2,Creative Commons Attribution International (CC BY)
+mli,Mali,18d06c3b-4966-46b8-8ab7-3d1fbfaead9e,world-bank-financial-sector-indicators-for-mali,Mali - Financial Sector,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-mali) on HDX.
+
+An economy's financial markets are critical to its overall development. Banking systems and stock markets enhance growth, the main factor in poverty reduction. Strong financial systems provide reliable and accessible information that lowers transaction costs, which in turn bolsters resource",World Bank Group,"economics, hxl, indicators",2019-11-19T19:28:41.985147,2026-01-27T21:52:11.970139,https://data.humdata.org/dataset/world-bank-financial-sector-indicators-for-mali,2,Creative Commons Attribution International (CC BY)

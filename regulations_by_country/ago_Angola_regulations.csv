@@ -1,0 +1,346 @@
+country_code,country_name,dataset_id,dataset_name,title,description,organization,tags,created,modified,url,num_resources,license
+ago,Angola,4028ca2e-1d08-44db-8188-2a0b740dfa43,emdat-country-profiles-ago,"EM-DAT - Country Profiles, Angola","# Aggregated figures for natural hazard related events in EM-DAT: *Angola*
+
+Documentation on the Country Profiles [available here](https://doc.emdat.be/docs/data-accessibility/#the-humanitarian-data-exchange-hdx-em-dat-country-profiles)
+
+How to cite the EM-DAT Project [here](https://doc.emdat.be/docs/introduction/#how-to-cite)
+
+Main dataset on HDX: [EM-DAT - Country Profiles](https://data.humdata.org/dataset/emdat-country-profiles)
+
+More on the EM-DAT database :  [website](https://www.emdat.be) ",Centre for Research on the Epidemiology of Disasters,"affected population, economics, fatalities, hxl, natural disasters",2025-06-17T11:08:04.986734,2026-02-06T02:11:06.195900,https://data.humdata.org/dataset/emdat-country-profiles-ago,1,Other
+ago,Angola,b4c37112-468d-41ae-9f5c-53d346ac76e7,who-data-for-angola,Angola - Health Indicators,"This dataset contains data from WHO's [data portal](https://www.who.int/gho/en/) covering the following categories:  
+  
+Air pollution, Antimicrobial resistance (AMR), Assistive technology, Child mortality, Dementia diagnosis, treatment and care, Dementia policy and legislation, Environment and health, Foodborne Diseases Estimates, Global Dementia Observatory (GDO), Global Health Estimates: Life expectancy and leading causes of death and disability, Global Information System on Alcohol and Healt",World Health Organization,"disability, disease, environment, health, hxl, indicators, malaria, maternity, mental health, nutrition, vaccination-immunization, women",2024-06-27T10:21:48.178168,2025-02-07T17:33:05.158359,https://data.humdata.org/dataset/who-data-for-angola,37,Other
+ago,Angola,91e8b580-b19b-4483-9807-ea5fa058a721,world-bank-private-sector-indicators-for-angola,Angola - Private Sector,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-angola) on HDX.
+
+Private markets drive economic growth, tapping initiative and investment to create productive jobs and raise incomes. Trade is also a driver of economic growth as it integrates developing countries into the world economy and generates benefits for their people.  Data on the private sector",World Bank Group,"economics, hxl, indicators",2019-11-19T13:03:58.755624,2026-01-27T13:05:01.639923,https://data.humdata.org/dataset/world-bank-private-sector-indicators-for-angola,2,Creative Commons Attribution International (CC BY)
+ago,Angola,09328e9e-757d-4d03-871a-770eb63ab4c3,who-data-for-ago,Angola - Health Indicators,"This dataset contains data from WHO's [data portal](https://www.who.int/gho/en/) covering the following categories:  
+  
+Adolescent, Ageing, Air pollution, Assistive technology, Child, Child mortality, Cross-cutting, Dementia diagnosis, treatment and care, Environment and health, Food safety, Global Dementia Observatory (GDO), Global Health Estimates: Life expectancy and leading causes of death and disability, Global Information System on Alcohol and Health, Global Patient Safety Observatory, Gl",World Health Organization,"disability, disease, environment, health, hxl, indicators, malaria, maternity, mental health, nutrition, vaccination-immunization",2017-07-27T15:29:59.693481,2026-01-15T16:01:33.492322,https://data.humdata.org/dataset/who-data-for-ago,34,Other
+ago,Angola,32548d1a-a582-4649-bd01-fec945ac26ee,worldpop-pregnancies-for-angola,Angola - Pregnancies,"The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of pregnancies to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age, age-specific fertility rates, still births and abortions to map the estimated distributions of pregnancies for each 1x1km grid square across all low and middle income countries. Furt",WorldPop,"geodata, maternity",2019-05-27T12:55:24.994549,2025-08-26T12:28:12.892976,https://data.humdata.org/dataset/worldpop-pregnancies-for-angola,2,Other
+ago,Angola,eb1b959a-d095-4573-92c8-6d904b0d6eb4,worldpop-births-for-angola,Angola - Births,"The health and survival of women and their new-born babies in low income countries is a key public health priority, but basic and consistent subnational data on the number of live births to support decision making has been lacking. WorldPop integrates small area data on the distribution of women of childbearing age and age-specific fertility rates to map the estimated distributions of births for each 1x1km grid square across all low and middle income countries. Further details on the methods can",WorldPop,"births, geodata",2019-05-27T12:50:49.687741,2025-08-26T17:00:20.493614,https://data.humdata.org/dataset/worldpop-births-for-angola,2,Other
+ago,Angola,f44c7039-7b4d-4607-b061-adaeac4062b6,worldpop-population-density-for-angola,Angola - Population Density,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>
+Datasets are available to download in Geotiff and ASCII XYZ format at a <u>resolution of 30 arc-seconds (approximately 1km at the equator)</u>
+<br/> 
+
+-Unconstraine",WorldPop,"baseline population, geodata",2020-11-23T18:10:10.194981,2025-08-26T17:19:42.575593,https://data.humdata.org/dataset/worldpop-population-density-for-angola,20,Other
+ago,Angola,f31f8a16-4abd-4709-aeb9-dad42545bea0,worldpop-population-counts-for-angola,Angola - Population Counts,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+Bespoke methods used to produce datasets for specific individual countries are available through the <b>WorldPop Open Population Repository (WOPR)</b> link below. ",WorldPop,"baseline population, geodata",2017-07-20T09:01:38.472742,2025-08-26T17:19:08.684750,https://data.humdata.org/dataset/worldpop-population-counts-for-angola,32,Other
+ago,Angola,1d28283d-4d25-4d17-9f0a-2bcf3789a0bc,worldpop-age-and-gender-structures-for-angola,Angola - Age and gender structures,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+
+A description of the modelling methods used for age and gender structures can be found in 
+<a href=""https://pophealthmetrics.biomedcentral.com/articles/10.1186/1478-7954-11-11"" target=""",WorldPop,"baseline population, demographics, geodata",2019-05-27T13:00:08.095340,2025-08-26T11:40:11.981756,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-for-angola,180,Other
+ago,Angola,3fb578e9-71b4-47c3-b00f-972f654159a2,world-bank-gender-indicators-for-angola,Angola - Gender,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-angola) on HDX.
+
+Gender equality is a core development objective in its own right. It is also smart development policy and sound business practice. It is integral to economic growth, business growth and good development outcomes. Gender equality can boost productivity, enhance prospects for the next gener",World Bank Group,"gender, hxl, indicators",2019-11-19T13:04:27.655970,2026-01-27T13:05:25.897530,https://data.humdata.org/dataset/world-bank-gender-indicators-for-angola,2,Creative Commons Attribution International (CC BY)
+ago,Angola,e204deff-471d-4367-bf53-02b3bda081be,dhs-subnational-data-for-angola,Angola - Subnational Demographic and Health Data,"Contains data from the [DHS data portal](https://api.dhsprogram.com/). There is also a dataset containing [Angola - National Demographic and Health Data](https://data.humdata.org/dataset/dhs-data-for-angola) on HDX.
+
+The DHS Program Application Programming Interface (API) provides software developers access to aggregated indicator data from The Demographic and Health Surveys (DHS) Program. The API can be used to create various applications to help analyze, visualize, explore and disseminate data",The DHS Program,"demographics, health, hxl",2020-01-27T09:16:06.854422,2026-01-20T12:21:26.139170,https://data.humdata.org/dataset/dhs-subnational-data-for-angola,44,Other
+ago,Angola,60c2e1f0-64ba-4ee4-a8c1-d90e76ca681a,dhs-data-for-angola,Angola - National Demographic and Health Data,"Contains data from the [DHS data portal](https://api.dhsprogram.com/). There is also a dataset containing [Angola - Subnational Demographic and Health Data](https://data.humdata.org/dataset/dhs-subnational-data-for-angola) on HDX.
+
+The DHS Program Application Programming Interface (API) provides software developers access to aggregated indicator data from The Demographic and Health Surveys (DHS) Program. The API can be used to create various applications to help analyze, visualize, explore and d",The DHS Program,"demographics, health, hxl",2019-08-08T11:48:27.785868,2026-01-20T12:18:12.465683,https://data.humdata.org/dataset/dhs-data-for-angola,46,Other
+ago,Angola,91dc7f19-9209-47bb-9505-b20d3e9ac6ef,world-bank-public-sector-indicators-for-angola,Angola - Public Sector,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-angola) on HDX.
+
+Effective governments improve people's standard of living by ensuring access to essential services –  health, education, water and sanitation, electricity, transport – and the opportunity to live and work in peace and security. Data here includes World Bank staff assessments of country pe",World Bank Group,"economics, hxl, indicators",2019-11-19T13:04:04.927149,2026-01-27T13:05:08.934059,https://data.humdata.org/dataset/world-bank-public-sector-indicators-for-angola,2,Creative Commons Attribution International (CC BY)
+ago,Angola,2557f713-e8af-4ae8-9baf-8af5b9c28e8c,facebook-business-activity-trends-during-covid19,Facebook Business Activity Trends during COVID19,"Business Activity Trends During COVID-19 uses the rate that businesses post on Facebook compared to pre-crisis levels to measure how crisis events are affecting different economic sectors each day.
+
+Learn more details here: https://dataforgood.facebook.com/dfg/tools/business-activity-trends
+and 
+https://dataforgood.facebook.com/dfg/resources/business-activity-trends-methodology-paper",AI and Data for Good at Meta,"covid-19, economics",2023-05-15T20:30:27.885112,2025-11-19T10:30:26.106524,https://data.humdata.org/dataset/facebook-business-activity-trends-during-covid19,1,Creative Commons Attribution International (CC BY)
+ago,Angola,201cad63-a43b-4e60-97a4-9557c894211a,idmc-event-data-for-ago,Angola - Internal Displacements Updates (IDU) (event data),"Conflict and disaster population movement (flows) data for Angola.   
+  
+The **IDU (Internal Displacement Updates) dataset**, provided by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), offers timely event data and provisional information on new internal displacements caused by conflicts and disasters. Representing the most recent available information over a 180-day time period, the IDU is updated daily and focuses on ""flows"" (new displacements).  
+",Internal Displacement Monitoring Centre (IDMC),"cyclones-hurricanes-typhoons, displacement, flooding, internally displaced persons-idp",2023-12-14T02:34:26.854986,2026-02-05T11:22:58.288992,https://data.humdata.org/dataset/idmc-event-data-for-ago,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ago,Angola,8f792a8f-13fb-4274-9274-90715ad4d8d7,idmc-idp-data-ago,Angola - Internal Displacements (New Displacements) – IDPs,"The [Global Internal Displacement Database (GIDD)](http://www.internal-displacement.org/database/displacement-data), maintained by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), provides comprehensive, validated annual estimates of internal displacement worldwide. It defines internally displaced persons (IDPs) in line with the [1998 Guiding Principles](https://www.internal-displacement.org/internal-displacement/guiding-principles-on-internal-displac",Internal Displacement Monitoring Centre (IDMC),"conflict-violence, displacement, hxl, internally displaced persons-idp, natural disasters",2017-09-04T10:02:22.862676,2025-07-21T07:47:08.840302,https://data.humdata.org/dataset/idmc-idp-data-ago,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ago,Angola,98dfe29a-8f4e-4cc7-ab16-89e00b0dc26b,grid3-ago-settlement-extents-v3-0,GRID3 AGO - Settlement Extents v3.0,"The GRID3 AGO - Settlement Extents v3.0 consists of a geographic representation of settlements in Angola, in two forms:
+(1) settlement polygons, and 
+(2) spatial points depicting the centroids of settled grid cells at 3-arc seconds (or ~100 meters) contained within settlement polygons. 
+
+Both layers include attributes as described in the codebooks. 
+
+The current version supersedes GRID3 Angola Settlement Extents, Version 02; the following changes were made:
+(1) Development of a new method",GRID3,"geodata, populated places-settlements",2024-11-18T20:31:45.574075,2025-04-15T16:46:19.657541,https://data.humdata.org/dataset/grid3-ago-settlement-extents-v3-0,3,Creative Commons Attribution Share-Alike (CC BY-SA)
+ago,Angola,0ce1b4c2-1d64-4db7-b257-bd30ac66f534,gar15-global-exposure-dataset-for-angola,GAR15 Global Exposure Dataset for Angola,"The GAR15 global exposure database is based on a top-down approach where statistical information including socio-economic, building type, and capital stock at a national level are transposed onto the grids of 5x5 or 1x1 using geographic distribution of population data and gross domestic product (GDP) as proxies.",United Nations Office for Disaster Risk Reduction (UNDRR),"disaster risk reduction-drr, geodata, hazards and risk",2016-01-14T09:29:45.269597,2023-05-16T04:21:12.373494,https://data.humdata.org/dataset/gar15-global-exposure-dataset-for-angola,1,Other
+ago,Angola,c390e7ce-f74e-4aa6-8232-0be4d5f0d572,unesco-data-for-angola,Angola - Education Indicators,"Education indicators for Angola.
+
+Contains data from the UNESCO Institute for Statistics [bulk data service](http://data.uis.unesco.org) covering the following categories: SDG 4 Global and Thematic (made 2025 February), Other Policy Relevant Indicators (made 2025 February), Demographic and Socio-economic (made 2025 February)",UNESCO,"demographics, education, hxl, indicators, socioeconomics, sustainable development, sustainable development goals-sdg",2019-09-20T12:25:28.695503,2025-05-09T00:06:52.966508,https://data.humdata.org/dataset/unesco-data-for-angola,9,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ago,Angola,e52dc8e3-8813-447c-bc34-0c67cdd8a041,afdb-country-policy-and-institutional-assessment-2013,"AfDB Country Policy and Institutional Assessment, 2013","AfDB Country Policy and Institutional Assessment, 2013
+",African Development Bank Group,africa,2016-11-08T18:34:49.655064,2021-09-22T14:02:14.911833,https://data.humdata.org/dataset/afdb-country-policy-and-institutional-assessment-2013,1,Creative Commons Attribution International (CC BY)
+ago,Angola,dc9f2ca4-8b62-4747-89b1-db426ce617a0,climate-change-opinion-survey,Climate Change Opinion Survey,"In partnership with Yale, Meta launched a climate change opinion survey that explores public climate change knowledge, attitudes, policy preferences, and behaviors. 2023 aggregated survey responses now available.
+
+ The 2022 survey includes respondents from nearly 200 countries and territories. We are sharing country level data from this survey, providing policymakers, research institutions, and nonprofits with an international view of public climate change opinion.
+
+For more information plea",AI and Data for Good at Meta,"climate-weather, environment",2021-06-24T19:32:44.994175,2025-11-19T10:30:08.097998,https://data.humdata.org/dataset/climate-change-opinion-survey,6,Public Domain / No restrictions (CC0)
+ago,Angola,42b16840-3a56-4a20-9314-7aa171f1136c,global-mpi,Global Multidimensional Poverty Index,"The global Multidimensional Poverty Index provides the only comprehensive measure available for non-income poverty, which has become a critical underpinning of the SDGs. The global Multidimensional Poverty Index (MPI) measures multidimensional poverty in over 100 developing countries, using internationally comparable datasets and is updated annually. The measure captures the acute deprivations that each person faces at the same time using information from 10 indicators, which are grouped into th",Oxford Poverty & Human Development Initiative,"development, education, health, hxl, indicators, mortality, nutrition, poverty, socioeconomics, sustainable development goals-sdg, water sanitation and hygiene-wash",2024-11-05T12:48:36.172250,2025-11-13T19:36:00.119882,https://data.humdata.org/dataset/global-mpi,5,Public Domain / No restrictions (CC0)
+ago,Angola,21e30d53-c374-4a04-b16c-9de432f9e452,hdx-hapi-ago,HDX HAPI Data for Angola,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,"baseline population, climate-weather, conflict-violence, economics, education, food security, funding, hazards and risk, health, indicators, markets, poverty, refugees, returnees",2024-10-24T21:33:42.446253,2026-02-05T08:48:44.034875,https://data.humdata.org/dataset/hdx-hapi-ago,11,Other
+ago,Angola,0e76c59e-92f4-4635-8fa7-4a949436199d,hdro-data-for-angola,Angola - Human Development Indicators,"The aim of the Human Development Report is to stimulate global, regional and national policy-relevant discussions on issues pertinent to human development. Accordingly, the data in the Report require the highest standards of data quality, consistency, international comparability and transparency. The Human Development Report Office (HDRO) fully subscribes to the Principles governing international statistical activities.
+
+The HDI was created to emphasize that people and their capabilities should ",UNDP Human Development Reports Office (HDRO),"demographics, development, education, gender, health, indicators, socioeconomics",2020-04-29T10:10:55.659580,2026-01-01T10:55:35.313872,https://data.humdata.org/dataset/hdro-data-for-angola,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ago,Angola,4b00cd4c-9aa2-4b17-90ab-84d99d137d60,unhabitat-ao-indicators,"Angola - Demographic, Health, Education and Transport indicators","The urban indicators data available here are analyzed, compiled and published by UN-Habitat’s Global Urban Observatory which supports governments, local authorities and civil society organizations to develop urban indicators, data and statistics. Urban statistics are collected through household surveys and censuses conducted by national statistics authorities. Global Urban Observatory team analyses and compiles urban indicators statistics from surveys and censuses.  Additionally, Local urban obs","United Nations Human Settlements Programmes, Data and Analytics Section","baseline population, education, health, hxl, indicators, transportation",2018-09-28T12:51:51.114453,2024-03-28T15:47:30.265854,https://data.humdata.org/dataset/unhabitat-ao-indicators,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ago,Angola,6977c512-b4d1-4b68-baa0-bea2460e1a54,world-bank-trade-indicators-for-angola,Angola - Trade,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-angola) on HDX.
+
+Trade is a key means to fight poverty and achieve the Millennium Development Goals, specifically by improving developing country access to markets, and supporting a rules based, predictable trading system. In cooperation with other international development partners, the World Bank launch",World Bank Group,"hxl, indicators, trade",2019-11-19T13:04:54.999718,2026-01-27T13:05:44.691278,https://data.humdata.org/dataset/world-bank-trade-indicators-for-angola,2,Creative Commons Attribution International (CC BY)
+ago,Angola,51f7f817-dc8d-41a7-ba46-005d385505eb,world-bank-poverty-indicators-for-angola,Angola - Poverty,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-angola) on HDX.
+
+For countries with an active poverty monitoring program, the World Bank—in collaboration with national institutions, other development agencies, and civil society—regularly conducts analytical work to assess the extent and causes of poverty and inequality, examine the impact of growth and",World Bank Group,"hxl, indicators, poverty",2019-11-19T13:03:50.764197,2026-01-27T13:04:54.756917,https://data.humdata.org/dataset/world-bank-poverty-indicators-for-angola,2,Creative Commons Attribution International (CC BY)
+ago,Angola,d4d4ead9-5c62-47fc-b889-82caf6e75f6e,world-bank-economy-and-growth-indicators-for-angola,Angola - Economy and Growth,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-angola) on HDX.
+
+Economic growth is central to economic development. When national income grows, real people benefit. While there is no known formula for stimulating economic growth, data can help policy-makers better understand their countries' economic situations and guide any work toward improvement. D",World Bank Group,"economics, hxl, indicators",2019-11-19T13:02:22.338335,2026-01-27T13:02:57.254709,https://data.humdata.org/dataset/world-bank-economy-and-growth-indicators-for-angola,2,Creative Commons Attribution International (CC BY)
+ago,Angola,6646e5bd-5309-48a3-8ebb-e2b16db31e1e,faostat-food-prices-for-angola,Angola - Food Prices,"Food Prices for Angola.
+
+Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json) covering the following categories: Consumer Price Indices, Deflators, Exchange rates, Producer Prices",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators",2020-05-04T07:23:35.503539,2026-02-02T10:49:13.373447,https://data.humdata.org/dataset/faostat-food-prices-for-angola,5,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ago,Angola,d4f0d1c7-c772-409e-a395-faeadda616f2,ago-ghsl,Angola: Copernicus Global Human Settlement Layer (GHSL),"Open and free data for assessing the human presence on the planet.  
+The Global Human Settlement Layer (GHSL) project produces global spatial information, evidence-based analytics, and knowledge describing the human presence on the planet. The GHSL relies on the design and implementation of spatial data processing technologies that allow automatic data analytics and information extraction from large amounts of heterogeneous geospatial data including global, fine-scale satellite image data strea",Copernicus,"facilities-infrastructure, populated places-settlements, population",2025-01-09T15:42:42.528836,2025-05-01T09:44:15.065875,https://data.humdata.org/dataset/ago-ghsl,2,Creative Commons Attribution International (CC BY)
+ago,Angola,31097a1f-d8dd-41e5-a079-9cf90d48a095,who-historical-data-for-ago,Angola - Historical Health Indicators,This dataset contains historical data from WHO's [data portal](https://www.who.int/gho/en/).,World Health Organization,"hxl, indicators",2024-06-25T22:07:11.860721,2025-02-07T17:27:21.978038,https://data.humdata.org/dataset/who-historical-data-for-ago,1,Other
+ago,Angola,fe2b18a9-e2fc-4c35-8955-83324d16a027,angola-mpi,Angola Multidimensional Poverty Index,"The global Multidimensional Poverty Index provides the only comprehensive measure available for non-income poverty, which has become a critical underpinning of the SDGs. The global Multidimensional Poverty Index (MPI) measures multidimensional poverty in over 100 developing countries, using internationally comparable datasets and is updated annually. The measure captures the acute deprivations that each person faces at the same time using information from 10 indicators, which are grouped into th",Oxford Poverty & Human Development Initiative,"development, education, health, hxl, indicators, mortality, nutrition, poverty, socioeconomics, sustainable development goals-sdg, water sanitation and hygiene-wash",2020-09-08T09:56:10.241529,2025-11-13T19:36:09.504708,https://data.humdata.org/dataset/angola-mpi,1,Public Domain / No restrictions (CC0)
+ago,Angola,27586b90-ad4a-4414-86cb-1413650d70bb,angola-acled-conflict-data,Angola - Conflict Events,"A weekly dataset providing the total number of reported political violence, civilian-targeting, and demonstration events in Angola. Note: These are aggregated data files organized by country-year and country-month. To access full event data, please [register](https://acleddata.com/register/) to use the [Data Export Tool](https://acleddata.com/data-export-tool/) and [API](https://acleddata.com/download/2833/) on the ACLED website.",Armed Conflict Location & Event Data Project (ACLED),conflict-violence,2021-12-15T00:22:43.273288,2026-02-04T17:11:05.069215,https://data.humdata.org/dataset/angola-acled-conflict-data,3,Other
+ago,Angola,76f2a2ea-ba50-40f5-b79c-db95d668b843,relative-wealth-index,Relative Wealth Index,"The Relative Wealth Index predicts the relative standard of living within countries using de-identified connectivity data, satellite imagery and other nontraditional data sources. The data is provided for 93 low and middle-income countries at 2.4km resolution.  Please cite / attribute any use of this dataset using the following: 
+Microestimates of wealth for all low- and middle-income countries
+Guanghua Chi, Han Fang, Sourav Chatterjee, Joshua E. Blumenstock
+Proceedings of the National Academ",AI and Data for Good at Meta,"economics, poverty, socioeconomics",2021-04-08T16:55:20.067275,2025-11-26T15:55:15.675313,https://data.humdata.org/dataset/relative-wealth-index,112,Other
+ago,Angola,27e3d1c6-c57a-4159-85a4-adb6b7aca6b9,cod-ps-global,OCHA Global Subnational Population Statistics,"Latest COD population statistics compiled at the admin level. The CSV files contain subnational p-codes, their corresponding administrative names, source organization, and reference dates where available. These are constructed from individual country level population files, which can be found using [this search](https://data.humdata.org/dataset/?dataseries_name=COD+-+Subnational+Population+Statistics) on HDX.",HDX,"baseline population, gender and age disaggregated data-gadd, hxl",2024-11-07T17:07:08.144858,2026-02-05T10:57:42.638159,https://data.humdata.org/dataset/cod-ps-global,5,Creative Commons Attribution International (CC BY)
+ago,Angola,891e6f72-d0b5-44b5-bd4c-5b177d157424,hdx-hapi-data-availability,HDX HAPI - Metadata: Data Availability,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ago,Angola,a42d4e2a-86a1-4872-ba36-7b6324c533cc,geoboundaries-admin-boundaries-for-angola,Angola - Subnational Administrative Boundaries,"This dataset contains the following administrative boundaries: ADM0, ADM1, ADM2, ADM3.  
+  
+Produced and maintained since 2017, the geoBoundaries Global Database of Political Administrative Boundaries Database [www.geoboundaries.org](https://www.geoboundaries.org) is an open license, standardized resource of boundaries (i.e., state, county) for every country in the world.  ",geoBoundaries,"administrative boundaries-divisions, gazetteer, geodata",2022-01-06T14:04:11.350477,2025-08-26T18:00:00.666720,https://data.humdata.org/dataset/geoboundaries-admin-boundaries-for-angola,16,Open Database License (ODC-ODbL)
+ago,Angola,8bd3d109-d33d-4349-90c4-464c9d7ccb66,future-of-business-survey-aggregated-data,Small Business Surveys - Aggregated Data,"More than 200 million businesses use Facebook globally. The goal of our Small Business Surveys has been to learn about the unique perspectives, challenges and opportunities of small and medium-sized businesses (SMBs). Through 2022, the Future of Business Survey and the Global State of Small Business (GSoSB) Survey were conducted in partnership with the World Bank and Organisation for Economic Cooperation and Development.
+
+
+Aggregated country level data for each survey wave is available to the",AI and Data for Good at Meta,"covid-19, economics, gender, trade, water sanitation and hygiene-wash",2019-03-19T12:02:06.426498,2025-11-19T10:29:31.325980,https://data.humdata.org/dataset/future-of-business-survey-aggregated-data,36,Creative Commons Attribution International (CC BY)
+ago,Angola,856c326d-748c-43c2-89e4-8b25098a7340,hdx-hapi-national-risk,HDX HAPI - Coordination & Context: National Risk,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,hazards and risk,2024-10-24T21:27:58.820492,2026-02-05T08:39:53.216157,https://data.humdata.org/dataset/hdx-hapi-national-risk,1,Creative Commons Attribution International (CC BY)
+ago,Angola,392de11e-6c5d-49ab-ae5f-6143014cc031,faostat-food-security-indicators-for-angola,Angola - Food Security and Nutrition Indicators,"Food Security and Nutrition Indicators for Angola.
+
+Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json).",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators, nutrition",2019-03-10T10:58:56.538243,2026-02-02T10:49:19.316234,https://data.humdata.org/dataset/faostat-food-security-indicators-for-angola,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ago,Angola,c67963ad-9853-4b84-b6d6-b47f7fc6d5e0,whosonfirst-data-admin-ago,Angola: WOF Administrative Subdivisions and Human Settlements,"This dataset contains administrative polygons grouped by country (admin-0) with the following subdivisions according to Who's On First placetypes:  
+- macroregion (admin-1 including region)  
+- region (admin-2 including state, province, department, governorate)  
+- macrocounty (admin-3 including arrondissement)  
+- county (admin-4 including prefecture, sub-prefecture, regency, canton, commune)  
+- localadmin (admin-5 including municipality, local government area, unitary authority, commune, subu",Who's On First,"administrative boundaries-divisions, geodata, populated places-settlements, population",2024-04-12T13:52:24.920688,2025-10-01T14:06:28.214793,https://data.humdata.org/dataset/whosonfirst-data-admin-ago,1,Creative Commons Attribution International (CC BY)
+ago,Angola,07ce1506-a199-4500-b8b4-16c6289e8a0f,angola-level-1-exposure-data,Angola: Level 1 Exposure Data,"This data was developed as part of the Modelling Exposure Through Earth
+Observation Routines (METEOR) project and is a Level 1, or a global-quality
+exposure data set. Minimal country-specific data was collected. The data is
+intended for CAT modeling and loss estimation. Repurposing this data for any
+reason other than assessing risk is not recommended. The data presents the
+estimated number of buildings, building area, and rebuilding value at a
+15-arcsecond grid resolution (approximately 50",Global Earthquake Model Foundation,"disaster risk reduction-drr, hazards and risk",2021-04-01T07:09:55.761269,2025-04-10T14:36:50.889966,https://data.humdata.org/dataset/angola-level-1-exposure-data,1,Other
+ago,Angola,8eab4d74-7a8f-4256-b1a1-c3af272e94dd,unhcr-ago-2019-eis-data-v1-1,"Angola - Energy Monitoring Framework Survey, 2019","The UNHCR Energy Monitoring Framework takes a program-based approach to monitoring, with the aim of tracking both outputs and the impact of UNHCR dollars spent on programming (either via partners or through direct implementation). The process for developing the indicators began in 2015 with a review of existing tools and approaches and consultations with Government, Private Sector, field-based staff and NGO partners to devise a set of common, standardized measures rooted in global good practices",UNHCR - The UN Refugee Agency,"energy, environment, facilities-infrastructure, food security",2021-04-11T01:30:00.245367,2026-02-05T14:42:24.665781,https://data.humdata.org/dataset/unhcr-ago-2019-eis-data-v1-1,2,Other
+ago,Angola,fbd52978-841f-4340-b1b2-f2719a94430a,unhcr-ago-2023-lis-v2-1,Angola - Livelihoods Programme Monitoring Beneficiary Survey - 2023,"The UNHCR Livelihoods Monitoring Framework takes a program-based approach to monitoring, with the aim of tracking both outputs and the impact of UNHCR dollars spent on programming (either via partners or through direct implementation).
+
+The process for developing the indicators began in 2015 with a review of existing tools and approaches. Consultations were held with governments, the private sector, field-based staff and civil society partners to devise a set of common, standardized measures roo",UNHCR - The UN Refugee Agency,"agriculture-livestock, livelihoods, operational capacity, survey",2025-10-05T01:31:28.555309,2026-02-05T13:42:27.190889,https://data.humdata.org/dataset/unhcr-ago-2023-lis-v2-1,2,Other
+ago,Angola,fbd3787c-031c-4538-97fa-f63423be30d9,world-bank-science-and-technology-indicators-for-angola,Angola - Science and Technology,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-angola) on HDX.
+
+Technological innovation, often fueled by governments, drives industrial growth and helps raise living standards. Data here aims to shed light on countries technology base: research and development, scientific and technical journal articles, high-technology exports, royalty and license fe",World Bank Group,"economics, hxl, indicators",2019-11-19T13:04:09.030106,2026-01-27T13:05:11.883030,https://data.humdata.org/dataset/world-bank-science-and-technology-indicators-for-angola,2,Creative Commons Attribution International (CC BY)
+ago,Angola,430b3729-bb2a-4c21-80d4-4481b6743f55,world-bank-energy-and-mining-indicators-for-angola,Angola - Energy and Mining,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-angola) on HDX.
+
+The world economy needs ever-increasing amounts of energy to sustain economic growth, raise living standards, and reduce poverty. But today's trends in energy use are not sustainable. As the world's population grows and economies become more industrialized, nonrenewable energy sources wil",World Bank Group,"development, energy, hxl, indicators",2019-11-19T13:03:02.127430,2026-01-27T13:03:37.445549,https://data.humdata.org/dataset/world-bank-energy-and-mining-indicators-for-angola,2,Creative Commons Attribution International (CC BY)
+ago,Angola,785620e9-4574-41cc-9e2a-4bdd281ada4e,unhcr-ago-2019-lis-data-v1-1,"Angola - Livelihoods Programme Monitoring Beneficiary Survey, 2019","
+        The UNHCR Livelihoods Monitoring Framework takes a program-based approach to monitoring, with the aim of tracking both outputs and the impact of UNHCR dollars spent on programming (either via partners or through direct implementation).
+
+The process for developing the indicators began in 2015 with a review of existing tools and approaches. Consultations were held with governments, the private sector, field-based staff and civil society partners to devise a set of common, standardized mea",UNHCR - The UN Refugee Agency,"agriculture-livestock, employment, livelihoods, operational capacity, survey",2021-04-11T01:29:42.164591,2026-02-05T14:40:44.862687,https://data.humdata.org/dataset/unhcr-ago-2019-lis-data-v1-1,2,Other
+ago,Angola,5ded241c-6a0d-4ba8-b024-cc471a71b337,unhcr-ago-2021-lis-data-v1-1,"Angola - Livelihoods Programme Monitoring Beneficiary Survey, 2021","
+        The UNHCR Livelihoods Monitoring Framework takes a program-based approach to monitoring, with the aim of tracking both outputs and the impact of UNHCR dollars spent on programming (either via partners or through direct implementation).
+
+The process for developing the indicators began in 2015 with a review of existing tools and approaches. Consultations were held with governments, the private sector, field-based staff and civil society partners to devise a set of common, standardized mea",UNHCR - The UN Refugee Agency,"agriculture-livestock, employment, livelihoods, operational capacity, survey",2022-09-18T01:46:33.458844,2026-02-05T14:18:02.371739,https://data.humdata.org/dataset/unhcr-ago-2021-lis-data-v1-1,2,Other
+ago,Angola,c9bd5b1f-c4cf-4ce3-afd8-e26fa03c3a89,unhcr-ago-2022-lis-data-v1-1,"Angola - Livelihoods Programme Monitoring Beneficiary Survey, 2022","The UNHCR Livelihoods Monitoring Framework takes a program-based approach to monitoring, with the aim of tracking both outputs and the impact of UNHCR dollars spent on programming (either via partners or through direct implementation).
+
+The process for developing the indicators began in 2015 with a review of existing tools and approaches. Consultations were held with governments, the private sector, field-based staff and civil society partners to devise a set of common, standardized measures roo",UNHCR - The UN Refugee Agency,"agriculture-livestock, employment, livelihoods, operational capacity, survey",2024-03-24T01:31:04.027673,2026-02-05T13:57:57.196612,https://data.humdata.org/dataset/unhcr-ago-2022-lis-data-v1-1,2,Other
+ago,Angola,c07c5681-a25f-451c-8c2c-256de646c4c1,unhcr-ago-2020-lis-data-v1-1,"Angola - Livelihoods Programme Monitoring Beneficiary Survey, 2020","
+        The UNHCR Livelihoods Monitoring Framework takes a program-based approach to monitoring, with the aim of tracking both outputs and the impact of UNHCR dollars spent on programming (either via partners or through direct implementation).
+
+The process for developing the indicators began in 2015 with a review of existing tools and approaches. Consultations were held with governments, the private sector, field-based staff and civil society partners to devise a set of common, standardized mea",UNHCR - The UN Refugee Agency,"agriculture-livestock, employment, livelihoods, operational capacity, survey",2021-10-17T01:25:57.883399,2026-02-05T14:29:47.293010,https://data.humdata.org/dataset/unhcr-ago-2020-lis-data-v1-1,2,Other
+ago,Angola,b35b48e2-c528-4dad-90df-cf137212020e,angola-accessibility-indicators,Angola - Accessibility Indicators,"This dataset provides insights into spatial accessibility to healthcare and
+education services across Angola. It has been created using free and
+open tools such as [openrouteservice](https://openrouteservice.org/) and open
+data sources, primarily [OpenStreetMap](https://www.openstreetmap.org/) (OSM).
+
+
+To assess accessibility to education and healthcare, we use travel-time 
+isochrones—polygons representing areas reachable within a given time or distance by 
+car. We overlay these isochrones with ",HeiGIT (Heidelberg Institute for Geoinformation Technology),"education, health facilities, transportation",2025-12-19T21:59:50.108779,2026-01-04T22:10:05.863056,https://data.humdata.org/dataset/angola-accessibility-indicators,9,Creative Commons Attribution Share-Alike (CC BY-SA)
+ago,Angola,e9988552-74e4-4ff4-943f-c782ac8bca87,social-connectedness-index,Facebook Social Connectedness Index,"We use an anonymized snapshot of all active Facebook users and their friendship networks to measure the intensity of connectedness between locations. The Social Connectedness Index (SCI) quantifies the relative probability that two individuals from different geographies are Facebook friends, providing a large-scale measure of social ties across regions.
+
+This release updates the SCI with substantially expanded global coverage and finer geographic resolution, including new subnational units acr",AI and Data for Good at Meta,social media data,2020-06-02T14:34:04.892167,2026-02-05T17:26:52.973747,https://data.humdata.org/dataset/social-connectedness-index,10,Public Domain / No restrictions (CC0)
+ago,Angola,b138131c-52d0-48c0-8351-ee1c21cadf34,cross-gender-ties,Cross Gender Ties,"Data from the paper ""Cross-Gender Social Ties Around the World"", which is available [here](https://drew-johnston.com/files/cross_gender_ties/Cross-Gender_Social_Ties_Around_the_World.pdf). ",AI and Data for Good at Meta,"economics, gender, men, social media data, socioeconomics, women",2025-01-22T15:26:20.362720,2026-02-04T14:02:38.332501,https://data.humdata.org/dataset/cross-gender-ties,12,Creative Commons Attribution International (CC BY)
+ago,Angola,eb1ba830-9464-43c8-9370-28cee0c99f5d,health-facilities-in-sub-saharan-africa,Health Facilities in Sub-Saharan Africa,"This master list of health facilities was developed from a variety of government and non-government sources from 50 countries in sub-Saharan Africa. It uses multiple geocoding methods to provide a comprehensive spatial inventory of 98 745 public health facilities. Each data record represents a health facility and has 8 descriptive variables – Location identifiers including: country, first level administrative division, latitude, longitude and LL source (source of the coordinates). Coordinates ar",HDX,"facilities-infrastructure, geodata, health, health facilities",2020-02-10T16:10:10.710718,2025-05-05T11:07:32.602087,https://data.humdata.org/dataset/health-facilities-in-sub-saharan-africa,2,Creative Commons Attribution International (CC BY)
+ago,Angola,c3c3d829-a51f-4844-b405-ef02f7746fb8,sind-aid-worker-kka-dataset,"Aid Worker KIKA (Killed, Injured, Kidnapped or Arrested) Data","This page contains agency- and publicly-reported data for events in which an [aid worker was killed, injured, kidnapped, or arrested (KIKA)](https://insecurityinsight.org/projects/aid-in-danger/aid-security-digests). Categorized by country.
+
+Please get in touch if you are interested in curated datasets: info@insecurityinsight.org",Insecurity Insight,"aid worker security, aid workers, conflict-violence, hxl, indicators",2018-02-28T09:25:08.380664,2025-08-11T13:00:44.058709,https://data.humdata.org/dataset/sind-aid-worker-kka-dataset,3,Creative Commons Attribution Share-Alike (CC BY-SA)
+ago,Angola,7afd9fda-40d0-4bfe-b3c1-33b691087d2b,angola-planet-road-surface-data,"Angola: Planet Road Surface, Width, and Passability Data","This dataset provides AI-derived road surface type, road width, road surface change (unpaved -> paved), and a Humanitarian Passability Index (HPI) using PlanetScope satellite imagery (2020 & 2024). The analysis focuses on the global arterial road network, defined as OSM highways classified as motorway, trunk, primary, and secondary, including their associated _link classes. These road types form the backbone of long-distance, high-capacity transportation and national connectivity.
+
+**This datase",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, rural, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2025-11-18T16:45:24.583406,2025-11-26T10:12:52.456826,https://data.humdata.org/dataset/angola-planet-road-surface-data,2,Other
+ago,Angola,ca15b2ed-92f8-4acc-bdc3-b37cdd2ca778,kontur-boundaries-angola,Angola: Administrative Division with Aggregated Population,"Angola administrative division with aggregated population. Built from [Kontur Population: Global Population Density for 400m H3 Hexagons](https://data.humdata.org/dataset/kontur-population-dataset) on top of [OpenStreetMap](https://www.openstreetmap.org) administrative boundaries data. Enriched with HASC codes for regions taken from Wikidata.  
+Global version of boundaries dataset: [Kontur Boundaries: Global administrative division with aggregated population](https://data.humdata.org/dataset/ko",Kontur,"administrative boundaries-divisions, baseline population, geodata",2022-04-11T11:49:17.395743,2025-08-26T16:09:16.412402,https://data.humdata.org/dataset/kontur-boundaries-angola,3,Open Database License (ODC-ODbL)
+ago,Angola,84dbf78f-3d9c-43d4-8a69-64debbd9e582,ago-rainfall-subnational,Angola: Rainfall Indicators at Subnational Level,"This dataset contains dekadal rainfall indicators, computed from Climate Hazards Group InfraRed Precipitation satellite imagery with insitu Station data (CHIRPS) version 2 and the CHIRPS-GEFS short term rainfall forecasts, aggregated by subnational administrative units. 
+
+Included indicators are (for each dekad):
+
+- 10 day rainfall [mm] (`rfh`)  
+- rainfall 1-month rolling aggregation [mm] (`r1h`)
+- rainfall 3-month rolling aggregation [mm] (`r3h`)
+- rainfall long term average [mm] (`rfh_",WFP - World Food Programme,"climate-weather, environment",2023-07-13T12:02:25.887987,2026-02-03T12:43:27.104430,https://data.humdata.org/dataset/ago-rainfall-subnational,2,Creative Commons Attribution International (CC BY)
+ago,Angola,149215f8-e978-48fa-a843-d0e186d22821,ucdp-data-for-angola,Angola - Data on Conflict Events,"This dataset is UCDP's most disaggregated dataset, covering individual events of organized violence (phenomena of lethal violence occurring at a given time and place). These events are sufficiently fine-grained to be geo-coded down to the level of individual villages, with temporal durations disaggregated to single, individual days.  
+Sundberg, Ralph, and Erik Melander, 2013, “Introducing the UCDP Georeferenced Event Dataset”, Journal of Peace Research, vol.50, no.4, 523-532  
+Högbladh Stina, 20",HDX,"conflict-violence, hxl",2019-09-16T10:13:24.781184,2026-02-03T14:17:09.783888,https://data.humdata.org/dataset/ucdp-data-for-angola,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ago,Angola,80912e37-d78b-482c-b954-47b9f682ac00,food-insecurity-mapping-southern-africa-july-september-2014,Food Insecurity Mapping - Southern Africa (July - September 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **Southern Africa**.
+
+It was last updated on September 26, 2014. The classification used is IPC V2.0 Compatible, aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* southernafrica201307_ML1	Most likely food security outcome for July-September 2014
+* southernafrica201407_ML2	Most likely food security outcome for October-December 2014
+
+Within the shapefiles, the food secu",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-15T18:45:13.941743,2025-08-26T14:22:28.587939,https://data.humdata.org/dataset/food-insecurity-mapping-southern-africa-july-september-2014,1,Creative Commons Attribution International (CC BY)
+ago,Angola,07302269-1db1-4a28-9daa-5090bad00df3,food-insecurity-mapping-southern-africa-january-march-2014,Food Insecurity Mapping - Southern Africa (January - March 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **Southern Africa**.
+
+It was last updated on January 19, 2014. The classification used is IPC V2.0 Compatible, aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* southernafrica201401_ML1	Most likely food security outcome for January-March 2014
+* southernafrica201401_ML2	Most likely food security outcome for April-June 2014
+
+Within the shapefiles, the food security outl",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-15T18:16:28.478803,2025-08-26T11:09:50.422193,https://data.humdata.org/dataset/food-insecurity-mapping-southern-africa-january-march-2014,1,Creative Commons Attribution International (CC BY)
+ago,Angola,acb5201e-9553-4c30-9790-5c0e698e6838,food-insecurity-mapping-southern-africa-october-december-2015,Food Insecurity Mapping - Southern Africa (October - December 2015),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **Southern Africa**.
+
+It was last updated on February 05, 2016. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* SA201304_ML1	Most likely food security outcome for October-December 2015
+* SA201304_ML2	Most likely food security ",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-15T18:07:46.642708,2025-08-26T15:25:35.956523,https://data.humdata.org/dataset/food-insecurity-mapping-southern-africa-october-december-2015,1,Creative Commons Attribution International (CC BY)
+ago,Angola,aeaccada-e96d-46f2-8e74-29fd39509f56,food-insecurity-mapping-southern-africa-july-september-2015,Food Insecurity Mapping - Southern Africa (July - September 2015),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **Southern Africa**.
+
+It was last updated on August 19, 2015. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* SA201304_ML1	Most likely food security outcome for July-September 2015
+* SA201304_ML2	Most likely food security outc",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-15T19:21:14.775937,2025-08-26T15:25:39.172099,https://data.humdata.org/dataset/food-insecurity-mapping-southern-africa-july-september-2015,1,Creative Commons Attribution International (CC BY)
+ago,Angola,6b40ae7d-a284-4096-8848-100bd4f0735b,food-insecurity-mapping-southern-africa-april-june-2015,Food Insecurity Mapping - Southern Africa (April - June 2015),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **Southern Africa**.
+
+It was last updated on June 01, 2015. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* southernafrica201304_ML1	Most likely food security outcome for April-June 2015
+* southernafrica201304_ML2	Most likely ",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, el nino-el nina, food security",2015-10-15T19:16:22.223823,2025-08-26T13:27:10.821422,https://data.humdata.org/dataset/food-insecurity-mapping-southern-africa-april-june-2015,1,Creative Commons Attribution International (CC BY)
+ago,Angola,7523b025-72c1-4154-a65f-7b3dfa089940,food-insecurity-mapping-southern-africa-january-march-2015,Food Insecurity Mapping - Southern Africa (January - March 2015),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **Southern Africa**.
+
+It was last updated on February 10, 2015. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* southernafrica201304_ML1	Most likely food security outcome for January-March 2015
+* southernafrica201304_ML2	Most ",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-15T19:04:53.742698,2025-08-26T13:52:01.938183,https://data.humdata.org/dataset/food-insecurity-mapping-southern-africa-january-march-2015,1,Creative Commons Attribution International (CC BY)
+ago,Angola,6ba77587-c567-4be3-b00a-2e49045371ce,food-insecurity-mapping-southern-africa-october-december-2014,Food Insecurity Mapping - Southern Africa (October - December 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **Southern Africa**.
+
+It was last updated on November 13, 2014. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* southernafrica201304_ML1	Most likely food security outcome for October-December 2014
+* southernafrica201304_ML2	Mo",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-15T18:54:43.354090,2025-08-26T13:27:11.750962,https://data.humdata.org/dataset/food-insecurity-mapping-southern-africa-october-december-2014,1,Creative Commons Attribution International (CC BY)
+ago,Angola,9637e552-6874-4d2e-9032-d6bf31628ff0,food-insecurity-mapping-southern-africa-april-june-2014,Food Insecurity Mapping - Southern Africa (April - June 2014),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **Southern Africa**.
+
+It was last updated on July 17, 2014. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* southernafrica201304_ML1	Most likely food security outcome for April-June 2014
+* southernafrica201304_ML2	Most likely ",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-15T18:31:12.128500,2025-08-26T14:53:17.260090,https://data.humdata.org/dataset/food-insecurity-mapping-southern-africa-april-june-2014,1,Creative Commons Attribution International (CC BY)
+ago,Angola,708dccdf-c303-447e-8aa0-43ab343fc45c,food-insecurity-mapping-southern-africa-africa-july-september-2013,Food Insecurity Mapping - Southern Africa (July - September 2013),"This Archive contains shapefiles for FEWS NET Food Security Outlook for  **Southern Africa**.
+
+It was last updated on July 14, 2013. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* southernafrica201307_ML1	Most likely food security outcome for July-September 2013
+* southernafrica201307_ML2	Most li",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-15T17:56:09.872661,2025-08-26T13:51:57.475481,https://data.humdata.org/dataset/food-insecurity-mapping-southern-africa-africa-july-september-2013,1,Creative Commons Attribution International (CC BY)
+ago,Angola,089948e5-9388-4510-acf8-90aca121e8c5,food-insecurity-mapping-southern-africa-africa-april-june-2013,Food Insecurity Mapping - Southern Africa (April - June 2013),"This Archive contains shapefiles for FEWS NET Food Security Outlook for  **Southern Africa**.
+
+It was last updated on June 14, 2013. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* southernafrica201304_ML1	Most likely food security outcome for April-June 2013
+* southernafrica201304_ML2	Most likely",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-15T15:12:18.954497,2025-08-26T11:09:49.376002,https://data.humdata.org/dataset/food-insecurity-mapping-southern-africa-africa-april-june-2013,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ago,Angola,49f435a9-79bb-424e-8baa-69c42f5fe638,food-insecurity-mapping-southern-africa-january-march-2013,Food Insecurity Mapping - Southern Africa (January - March 2013),"This Archive contains shapefiles for FEWS NET Food Security Outlook for **Southern Africa**.
+
+It was last updated on January 14, 2013. The classification used is [IPC V2.0 Compatible](http://www.fews.net/nosso-trabalho/nosso-trabalho/classifica%C3%A7%C3%A3o-integrada-de-fases), aimed to address acute food insecurity.
+
+The two shapefiles represent the two analytic periods:
+
+* southernafrica201304_ML1	Most likely food security outcome for January-March 2013
+* southernafrica201304_ML2	Most l",HDX,"agriculture-livestock, climate-weather, complex emergency-conflict-security, food security",2015-10-15T15:04:08.578300,2025-08-26T12:45:13.986642,https://data.humdata.org/dataset/food-insecurity-mapping-southern-africa-january-march-2013,1,Creative Commons Attribution International (CC BY)
+ago,Angola,71f41475-0f0c-487e-bd46-3a7cee99057f,angola-road-surface-data,Angola: Road Surface Data,"
+                
+                This dataset provides detailed information on road surfaces from OpenStreetMap (OSM) data, distinguishing between **paved** and **unpaved** surfaces across the region.
+                This information is based on road surface prediction derived from hybrid deep learning approach. For more information on Methods, refer to the [paper](http://arxiv.org/abs/2410.19874)
+                
+                  
+Roughly 0.284 million km of roads are mapped in OSM in this re",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2024-11-19T10:22:46.325562,2025-08-26T13:52:50.153479,https://data.humdata.org/dataset/angola-road-surface-data,2,odc-odbl
+ago,Angola,3ca138a8-0832-47be-8908-5f9a95c330d9,ago-ndvi-subnational,Angola: NDVI at Subnational Level,"This dataset contains dekadal NDVI indicators computed from NASA's Moderate Resolution Imaging Spectroradiometer (MODIS) collection 6.1 from the Aqua and Terra satellite aggregated by sub-national administrative units.
+
+Included indicators are (for each dekad):
+
+- 10 day NDVI (`vim`)  
+- NDVI long term average (`vim_lta`)
+- 10 day NDVI anomaly [%] (`viq`)
+
+The administrative units used for aggregation are based on WFP data and contain a Pcode reference attributed to each unit. The number",WFP - World Food Programme,"climate-weather, environment",2023-07-13T12:03:35.890654,2026-02-03T12:42:17.910228,https://data.humdata.org/dataset/ago-ndvi-subnational,2,Creative Commons Attribution International (CC BY)
+ago,Angola,0b832a52-8cf5-45da-9d52-845c77a07299,worldpop-age-and-gender-structures-2015-2030-ago,Angola - Age and Gender Structures (2015-2030),"Estimates of total number of people per grid square broken down by gender and age groupings (including 0-1 and by 5-year up to 90+) for Angola, R2025A version v1. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are estimated number of male, female or both in each age group per grid square.&nbsp;  
+  
+More information can be found in the [Release Statement](https:/",WorldPop,"baseline population, demographics, gender and age disaggregated data-gadd, geodata",2025-03-14T04:39:02.253067,2025-09-04T10:26:44.538545,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-2015-2030-ago,32,Other
+ago,Angola,0b0d36a6-d455-431b-b4a8-e11198c0b33c,angola-walking-travel-time-to-nearest-level-iv-health-centre,Angola Walking Travel Time to nearest Level IV health centre,"A 100 m spatial resolution geotiff of walking travel time in seconds to nearest health facility in Angola. The data was generated using the Child Poverty and Access to Services (CPAS) software (10.5281/zenodo.4638563) and was created as part of the CPAS project within the Data for Children Collaborative. The travel time is calculated assuming walking speeds on all roads, tracks, paths and land cover types. A full description is available [here](https://doi.org/10.1038/s41597-022-01274-w) a video",Data for Children Collaborative,"africa, geodata, health facilities, transportation",2024-12-09T21:27:19.837130,2025-10-29T02:10:39.516381,https://data.humdata.org/dataset/angola-walking-travel-time-to-nearest-level-iv-health-centre,1,Creative Commons Attribution International (CC BY)
+ago,Angola,f2d5f558-30d4-48df-b6ae-509c134951f5,angola-motorised-travel-time-in-seconds-to-nearest-health-centre,Angola Motorised Travel Time (in seconds) to nearest health centre,"A 100 m spatial resolution geotiff of motorised travel time in seconds to nearest health facility in Angola. The data was generated using the Child Poverty and Access to Services (CPAS) software (10.5281/zenodo.4638563) and was created as part of the CPAS project within the Data for Children Collaborative. The travel time is calculated assuming driving speeds of local public transport options on all-weather roads/asphalt roads and walking speeds on all other roads, tracks, paths and land cover t",Data for Children Collaborative,"africa, geodata, health facilities, transportation",2024-12-09T21:27:21.145270,2025-10-29T02:10:40.228437,https://data.humdata.org/dataset/angola-motorised-travel-time-in-seconds-to-nearest-health-centre,1,Creative Commons Attribution International (CC BY)
+ago,Angola,e7ebdaec-ef76-424a-8718-030a56a77473,world-bank-external-debt-indicators-for-angola,Angola - External Debt,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-angola) on HDX.
+
+Debt statistics provide a detailed picture of debt stocks and flows of developing countries. Data presented as part of the Quarterly External Debt Statistics takes a closer look at the external debt of high-income countries and emerging markets to enable a more complete understanding of g",World Bank Group,"economics, hxl, indicators",2019-11-19T13:04:48.382422,2026-01-27T13:05:39.432430,https://data.humdata.org/dataset/world-bank-external-debt-indicators-for-angola,2,Creative Commons Attribution International (CC BY)
+ago,Angola,fc92f248-5f79-4e5f-bc12-228f54605a2a,world-bank-climate-change-indicators-for-angola,Angola - Climate Change,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-angola) on HDX.
+
+Climate change is expected to hit developing countries the hardest. Its effects—higher temperatures, changes in precipitation patterns, rising sea levels, and more frequent weather-related disasters—pose risks for agriculture, food, and water supplies. At stake are recent gains in the fig",World Bank Group,"climate-weather, hxl, indicators",2019-11-19T13:04:36.926612,2026-01-27T13:05:32.676843,https://data.humdata.org/dataset/world-bank-climate-change-indicators-for-angola,2,Creative Commons Attribution International (CC BY)
+ago,Angola,2f804189-4228-4171-88ad-74273399af3c,wfp-and-fao-overview-of-countries-affected-by-the-2015-16-el-nino,WFP and FAO Overview of Countries Affected by the El Niño,"This dataset contains a list of the countries affected by the El Niño as at April 21, 2016 as reported jointly by FAO, the Global Food Security Cluster and WFP on 21 April 2016 in the [2015-2016 El Niño: WFP and FAO Overview](http://www.foodsecuritycluster.net/document/2015-2016-el-nino-wfp-and-fao-overview) update. According to the World Bank, El Niño is likely to have a negative impact in more isolated local food markets, and many countries are already facing increased food prices. Food Securi",HDX,"el nino-el nina, food security, geodata, humanitarian needs overview-hno, nutrition",2016-06-17T19:07:30.743280,2025-06-12T01:38:25.737986,https://data.humdata.org/dataset/wfp-and-fao-overview-of-countries-affected-by-the-2015-16-el-nino,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+ago,Angola,9bdaa970-709a-48a9-b031-b35a17eedf06,world-bank-financial-sector-indicators-for-angola,Angola - Financial Sector,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-angola) on HDX.
+
+An economy's financial markets are critical to its overall development. Banking systems and stock markets enhance growth, the main factor in poverty reduction. Strong financial systems provide reliable and accessible information that lowers transaction costs, which in turn bolsters resour",World Bank Group,"economics, hxl, indicators",2019-11-19T13:03:16.656326,2026-01-27T13:03:52.486026,https://data.humdata.org/dataset/world-bank-financial-sector-indicators-for-angola,2,Creative Commons Attribution International (CC BY)
+ago,Angola,a3f69185-7851-4e59-842d-d173d38e05b8,worldpop-population-counts-2015-2030-ago,Angola - Spatial Distribution of Population (2015-2030),"Estimates, total number of people per grid-cell. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are number of people per pixel. The mapping approach is Random Forest-based dasymetric redistribution.  
+  
+More information can be found in the [Release Statement](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf) ",WorldPop,"baseline population, geodata",2025-03-14T04:39:00.617705,2025-09-04T11:29:36.802235,https://data.humdata.org/dataset/worldpop-population-counts-2015-2030-ago,32,Other

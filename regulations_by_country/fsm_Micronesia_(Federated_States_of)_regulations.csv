@@ -1,0 +1,213 @@
+country_code,country_name,dataset_id,dataset_name,title,description,organization,tags,created,modified,url,num_resources,license
+fsm,Micronesia (Federated States of),95fd0c3c-02de-46d1-a1cc-e3c16b660d98,who-data-for-micronesia-federated-states-of,Micronesia (Federated States of) - Health Indicators,"This dataset contains data from WHO's [data portal](https://www.who.int/gho/en/) covering the following categories:  
+  
+Air pollution, Antimicrobial resistance (AMR), Assistive technology, Child mortality, Dementia diagnosis, treatment and care, Dementia policy and legislation, Environment and health, Foodborne Diseases Estimates, Global Dementia Observatory (GDO), Global Health Estimates: Life expectancy and leading causes of death and disability, Global Information System on Alcohol and Healt",World Health Organization,"disability, disease, environment, health, hxl, indicators, maternity, mental health, nutrition, vaccination-immunization, women",2024-06-27T11:46:46.868006,2025-02-07T17:36:32.639614,https://data.humdata.org/dataset/who-data-for-micronesia-federated-states-of,36,Other
+fsm,Micronesia (Federated States of),a9b18d3f-f147-42ed-870f-c20d91c9090c,emdat-country-profiles-fsm,"EM-DAT - Country Profiles, Micronesia (Federated States of)","# Aggregated figures for natural hazard related events in EM-DAT: *Micronesia (Federated States of)*
+
+Documentation on the Country Profiles [available here](https://doc.emdat.be/docs/data-accessibility/#the-humanitarian-data-exchange-hdx-em-dat-country-profiles)
+
+How to cite the EM-DAT Project [here](https://doc.emdat.be/docs/introduction/#how-to-cite)
+
+Main dataset on HDX: [EM-DAT - Country Profiles](https://data.humdata.org/dataset/emdat-country-profiles)
+
+More on the EM-DAT database :  [websi",Centre for Research on the Epidemiology of Disasters,"affected population, economics, fatalities, hxl, natural disasters",2025-06-17T11:06:28.051210,2026-02-06T02:10:42.430731,https://data.humdata.org/dataset/emdat-country-profiles-fsm,1,Other
+fsm,Micronesia (Federated States of),b7c9d8fd-2ae3-490f-95f6-8687e6669611,world-bank-private-sector-indicators-for-micronesia-fed-sts,"Micronesia, Fed. Sts. - Private Sector","Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-micronesia-fed-sts) on HDX.
+
+Private markets drive economic growth, tapping initiative and investment to create productive jobs and raise incomes. Trade is also a driver of economic growth as it integrates developing countries into the world economy and generates benefits for their people.  Data on the pr",World Bank Group,"economics, hxl, indicators",2019-11-19T16:19:03.638655,2026-01-27T17:43:39.575992,https://data.humdata.org/dataset/world-bank-private-sector-indicators-for-micronesia-fed-sts,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),3e966c54-856f-43f9-9ff8-06dd5aa9b58d,who-data-for-fsm,Micronesia (Federated States of) - Health Indicators,"This dataset contains data from WHO's [data portal](https://www.who.int/gho/en/) covering the following categories:  
+  
+Adolescent, Ageing, Air pollution, Assistive technology, Child, Child mortality, Cross-cutting, Dementia diagnosis, treatment and care, Environment and health, Food safety, Global Dementia Observatory (GDO), Global Health Estimates: Life expectancy and leading causes of death and disability, Global Information System on Alcohol and Health, Global Patient Safety Observatory, Gl",World Health Organization,"disability, disease, environment, health, hxl, indicators, maternity, mental health, nutrition, vaccination-immunization",2017-07-27T17:21:51.887632,2026-01-15T16:54:10.364148,https://data.humdata.org/dataset/who-data-for-fsm,33,Other
+fsm,Micronesia (Federated States of),cf1fe8e8-ad23-4b42-a7b3-c248475ad01d,worldpop-population-density-for-micronesia-federated-states-of,Micronesia (Federated States of) - Population Density,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>
+Datasets are available to download in Geotiff and ASCII XYZ format at a <u>resolution of 30 arc-seconds (approximately 1km at the equator)</u>
+<br/> 
+
+-Unconstraine",WorldPop,"baseline population, geodata",2020-11-24T00:05:30.551537,2025-08-26T16:13:05.907673,https://data.humdata.org/dataset/worldpop-population-density-for-micronesia-federated-states-of,20,Other
+fsm,Micronesia (Federated States of),26422761-daac-4366-8aee-7ce3bd6f4615,worldpop-population-counts-for-micronesia-federated-states-of,Micronesia (Federated States of) - Population Counts,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+Bespoke methods used to produce datasets for specific individual countries are available through the <b>WorldPop Open Population Repository (WOPR)</b> link below. ",WorldPop,"baseline population, geodata",2017-07-20T09:09:26.520513,2025-08-26T12:05:18.701679,https://data.humdata.org/dataset/worldpop-population-counts-for-micronesia-federated-states-of,32,Other
+fsm,Micronesia (Federated States of),1cd931c3-42b8-4ce3-b398-a19ec5356823,worldpop-age-and-gender-structures-for-micronesia-federated-states-of,Micronesia (Federated States of) - Age and gender structures,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
+Please make sure you have read our <a href=""/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
+<br/><br/>   
+
+A description of the modelling methods used for age and gender structures can be found in 
+<a href=""https://pophealthmetrics.biomedcentral.com/articles/10.1186/1478-7954-11-11"" target=""",WorldPop,"baseline population, demographics, geodata",2019-05-27T13:04:05.827014,2025-08-26T11:36:35.125105,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-for-micronesia-federated-states-of,180,Other
+fsm,Micronesia (Federated States of),b03039a4-0fab-4795-aea2-5cee97192af0,world-bank-gender-indicators-for-micronesia-fed-sts,"Micronesia, Fed. Sts. - Gender","Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-micronesia-fed-sts) on HDX.
+
+Gender equality is a core development objective in its own right. It is also smart development policy and sound business practice. It is integral to economic growth, business growth and good development outcomes. Gender equality can boost productivity, enhance prospects for th",World Bank Group,"gender, hxl, indicators",2019-11-19T16:19:32.508704,2026-01-27T17:43:57.664260,https://data.humdata.org/dataset/world-bank-gender-indicators-for-micronesia-fed-sts,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),d52b60e6-59c1-44d9-9248-6911ca8807ed,world-bank-public-sector-indicators-for-micronesia-fed-sts,"Micronesia, Fed. Sts. - Public Sector","Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-micronesia-fed-sts) on HDX.
+
+Effective governments improve people's standard of living by ensuring access to essential services –  health, education, water and sanitation, electricity, transport – and the opportunity to live and work in peace and security. Data here includes World Bank staff assessments o",World Bank Group,"economics, hxl, indicators",2019-11-19T16:19:10.010609,2026-01-27T17:43:44.152033,https://data.humdata.org/dataset/world-bank-public-sector-indicators-for-micronesia-fed-sts,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),2557f713-e8af-4ae8-9baf-8af5b9c28e8c,facebook-business-activity-trends-during-covid19,Facebook Business Activity Trends during COVID19,"Business Activity Trends During COVID-19 uses the rate that businesses post on Facebook compared to pre-crisis levels to measure how crisis events are affecting different economic sectors each day.
+
+Learn more details here: https://dataforgood.facebook.com/dfg/tools/business-activity-trends
+and 
+https://dataforgood.facebook.com/dfg/resources/business-activity-trends-methodology-paper",AI and Data for Good at Meta,"covid-19, economics",2023-05-15T20:30:27.885112,2025-11-19T10:30:26.106524,https://data.humdata.org/dataset/facebook-business-activity-trends-during-covid19,1,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),1321b919-4614-48f1-ad78-2014c09f5e4c,idmc-idp-data-fsm,Micronesia (Federated States of) - Internal Displacements (New Displacements) – IDPs,"The [Global Internal Displacement Database (GIDD)](http://www.internal-displacement.org/database/displacement-data), maintained by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), provides comprehensive, validated annual estimates of internal displacement worldwide. It defines internally displaced persons (IDPs) in line with the [1998 Guiding Principles](https://www.internal-displacement.org/internal-displacement/guiding-principles-on-internal-displac",Internal Displacement Monitoring Centre (IDMC),"displacement, hxl, internally displaced persons-idp, natural disasters",2019-09-16T09:16:39.245835,2025-07-21T07:49:18.887535,https://data.humdata.org/dataset/idmc-idp-data-fsm,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+fsm,Micronesia (Federated States of),fe07abe3-3b10-49b1-8820-487463207462,idmc-event-data-for-fsm,Micronesia (Federated States of) - Internal Displacements Updates (IDU) (event data),"**Resource has no data rows!** No conflict and disaster population movement (flows) data recorded for Micronesia (Federated States of) in the last 180 days.  
+  
+The **IDU (Internal Displacement Updates) dataset**, provided by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), offers timely event data and provisional information on new internal displacements caused by conflicts and disasters. Representing the most recent available information over a 180",Internal Displacement Monitoring Centre (IDMC),"displacement, internally displaced persons-idp",2023-12-14T02:42:31.176108,2026-02-05T11:22:18.573693,https://data.humdata.org/dataset/idmc-event-data-for-fsm,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+fsm,Micronesia (Federated States of),29d9d352-eff7-4d33-9713-6e0b6e3ab791,gar15-global-exposure-dataset-for-micronesia-federated-states-of,GAR15 Global Exposure Dataset for Micronesia (Federated States of),"The GAR15 global exposure database is based on a top-down approach where statistical information including socio-economic, building type, and capital stock at a national level are transposed onto the grids of 5x5 or 1x1 using geographic distribution of population data and gross domestic product (GDP) as proxies.",United Nations Office for Disaster Risk Reduction (UNDRR),"disaster risk reduction-drr, geodata, hazards and risk",2016-01-14T10:25:01.758788,2023-05-16T04:20:12.316172,https://data.humdata.org/dataset/gar15-global-exposure-dataset-for-micronesia-federated-states-of,1,Other
+fsm,Micronesia (Federated States of),a3d026c6-fb5f-4e61-b4f1-565f39bbd40f,unesco-data-for-micronesia-federated-states-of,Micronesia (Federated States of) - Education Indicators,"Education indicators for Micronesia (Federated States of).
+
+Contains data from the UNESCO Institute for Statistics [bulk data service](http://data.uis.unesco.org) covering the following categories: SDG 4 Global and Thematic (made 2025 February), Other Policy Relevant Indicators (made 2025 February), Demographic and Socio-economic (made 2025 February)",UNESCO,"demographics, education, hxl, indicators, socioeconomics, sustainable development, sustainable development goals-sdg",2020-04-03T11:51:59.709225,2025-05-09T02:26:20.296917,https://data.humdata.org/dataset/unesco-data-for-micronesia-federated-states-of,9,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+fsm,Micronesia (Federated States of),dc9f2ca4-8b62-4747-89b1-db426ce617a0,climate-change-opinion-survey,Climate Change Opinion Survey,"In partnership with Yale, Meta launched a climate change opinion survey that explores public climate change knowledge, attitudes, policy preferences, and behaviors. 2023 aggregated survey responses now available.
+
+ The 2022 survey includes respondents from nearly 200 countries and territories. We are sharing country level data from this survey, providing policymakers, research institutions, and nonprofits with an international view of public climate change opinion.
+
+For more information plea",AI and Data for Good at Meta,"climate-weather, environment",2021-06-24T19:32:44.994175,2025-11-19T10:30:08.097998,https://data.humdata.org/dataset/climate-change-opinion-survey,6,Public Domain / No restrictions (CC0)
+fsm,Micronesia (Federated States of),50702708-42a4-4fac-a5f6-35aec5796525,hdro-data-for-micronesia-federated-states-of,Micronesia (Federated States of) - Human Development Indicators,"The aim of the Human Development Report is to stimulate global, regional and national policy-relevant discussions on issues pertinent to human development. Accordingly, the data in the Report require the highest standards of data quality, consistency, international comparability and transparency. The Human Development Report Office (HDRO) fully subscribes to the Principles governing international statistical activities.
+
+The HDI was created to emphasize that people and their capabilities should ",UNDP Human Development Reports Office (HDRO),"demographics, development, education, gender, health, indicators, socioeconomics",2020-04-29T10:28:43.808576,2026-01-01T10:57:54.372568,https://data.humdata.org/dataset/hdro-data-for-micronesia-federated-states-of,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+fsm,Micronesia (Federated States of),a68d6510-5a28-4a7f-b470-cf8269cc768e,world-bank-trade-indicators-for-micronesia-fed-sts,"Micronesia, Fed. Sts. - Trade","Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-micronesia-fed-sts) on HDX.
+
+Trade is a key means to fight poverty and achieve the Millennium Development Goals, specifically by improving developing country access to markets, and supporting a rules based, predictable trading system. In cooperation with other international development partners, the World",World Bank Group,"hxl, indicators, trade",2019-11-19T16:19:49.817992,2026-01-27T17:44:10.714969,https://data.humdata.org/dataset/world-bank-trade-indicators-for-micronesia-fed-sts,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),c60e8f23-f152-42d9-bb15-0ab74d6e1ef6,world-bank-poverty-indicators-for-micronesia-fed-sts,"Micronesia, Fed. Sts. - Poverty","Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-micronesia-fed-sts) on HDX.
+
+For countries with an active poverty monitoring program, the World Bank—in collaboration with national institutions, other development agencies, and civil society—regularly conducts analytical work to assess the extent and causes of poverty and inequality, examine the impact o",World Bank Group,"hxl, indicators, poverty",2019-11-19T16:18:55.675228,2026-01-27T17:43:35.350499,https://data.humdata.org/dataset/world-bank-poverty-indicators-for-micronesia-fed-sts,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),2a0a29b4-5979-4ef7-b420-74b9945f3038,world-bank-economy-and-growth-indicators-for-micronesia-fed-sts,"Micronesia, Fed. Sts. - Economy and Growth","Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-micronesia-fed-sts) on HDX.
+
+Economic growth is central to economic development. When national income grows, real people benefit. While there is no known formula for stimulating economic growth, data can help policy-makers better understand their countries' economic situations and guide any work toward im",World Bank Group,"economics, hxl, indicators",2019-11-19T16:17:27.148135,2026-01-27T17:42:32.111808,https://data.humdata.org/dataset/world-bank-economy-and-growth-indicators-for-micronesia-fed-sts,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),4dd9b596-bf10-42c9-9441-80a0b9c358ee,fsm-ghsl,Micronesia (Federated States of): Copernicus Global Human Settlement Layer (GHSL),"Open and free data for assessing the human presence on the planet.  
+The Global Human Settlement Layer (GHSL) project produces global spatial information, evidence-based analytics, and knowledge describing the human presence on the planet. The GHSL relies on the design and implementation of spatial data processing technologies that allow automatic data analytics and information extraction from large amounts of heterogeneous geospatial data including global, fine-scale satellite image data strea",Copernicus,"facilities-infrastructure, populated places-settlements, population",2025-01-09T16:44:48.873892,2025-01-09T16:44:50.409456,https://data.humdata.org/dataset/fsm-ghsl,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),c8c2b966-5d83-411e-a511-c93796f83131,who-historical-data-for-fsm,Micronesia (Federated States of) - Historical Health Indicators,This dataset contains historical data from WHO's [data portal](https://www.who.int/gho/en/).,World Health Organization,"hxl, indicators",2024-06-25T23:26:30.891382,2025-02-07T17:26:16.851490,https://data.humdata.org/dataset/who-historical-data-for-fsm,1,Other
+fsm,Micronesia (Federated States of),aece61c8-225b-4010-b365-f5b901e53827,micronesia-acled-conflict-data,Micronesia - Conflict Events,"A weekly dataset providing the total number of reported political violence, civilian-targeting, and demonstration events in Micronesia. Note: These are aggregated data files organized by country-year and country-month. To access full event data, please [register](https://acleddata.com/register/) to use the [Data Export Tool](https://acleddata.com/data-export-tool/) and [API](https://acleddata.com/download/2833/) on the ACLED website.",Armed Conflict Location & Event Data Project (ACLED),conflict-violence,2022-02-09T02:27:27.314769,2026-02-04T17:34:17.429985,https://data.humdata.org/dataset/micronesia-acled-conflict-data,3,Other
+fsm,Micronesia (Federated States of),0b87d092-80b5-4a49-bc4e-b754f2eb6ff9,hdx-hapi-fsm,HDX HAPI Data for Micronesia (Federated States of),"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,"baseline population, climate-weather, conflict-violence, hazards and risk, indicators, refugees",2024-10-24T21:40:56.432389,2026-02-05T08:49:49.934440,https://data.humdata.org/dataset/hdx-hapi-fsm,6,Other
+fsm,Micronesia (Federated States of),0074c7d8-e19e-4a7d-94dd-2151a2153202,faostat-food-prices-for-micronesia-federated-states-of,Micronesia (Federated States of) - Food Prices,"Food Prices for Micronesia (Federated States of).
+
+Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json) covering the following categories: Consumer Price Indices, Deflators, Exchange rates",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators",2020-05-04T08:20:39.180193,2026-02-02T11:37:16.904970,https://data.humdata.org/dataset/faostat-food-prices-for-micronesia-federated-states-of,4,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+fsm,Micronesia (Federated States of),27e3d1c6-c57a-4159-85a4-adb6b7aca6b9,cod-ps-global,OCHA Global Subnational Population Statistics,"Latest COD population statistics compiled at the admin level. The CSV files contain subnational p-codes, their corresponding administrative names, source organization, and reference dates where available. These are constructed from individual country level population files, which can be found using [this search](https://data.humdata.org/dataset/?dataseries_name=COD+-+Subnational+Population+Statistics) on HDX.",HDX,"baseline population, gender and age disaggregated data-gadd, hxl",2024-11-07T17:07:08.144858,2026-02-05T10:57:42.638159,https://data.humdata.org/dataset/cod-ps-global,5,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),891e6f72-d0b5-44b5-bd4c-5b177d157424,hdx-hapi-data-availability,HDX HAPI - Metadata: Data Availability,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+fsm,Micronesia (Federated States of),9b2e1d5b-0d0b-49a7-9668-c8f5e2ee9081,hdx-hapi-population,HDX HAPI - Geography & Infrastructure: Baseline Population,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+
+Warnings typically i",HDX Humanitarian API Data,"baseline population, gender and age disaggregated data-gadd, hxl",2024-10-24T21:32:52.767230,2026-02-05T10:57:44.847090,https://data.humdata.org/dataset/hdx-hapi-population,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),856c326d-748c-43c2-89e4-8b25098a7340,hdx-hapi-national-risk,HDX HAPI - Coordination & Context: National Risk,"This dataset contains data obtained from the
+[HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
+which provides standardized humanitarian indicators designed
+for seamless interoperability from multiple sources.
+The data facilitates automated workflows and visualizations
+to support humanitarian decision making.
+For more information, please see the HDX HAPI
+[landing page](https://data.humdata.org/hapi)
+and
+[documentation](https://hdx-hapi.readthedocs.io/en/latest/).
+",HDX Humanitarian API Data,hazards and risk,2024-10-24T21:27:58.820492,2026-02-05T08:39:53.216157,https://data.humdata.org/dataset/hdx-hapi-national-risk,1,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),dc71c13f-e848-4ddc-9074-17e608464b63,cod-ab-fsm,Micronesia (Federated States of) - Subnational Administrative Boundaries,"Micronesia (Federated States of) administrative level 0-2 boundaries (COD-AB) dataset.
+
+These administrative boundaries were established in:  2019
+
+This COD-AB was most recently reviewed for accuracy and necessary changes in October 2024.  The COD-AB does not require any update.
+
+Sourced from Federated States of Micronesia Division of Statistics,  2010 Census of Population and Housing and Secretariat of the Pacific Community, Statistics for Development Division
+
+Vetting by Information Te",OCHA Office of the Pacific Islands,"administrative boundaries-divisions, gazetteer, geodata",2019-06-17T08:38:55.330757,2025-07-01T10:19:04.688532,https://data.humdata.org/dataset/cod-ab-fsm,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+fsm,Micronesia (Federated States of),ee635e39-8bb6-42da-9386-479ec4d85d13,world-bank-science-and-technology-indicators-for-micronesia-fed-sts,"Micronesia, Fed. Sts. - Science and Technology","Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-micronesia-fed-sts) on HDX.
+
+Technological innovation, often fueled by governments, drives industrial growth and helps raise living standards. Data here aims to shed light on countries technology base: research and development, scientific and technical journal articles, high-technology exports, royalty an",World Bank Group,"economics, hxl, indicators",2019-11-19T16:19:14.068337,2026-01-27T17:43:45.897796,https://data.humdata.org/dataset/world-bank-science-and-technology-indicators-for-micronesia-fed-sts,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),11ff9ef0-19ae-48e6-811c-e064cf353878,world-bank-energy-and-mining-indicators-for-micronesia-fed-sts,"Micronesia, Fed. Sts. - Energy and Mining","Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-micronesia-fed-sts) on HDX.
+
+The world economy needs ever-increasing amounts of energy to sustain economic growth, raise living standards, and reduce poverty. But today's trends in energy use are not sustainable. As the world's population grows and economies become more industrialized, nonrenewable energy",World Bank Group,"development, energy, hxl, indicators",2019-11-19T16:18:07.894258,2026-01-27T17:42:50.069601,https://data.humdata.org/dataset/world-bank-energy-and-mining-indicators-for-micronesia-fed-sts,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),ad4d7e37-2700-4efa-ad9c-362f7b253082,whosonfirst-data-admin-fsm,Micronesia (Federated States of): WOF Administrative Subdivisions and Human Settlements,"This dataset contains administrative polygons grouped by country (admin-0) with the following subdivisions according to Who's On First placetypes:  
+- macroregion (admin-1 including region)  
+- region (admin-2 including state, province, department, governorate)  
+- macrocounty (admin-3 including arrondissement)  
+- county (admin-4 including prefecture, sub-prefecture, regency, canton, commune)  
+- localadmin (admin-5 including municipality, local government area, unitary authority, commune, subu",Who's On First,"administrative boundaries-divisions, geodata, populated places-settlements, population",2024-04-12T13:53:11.161905,2025-10-01T14:07:30.368696,https://data.humdata.org/dataset/whosonfirst-data-admin-fsm,1,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),c50897ed-6d9f-4a88-9fa3-63acd73f7002,micronesia-accessibility-indicators,Micronesia - Accessibility Indicators,"This dataset provides insights into spatial accessibility to healthcare and
+education services across Micronesia. It has been created using free and
+open tools such as [openrouteservice](https://openrouteservice.org/) and open
+data sources, primarily [OpenStreetMap](https://www.openstreetmap.org/) (OSM).
+
+
+To assess accessibility to education and healthcare, we use travel-time 
+isochrones—polygons representing areas reachable within a given time or distance by 
+car. We overlay these isochrones w",HeiGIT (Heidelberg Institute for Geoinformation Technology),"education, health facilities, transportation",2025-12-21T15:04:25.269420,2026-01-04T22:11:31.080337,https://data.humdata.org/dataset/micronesia-accessibility-indicators,9,Creative Commons Attribution Share-Alike (CC BY-SA)
+fsm,Micronesia (Federated States of),a1a30440-d7ab-4e22-8636-ef717a20be5d,cod-ps-fsm,Micronesia (Federated States of) - Subnational Population Statistics,"Federated States of Micronesia 2010 administrative level 0 (country), 1 (state), and 2 (municipality) sex and age disaggregated population statistics
+
+REFERENCE YEAR:  2010
+",OCHA Office of the Pacific Islands,"baseline population, gazetteer, gender and age disaggregated data-gadd",2019-06-14T07:20:52.770108,2025-07-22T20:39:15.857427,https://data.humdata.org/dataset/cod-ps-fsm,6,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+fsm,Micronesia (Federated States of),90ae25eb-7038-4355-841e-67be50349cf0,faostat-food-security-indicators-for-micronesia-federated-states-of,Micronesia (Federated States of) - Food Security and Nutrition Indicators,"Food Security and Nutrition Indicators for Micronesia (Federated States of).
+
+Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json).",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators, nutrition",2019-03-10T11:07:25.652306,2026-02-02T11:37:22.873202,https://data.humdata.org/dataset/faostat-food-security-indicators-for-micronesia-federated-states-of,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+fsm,Micronesia (Federated States of),e9988552-74e4-4ff4-943f-c782ac8bca87,social-connectedness-index,Facebook Social Connectedness Index,"We use an anonymized snapshot of all active Facebook users and their friendship networks to measure the intensity of connectedness between locations. The Social Connectedness Index (SCI) quantifies the relative probability that two individuals from different geographies are Facebook friends, providing a large-scale measure of social ties across regions.
+
+This release updates the SCI with substantially expanded global coverage and finer geographic resolution, including new subnational units acr",AI and Data for Good at Meta,social media data,2020-06-02T14:34:04.892167,2026-02-05T17:26:52.973747,https://data.humdata.org/dataset/social-connectedness-index,10,Public Domain / No restrictions (CC0)
+fsm,Micronesia (Federated States of),b138131c-52d0-48c0-8351-ee1c21cadf34,cross-gender-ties,Cross Gender Ties,"Data from the paper ""Cross-Gender Social Ties Around the World"", which is available [here](https://drew-johnston.com/files/cross_gender_ties/Cross-Gender_Social_Ties_Around_the_World.pdf). ",AI and Data for Good at Meta,"economics, gender, men, social media data, socioeconomics, women",2025-01-22T15:26:20.362720,2026-02-04T14:02:38.332501,https://data.humdata.org/dataset/cross-gender-ties,12,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),88553989-7450-424b-a0b7-311142697aca,micronesia-federated-states-of-planet-road-surface-data,"Micronesia (Federated States of): Planet Road Surface, Width, and Passability Data","This dataset provides AI-derived road surface type, road width, road surface change (unpaved -> paved), and a Humanitarian Passability Index (HPI) using PlanetScope satellite imagery (2020 & 2024). The analysis focuses on the global arterial road network, defined as OSM highways classified as motorway, trunk, primary, and secondary, including their associated _link classes. These road types form the backbone of long-distance, high-capacity transportation and national connectivity.
+
+**This datase",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, rural, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2025-11-18T16:43:33.896409,2025-11-26T10:04:31.278419,https://data.humdata.org/dataset/micronesia-federated-states-of-planet-road-surface-data,2,Other
+fsm,Micronesia (Federated States of),d33c6af9-1a78-47b2-8774-9e33c10ec222,kontur-boundaries-micronesia-federated-states-of,"Micronesia, Federated States Of: Administrative Division with Aggregated Population","Micronesia, Federated States Of administrative division with aggregated population. Built from [Kontur Population: Global Population Density for 400m H3 Hexagons](https://data.humdata.org/dataset/kontur-population-dataset) on top of [OpenStreetMap](https://www.openstreetmap.org) administrative boundaries data. Enriched with HASC codes for regions taken from Wikidata.  
+Global version of boundaries dataset: [Kontur Boundaries: Global administrative division with aggregated population](https://da",Kontur,"administrative boundaries-divisions, baseline population, geodata",2022-04-14T10:03:51.000639,2025-08-26T19:57:02.815015,https://data.humdata.org/dataset/kontur-boundaries-micronesia-federated-states-of,3,Open Database License (ODC-ODbL)
+fsm,Micronesia (Federated States of),73624304-fd3d-41dd-9c8d-0994a2a46bcf,fsm-ndvi-subnational,Micronesia (Federated States of): NDVI at Subnational Level,"This dataset contains dekadal NDVI indicators computed from NASA's Moderate Resolution Imaging Spectroradiometer (MODIS) collection 6.1 from the Aqua and Terra satellite aggregated by sub-national administrative units.
+
+Included indicators are (for each dekad):
+
+- 10 day NDVI (`vim`)  
+- NDVI long term average (`vim_lta`)
+- 10 day NDVI anomaly [%] (`viq`)
+
+The administrative units used for aggregation are based on WFP data and contain a Pcode reference attributed to each unit. The number",WFP - World Food Programme,"climate-weather, environment",2023-07-13T11:03:44.366218,2026-02-03T12:44:15.778937,https://data.humdata.org/dataset/fsm-ndvi-subnational,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),bb414c17-af92-4d84-a141-fd705249e1d6,fsm-rainfall-subnational,Micronesia (Federated States of): Rainfall Indicators at Subnational Level,"This dataset contains dekadal rainfall indicators, computed from Climate Hazards Group InfraRed Precipitation satellite imagery with insitu Station data (CHIRPS) version 2 and the CHIRPS-GEFS short term rainfall forecasts, aggregated by subnational administrative units. 
+
+Included indicators are (for each dekad):
+
+- 10 day rainfall [mm] (`rfh`)  
+- rainfall 1-month rolling aggregation [mm] (`r1h`)
+- rainfall 3-month rolling aggregation [mm] (`r3h`)
+- rainfall long term average [mm] (`rfh_",WFP - World Food Programme,"climate-weather, environment",2023-07-13T12:02:50.525342,2026-02-03T13:05:13.588975,https://data.humdata.org/dataset/fsm-rainfall-subnational,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),50a6f51b-a0fc-4521-80b5-eb81e8073a1c,worldpop-age-and-gender-structures-2015-2030-fsm,Micronesia (Federated States of) - Age and Gender Structures (2015-2030),"Estimates of total number of people per grid square broken down by gender and age groupings (including 0-1 and by 5-year up to 90+) for Micronesia (Federated States of), R2025A version v1. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are estimated number of male, female or both in each age group per grid square.&nbsp;  
+  
+More information can be found in the [",WorldPop,"baseline population, demographics, gender and age disaggregated data-gadd, geodata",2025-03-14T04:46:13.729628,2025-09-04T10:46:36.586473,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-2015-2030-fsm,32,Other
+fsm,Micronesia (Federated States of),cc4446f3-e041-4eb9-9253-8fe9c5f1bfb4,micronesia-federated-states-of-road-surface-data,Micronesia (Federated States of): Road Surface Data,"
+                
+                This dataset provides detailed information on road surfaces from OpenStreetMap (OSM) data, distinguishing between **paved** and **unpaved** surfaces across the region.
+                This information is based on road surface prediction derived from hybrid deep learning approach. For more information on Methods, refer to the [paper](http://arxiv.org/abs/2410.19874)
+                
+                  
+Roughly 0.0008 million km of roads are mapped in OSM in this r",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2024-11-19T10:23:20.253216,2025-08-26T16:09:49.400827,https://data.humdata.org/dataset/micronesia-federated-states-of-road-surface-data,2,odc-odbl
+fsm,Micronesia (Federated States of),af3c2609-8de2-4842-bf09-a1d4b832dd35,cyclone-maysak-path,Cyclone Maysak Path,"Google spreadsheet version of data from this map
+
+http://www.hko.gov.hk/wxinfo/currwx/tc_gis_e.htm",British Red Cross Maps Team,cyclones-hurricanes-typhoons,2015-04-04T23:31:06.932120,2026-01-09T11:16:47.308955,https://data.humdata.org/dataset/cyclone-maysak-path,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+fsm,Micronesia (Federated States of),5d1bdf57-88d6-4061-bca2-7e5de5ca602c,world-bank-external-debt-indicators-for-micronesia-fed-sts,"Micronesia, Fed. Sts. - External Debt","Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-micronesia-fed-sts) on HDX.
+
+Debt statistics provide a detailed picture of debt stocks and flows of developing countries. Data presented as part of the Quarterly External Debt Statistics takes a closer look at the external debt of high-income countries and emerging markets to enable a more complete unders",World Bank Group,"economics, hxl, indicators",2019-11-19T16:19:43.342499,2026-01-27T17:44:07.549045,https://data.humdata.org/dataset/world-bank-external-debt-indicators-for-micronesia-fed-sts,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),5b553cc0-1ce6-44a6-baeb-c5ea22442d92,world-bank-climate-change-indicators-for-micronesia-fed-sts,"Micronesia, Fed. Sts. - Climate Change","Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-micronesia-fed-sts) on HDX.
+
+Climate change is expected to hit developing countries the hardest. Its effects—higher temperatures, changes in precipitation patterns, rising sea levels, and more frequent weather-related disasters—pose risks for agriculture, food, and water supplies. At stake are recent gain",World Bank Group,"climate-weather, hxl, indicators",2019-11-19T16:19:37.609414,2026-01-27T17:44:01.848610,https://data.humdata.org/dataset/world-bank-climate-change-indicators-for-micronesia-fed-sts,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),165b79f4-38ea-4883-8cee-7bc112e675db,world-bank-financial-sector-indicators-for-micronesia-fed-sts,"Micronesia, Fed. Sts. - Financial Sector","Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-micronesia-fed-sts) on HDX.
+
+An economy's financial markets are critical to its overall development. Banking systems and stock markets enhance growth, the main factor in poverty reduction. Strong financial systems provide reliable and accessible information that lowers transaction costs, which in turn bol",World Bank Group,"economics, hxl, indicators",2019-11-19T16:18:21.782995,2026-01-27T17:42:57.167196,https://data.humdata.org/dataset/world-bank-financial-sector-indicators-for-micronesia-fed-sts,2,Creative Commons Attribution International (CC BY)
+fsm,Micronesia (Federated States of),fba6a06c-f811-4994-b65d-6f34b0116915,worldpop-population-counts-2015-2030-fsm,Micronesia (Federated States of) - Spatial Distribution of Population (2015-2030),"Estimates, total number of people per grid-cell. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are number of people per pixel. The mapping approach is Random Forest-based dasymetric redistribution.  
+  
+More information can be found in the [Release Statement](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf) ",WorldPop,"baseline population, geodata",2025-03-14T04:46:11.582654,2025-09-04T11:59:12.843224,https://data.humdata.org/dataset/worldpop-population-counts-2015-2030-fsm,32,Other

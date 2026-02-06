@@ -1,0 +1,253 @@
+rank,country,num_regulations
+1,Somalia,216
+2,South Sudan,213
+3,Bangladesh,200
+4,Sudan,193
+5,World,184
+6,Myanmar,183
+7,Philippines,180
+8,Afghanistan,179
+9,Mozambique,170
+10,Syrian Arab Republic,168
+11,Nigeria,167
+12,Ethiopia,159
+13,Colombia,159
+14,Kenya,158
+15,Democratic Republic of the Congo,149
+16,Haiti,140
+17,Chad,138
+18,Pakistan,135
+19,Niger,127
+20,Viet Nam,125
+21,Madagascar,124
+22,Central African Republic,123
+23,State of Palestine,121
+24,Guatemala,121
+25,Nepal,121
+26,Honduras,120
+27,Mali,120
+28,Ukraine,119
+29,Indonesia,117
+30,Uganda,117
+31,Iraq,116
+32,Burkina Faso,111
+33,Senegal,107
+34,Cameroon,107
+35,Ecuador,106
+36,United Republic of Tanzania,105
+37,Türkiye,104
+38,Mexico,104
+39,Yemen,102
+40,Zimbabwe,101
+41,Malawi,100
+42,Burundi,99
+43,Lao People's Democratic Republic,97
+44,Zambia,95
+45,Mauritania,94
+46,El Salvador,94
+47,Guinea,93
+48,Liberia,93
+49,Sierra Leone,93
+50,Peru,91
+51,Libya,90
+52,Rwanda,90
+53,Costa Rica,86
+54,Nicaragua,86
+55,Djibouti,83
+56,Chile,83
+57,Dominican Republic,81
+58,Angola,80
+59,South Africa,80
+60,Thailand,80
+61,Lesotho,79
+62,Algeria,78
+63,Eswatini,77
+64,Brazil,77
+65,Panama,76
+66,Ghana,76
+67,Morocco,73
+68,Sri Lanka,73
+69,Argentina,73
+70,Guyana,72
+71,Bolivia (Plurinational State of),72
+72,Vanuatu,71
+73,Lebanon,71
+74,Togo,71
+75,Congo,71
+76,Côte d'Ivoire,70
+77,Gambia,70
+78,Tajikistan,70
+79,Namibia,69
+80,Cabo Verde,69
+81,Paraguay,68
+82,Egypt,67
+83,Venezuela (Bolivarian Republic of),67
+84,Tunisia,66
+85,Benin,66
+86,Fiji,65
+87,Jordan,65
+88,Botswana,65
+89,Sao Tome and Principe,65
+90,Papua New Guinea,64
+91,Kyrgyzstan,64
+92,Cambodia,64
+93,Dominica,64
+94,Trinidad and Tobago,63
+95,Gabon,63
+96,Eritrea,63
+97,India,63
+98,Comoros,62
+99,Jamaica,62
+100,Guinea-Bissau,62
+101,Uruguay,61
+102,Albania,60
+103,Equatorial Guinea,59
+104,Romania,59
+105,Saint Lucia,59
+106,Malaysia,59
+107,Czechia,59
+108,Armenia,59
+109,North Macedonia,58
+110,Kazakhstan,58
+111,Cuba,58
+112,Solomon Islands,58
+113,Republic of Moldova,58
+114,Georgia,57
+115,Netherlands,57
+116,Mongolia,57
+117,Uzbekistan,57
+118,Timor-Leste,57
+119,Tonga,57
+120,Seychelles,56
+121,Suriname,56
+122,Maldives,56
+123,Iran (Islamic Republic of),56
+124,Bhutan,56
+125,Democratic People's Republic of Korea,56
+126,Hungary,56
+127,Azerbaijan,55
+128,Slovakia,55
+129,Mauritius,54
+130,United States,54
+131,Poland,54
+132,Bulgaria,53
+133,Greece,53
+134,China,53
+135,Belize,53
+136,Barbados,52
+137,Serbia,52
+138,Saint Vincent and the Grenadines,51
+139,Antigua and Barbuda,51
+140,Grenada,51
+141,Kiribati,51
+142,Germany,50
+143,Russian Federation,49
+144,Bahamas,49
+145,Italy,49
+146,Bosnia and Herzegovina,48
+147,Japan,48
+148,United Kingdom,48
+149,Turkmenistan,48
+150,Spain,48
+151,Micronesia (Federated States of),48
+152,Belarus,47
+153,France,47
+154,Saudi Arabia,47
+155,Puerto Rico,46
+156,Singapore,46
+157,Aruba,46
+158,Saint Kitts and Nevis,46
+159,Republic of Korea,45
+160,Austria,45
+161,Sweden,45
+162,Oman,45
+163,Montenegro,45
+164,Denmark,45
+165,Croatia,45
+166,Belgium,45
+167,Israel,44
+168,Turks and Caicos Islands,44
+169,Qatar,44
+170,Estonia,44
+171,Norway,44
+172,United Arab Emirates,44
+173,Bahrain,44
+174,Lithuania,44
+175,Portugal,44
+176,Switzerland,44
+177,Canada,44
+178,Samoa,43
+179,Ireland,43
+180,Marshall Islands,43
+181,Australia,43
+182,Kuwait,42
+183,Latvia,42
+184,Cyprus,42
+185,Finland,42
+186,New Zealand,42
+187,"China, Hong Kong Special Administrative Region",41
+188,Malta,41
+189,Brunei Darussalam,41
+190,Slovenia,40
+191,Cayman Islands,40
+192,Curaçao,40
+193,Iceland,40
+194,United States Virgin Islands,40
+195,Luxembourg,40
+196,British Virgin Islands,40
+197,Tuvalu,40
+198,Bermuda,38
+199,Andorra,38
+200,Palau,38
+201,Guadeloupe,37
+202,Anguilla,36
+203,Sint Maarten,35
+204,Liechtenstein,35
+205,Nauru,35
+206,"China, Macao Special Administrative Region",35
+207,Martinique,35
+208,French Polynesia,34
+209,French Guiana,34
+210,San Marino,33
+211,New Caledonia,33
+212,Montserrat,33
+213,Monaco,32
+214,Réunion,31
+215,Taiwan (Province of China),31
+216,Guam,30
+217,Mayotte,29
+218,Faroe Islands,28
+219,American Samoa,28
+220,Gibraltar,27
+221,Greenland,27
+222,Northern Mariana Islands,26
+223,Saint Martin,26
+224,Cook Islands,24
+225,Saint Barthélemy,23
+226,Isle of Man,23
+227,Saint Helena,23
+228,Tokelau,22
+229,Niue,22
+230,"Bonaire, Sint Eustatius and Saba",21
+231,Falkland Islands (Malvinas),21
+232,Guernsey,20
+233,Saint Pierre and Miquelon,19
+234,Jersey,19
+235,Western Sahara,18
+236,Wallis and Futuna Islands,17
+237,Pitcairn,16
+238,Norfolk Island,16
+239,Holy See,14
+240,Svalbard and Jan Mayen Islands,14
+241,Nepal Earthquake,14
+242,Åland Islands,13
+243,Christmas Island,12
+244,United States Minor Outlying Islands,10
+245,British Indian Ocean Territory,10
+246,Antarctica,10
+247,Cocos (Keeling) Islands,10
+248,French Southern and Antarctic Territories,10
+249,South Georgia and the South Sandwich Islands,9
+250,Heard Island and McDonald Islands,8
+251,Kosovo,7
+252,Bouvet Island,5
