@@ -1,0 +1,2 @@
+# CKAN API token – do not commit if repo is public
+.env

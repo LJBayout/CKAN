@@ -8,7 +8,7 @@ import urllib3
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-CKAN_URL = "https://localhost:8443"
+from ckan_config import CKAN_URL
 
 def check_plugins():
     """Verifica plugins ativos via API"""

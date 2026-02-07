@@ -1,4 +1,7 @@
 country_code,country_name,dataset_id,dataset_name,title,description,organization,tags,created,modified,url,num_resources,license
+swe,Sweden,0d061106-7e12-4ffd-922a-3cfd4c9a1e3e,who-data-for-swe,Sweden - Health Indicators,"This dataset contains data from WHO's [data portal](https://www.who.int/gho/en/) covering the following categories:  
+  
+Adolescent, Ageing, Air pollution, Assistive technology, Child, Child mortality, Cross-cutting, Dementia diagnosis, treatment and care, Environment and health, Food safety, Global Dementia Observatory (GDO), Global Health Estimates: Life expectancy and leading causes of death and disability, Global Information System on Alcohol and Health, Global Patient Safety Observatory, Gl",World Health Organization,"disability, disease, environment, health, hxl, indicators, maternity, mental health, nutrition, vaccination-immunization",2017-07-28T07:43:40.051950,2026-01-15T18:17:32.892948,https://data.humdata.org/dataset/who-data-for-swe,36,Other
 swe,Sweden,7cb67b12-cb8e-41b6-8b8d-8b819ecf7eca,who-data-for-sweden,Sweden - Health Indicators,"This dataset contains data from WHO's [data portal](https://www.who.int/gho/en/) covering the following categories:  
   
 Air pollution, Antimicrobial resistance (AMR), Assistive technology, Child mortality, Dementia diagnosis, treatment and care, Dementia policy and legislation, Environment and health, Foodborne Diseases Estimates, Global Dementia Observatory (GDO), Global Health Estimates: Life expectancy and leading causes of death and disability, Global Information System on Alcohol and Healt",World Health Organization,"disability, disease, environment, health, hxl, indicators, maternity, mental health, nutrition, vaccination-immunization, women",2024-06-27T14:26:12.051073,2025-02-07T17:33:48.646990,https://data.humdata.org/dataset/who-data-for-sweden,38,Other
@@ -11,9 +14,9 @@ How to cite the EM-DAT Project [here](https://doc.emdat.be/docs/introduction/#ho
 Main dataset on HDX: [EM-DAT - Country Profiles](https://data.humdata.org/dataset/emdat-country-profiles)
 
 More on the EM-DAT database :  [website](https://www.emdat.be) ",Centre for Research on the Epidemiology of Disasters,"affected population, economics, fatalities, hxl, natural disasters",2025-06-17T11:10:05.478885,2026-02-06T02:16:28.930909,https://data.humdata.org/dataset/emdat-country-profiles-swe,1,Other
-swe,Sweden,0d061106-7e12-4ffd-922a-3cfd4c9a1e3e,who-data-for-swe,Sweden - Health Indicators,"This dataset contains data from WHO's [data portal](https://www.who.int/gho/en/) covering the following categories:  
-  
-Adolescent, Ageing, Air pollution, Assistive technology, Child, Child mortality, Cross-cutting, Dementia diagnosis, treatment and care, Environment and health, Food safety, Global Dementia Observatory (GDO), Global Health Estimates: Life expectancy and leading causes of death and disability, Global Information System on Alcohol and Health, Global Patient Safety Observatory, Gl",World Health Organization,"disability, disease, environment, health, hxl, indicators, maternity, mental health, nutrition, vaccination-immunization",2017-07-28T07:43:40.051950,2026-01-15T18:17:32.892948,https://data.humdata.org/dataset/who-data-for-swe,36,Other
+swe,Sweden,8ddb0bbc-cf4c-419d-b0f7-d562183ab9d8,world-bank-private-sector-indicators-for-sweden,Sweden - Private Sector,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-sweden) on HDX.
+
+Private markets drive economic growth, tapping initiative and investment to create productive jobs and raise incomes. Trade is also a driver of economic growth as it integrates developing countries into the world economy and generates benefits for their people.  Data on the private sector",World Bank Group,"economics, hxl, indicators",2019-11-19T22:50:48.875762,2026-01-28T00:13:32.620716,https://data.humdata.org/dataset/world-bank-private-sector-indicators-for-sweden,2,Creative Commons Attribution International (CC BY)
 swe,Sweden,c3d1db65-3786-40a3-b328-240f8fd9ac16,worldpop-population-density-for-sweden,Sweden - Population Density,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
 Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
 <br/><br/>
@@ -21,9 +24,6 @@ Datasets are available to download in Geotiff and ASCII XYZ format at a <u>resol
 <br/> 
 
 -Unconstraine",WorldPop,"baseline population, geodata",2020-11-24T11:11:05.144596,2025-08-26T16:12:00.824221,https://data.humdata.org/dataset/worldpop-population-density-for-sweden,20,Other
-swe,Sweden,8ddb0bbc-cf4c-419d-b0f7-d562183ab9d8,world-bank-private-sector-indicators-for-sweden,Sweden - Private Sector,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-sweden) on HDX.
-
-Private markets drive economic growth, tapping initiative and investment to create productive jobs and raise incomes. Trade is also a driver of economic growth as it integrates developing countries into the world economy and generates benefits for their people.  Data on the private sector",World Bank Group,"economics, hxl, indicators",2019-11-19T22:50:48.875762,2026-01-28T00:13:32.620716,https://data.humdata.org/dataset/world-bank-private-sector-indicators-for-sweden,2,Creative Commons Attribution International (CC BY)
 swe,Sweden,006b08a2-611b-41ce-b944-4d7eeb96e2b0,worldpop-population-counts-for-sweden,Sweden - Population Counts,"<b>WorldPop produces different types of gridded population count datasets, depending on the methods used and end application. 
 Please make sure you have read our <a href=""https://www.worldpop.org/methods/populations"" target=""_blank"">Mapping Populations</a> overview page before choosing and downloading a dataset.</b> 
 <br/><br/>   
@@ -87,7 +87,7 @@ For more information, please see the HDX HAPI
 [landing page](https://data.humdata.org/hapi)
 and
 [documentation](https://hdx-hapi.readthedocs.io/en/latest/).
-",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-06T08:46:56.872377,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
 swe,Sweden,8bd3d109-d33d-4349-90c4-464c9d7ccb66,future-of-business-survey-aggregated-data,Small Business Surveys - Aggregated Data,"More than 200 million businesses use Facebook globally. The goal of our Small Business Surveys has been to learn about the unique perspectives, challenges and opportunities of small and medium-sized businesses (SMBs). Through 2022, the Future of Business Survey and the Global State of Small Business (GSoSB) Survey were conducted in partnership with the World Bank and Organisation for Economic Cooperation and Development.
 
 
@@ -102,7 +102,7 @@ For more information, please see the HDX HAPI
 [landing page](https://data.humdata.org/hapi)
 and
 [documentation](https://hdx-hapi.readthedocs.io/en/latest/).
-",HDX Humanitarian API Data,hazards and risk,2024-10-24T21:27:58.820492,2026-02-05T08:39:53.216157,https://data.humdata.org/dataset/hdx-hapi-national-risk,1,Creative Commons Attribution International (CC BY)
+",HDX Humanitarian API Data,hazards and risk,2024-10-24T21:27:58.820492,2026-02-06T08:38:13.283299,https://data.humdata.org/dataset/hdx-hapi-national-risk,1,Creative Commons Attribution International (CC BY)
 swe,Sweden,368e2fa0-1917-45f1-97fe-36e3f4600b4c,faostat-food-security-indicators-for-sweden,Sweden - Food Security and Nutrition Indicators,"Food Security and Nutrition Indicators for Sweden.
 
 Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json).",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators, nutrition",2019-03-10T11:11:30.843027,2026-02-02T13:02:36.543579,https://data.humdata.org/dataset/faostat-food-security-indicators-for-sweden,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
@@ -129,7 +129,7 @@ isochrones—polygons representing areas reachable within a given time or distan
 car. We overlay these isochrones with ",HeiGIT (Heidelberg Institute for Geoinformation Technology),"education, health facilities, transportation",2025-12-22T02:41:37.880837,2026-01-04T22:14:30.098329,https://data.humdata.org/dataset/sweden-accessibility-indicators,9,Creative Commons Attribution Share-Alike (CC BY-SA)
 swe,Sweden,e9988552-74e4-4ff4-943f-c782ac8bca87,social-connectedness-index,Facebook Social Connectedness Index,"We use an anonymized snapshot of all active Facebook users and their friendship networks to measure the intensity of connectedness between locations. The Social Connectedness Index (SCI) quantifies the relative probability that two individuals from different geographies are Facebook friends, providing a large-scale measure of social ties across regions.
 
-This release updates the SCI with substantially expanded global coverage and finer geographic resolution, including new subnational units acr",AI and Data for Good at Meta,social media data,2020-06-02T14:34:04.892167,2026-02-05T17:26:52.973747,https://data.humdata.org/dataset/social-connectedness-index,10,Public Domain / No restrictions (CC0)
+This release updates the SCI with substantially expanded global coverage and finer geographic resolution, including new subnational units acr",AI and Data for Good at Meta,social media data,2020-06-02T14:34:04.892167,2026-02-06T20:36:45.238755,https://data.humdata.org/dataset/social-connectedness-index,10,Public Domain / No restrictions (CC0)
 swe,Sweden,5dff64bc-a671-48da-aa87-2ca40d7abf02,novel-coronavirus-2019-ncov-cases,Novel Coronavirus (COVID-19) Cases Data,"######JHU Has Stopped Collecting Data As Of 03/10/2023
 >###### After three years of around-the-clock tracking of COVID-19 data from around the world, Johns Hopkins has discontinued the Coronavirus Resource Center’s operations. 
 >######The site’s two raw data repositories will remain accessible for information collected from 1/22/20 to 3/10/23 on cases, deaths, vaccines, testing and demographics.

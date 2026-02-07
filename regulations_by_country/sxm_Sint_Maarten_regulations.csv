@@ -59,7 +59,7 @@ sxm,Sint Maarten,f3ca7bda-6145-4fa7-b4a2-d6e6ff1165ae,sint-maarten-acled-conflic
 sxm,Sint Maarten,119edda7-9401-4eb7-8718-c6226e0f9d09,faostat-food-prices-for-sint-maarten-dutch-part,Sint Maarten (Dutch part) - Food Prices,"Food Prices for Sint Maarten (Dutch part).
 
 Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json) covering the following categories: Consumer Price Indices, Deflators, Exchange rates",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators",2020-05-04T10:04:41.056759,2026-02-02T13:04:43.621281,https://data.humdata.org/dataset/faostat-food-prices-for-sint-maarten-dutch-part,4,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
-sxm,Sint Maarten,27e3d1c6-c57a-4159-85a4-adb6b7aca6b9,cod-ps-global,OCHA Global Subnational Population Statistics,"Latest COD population statistics compiled at the admin level. The CSV files contain subnational p-codes, their corresponding administrative names, source organization, and reference dates where available. These are constructed from individual country level population files, which can be found using [this search](https://data.humdata.org/dataset/?dataseries_name=COD+-+Subnational+Population+Statistics) on HDX.",HDX,"baseline population, gender and age disaggregated data-gadd, hxl",2024-11-07T17:07:08.144858,2026-02-05T10:57:42.638159,https://data.humdata.org/dataset/cod-ps-global,5,Creative Commons Attribution International (CC BY)
+sxm,Sint Maarten,27e3d1c6-c57a-4159-85a4-adb6b7aca6b9,cod-ps-global,OCHA Global Subnational Population Statistics,"Latest COD population statistics compiled at the admin level. The CSV files contain subnational p-codes, their corresponding administrative names, source organization, and reference dates where available. These are constructed from individual country level population files, which can be found using [this search](https://data.humdata.org/dataset/?dataseries_name=COD+-+Subnational+Population+Statistics) on HDX.",HDX,"baseline population, gender and age disaggregated data-gadd, hxl",2024-11-07T17:07:08.144858,2026-02-06T10:57:04.142737,https://data.humdata.org/dataset/cod-ps-global,5,Creative Commons Attribution International (CC BY)
 sxm,Sint Maarten,891e6f72-d0b5-44b5-bd4c-5b177d157424,hdx-hapi-data-availability,HDX HAPI - Metadata: Data Availability,"This dataset contains data obtained from the
 [HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
 which provides standardized humanitarian indicators designed
@@ -70,7 +70,7 @@ For more information, please see the HDX HAPI
 [landing page](https://data.humdata.org/hapi)
 and
 [documentation](https://hdx-hapi.readthedocs.io/en/latest/).
-",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-06T08:46:56.872377,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
 sxm,Sint Maarten,9b2e1d5b-0d0b-49a7-9668-c8f5e2ee9081,hdx-hapi-population,HDX HAPI - Geography & Infrastructure: Baseline Population,"This dataset contains data obtained from the
 [HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
 which provides standardized humanitarian indicators designed
@@ -82,7 +82,7 @@ For more information, please see the HDX HAPI
 and
 [documentation](https://hdx-hapi.readthedocs.io/en/latest/).
 
-Warnings typically i",HDX Humanitarian API Data,"baseline population, gender and age disaggregated data-gadd, hxl",2024-10-24T21:32:52.767230,2026-02-05T10:57:44.847090,https://data.humdata.org/dataset/hdx-hapi-population,2,Creative Commons Attribution International (CC BY)
+Warnings typically i",HDX Humanitarian API Data,"baseline population, gender and age disaggregated data-gadd, hxl",2024-10-24T21:32:52.767230,2026-02-06T10:57:06.035516,https://data.humdata.org/dataset/hdx-hapi-population,2,Creative Commons Attribution International (CC BY)
 sxm,Sint Maarten,48d7373b-f3cf-4149-a599-65649c0fa171,world-bank-science-and-technology-indicators-for-sint-maarten-dutch-part,Sint Maarten (Dutch part) - Science and Technology,"Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-sint-maarten-dutch-part) on HDX.
 
 Technological innovation, often fueled by governments, drives industrial growth and helps raise living standards. Data here aims to shed light on countries technology base: research and development, scientific and technical journal articles, high-technology exports, royal",World Bank Group,"economics, hxl, indicators",2019-11-19T22:59:05.390671,2026-01-28T00:17:24.705652,https://data.humdata.org/dataset/world-bank-science-and-technology-indicators-for-sint-maarten-dutch-part,2,Creative Commons Attribution International (CC BY)

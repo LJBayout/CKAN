@@ -12,9 +12,7 @@ import urllib3
 # Desabilitar warnings de SSL para ambiente local
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-# Configuração do CKAN local
-CKAN_URL = "https://localhost:8443"
-API_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJTZ3JuaGFwSUpzZlBJTUFKM25NNXp0eEtFZktNR0k4cDZHZnBOSUxhb2VvIiwiaWF0IjoxNzcwMzU1NTM1fQ.eieTn9Ld_UPcy3H8XCj5dV44NSQ_yeDevncKNlImI4U"
+from ckan_config import CKAN_URL, CKAN_API_KEY as API_KEY
 
 def create_organization(org_name, org_title, org_description=""):
     """
@@ -30,7 +28,8 @@ def create_organization(org_name, org_title, org_description=""):
     org_dict = {
         'name': org_name,
         'title': org_title,
-        'description': org_description
+        'description': org_description,
+        'is_organization': True
     }
     
     try:
@@ -158,12 +157,13 @@ if __name__ == "__main__":
         print("\n⚠️  Tentando usar organização existente...")
         org_id = 'prefeitura-municipal'
     
-    # 2. Definir detalhes do dataset
+    # 2. Definir detalhes do dataset (private=False para ser visível a todos)
     dataset_dict = {
         'name': 'gastos-educacao-2024',
         'title': 'Gastos com Educação 2024',
         'notes': 'Dataset contendo as despesas da Secretaria de Educação no ano de 2024. Inclui gastos com pessoal, infraestrutura, materiais didáticos e programas especiais.',
         'owner_org': org_id,
+        'private': False,  # Público: visível sem login
         'tags': [
             {'name': 'educacao'},
             {'name': 'orcamento'},

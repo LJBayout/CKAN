@@ -4,6 +4,7 @@ Script para extrair TODOS os dados de países do HDX
 Com barra de progresso e estatísticas detalhadas
 """
 
+import os
 import requests
 import json
 import time
@@ -14,6 +15,8 @@ from datetime import datetime
 import urllib3
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
+# Project root (for Airflow: set PROJECT_ROOT env; else same dir as this script)
+PROJECT_ROOT = os.environ.get("PROJECT_ROOT", os.path.dirname(os.path.abspath(__file__)))
 HDX_API = "https://data.humdata.org/api/3/action/"
 
 def get_all_country_codes() -> List[str]:
@@ -167,7 +170,7 @@ def calculate_statistics(data: List[Dict]):
 
 def save_data(data: List[Dict], filename: str = 'all_countries_hdx.json'):
     """Salva dados em JSON"""
-    filepath = f"/Users/lucasbayout/Documents/untitled folder/{filename}"
+    filepath = os.path.join(PROJECT_ROOT, filename)
     
     output = {
         'metadata': {
@@ -190,7 +193,7 @@ def save_csv(data: List[Dict], filename: str = 'all_countries_hdx.csv'):
     """Salva dados em CSV"""
     import csv
     
-    filepath = f"/Users/lucasbayout/Documents/untitled folder/{filename}"
+    filepath = os.path.join(PROJECT_ROOT, filename)
     
     with open(filepath, 'w', encoding='utf-8', newline='') as f:
         if not data:

@@ -1,0 +1,325 @@
+[
+  {
+    "id": "bsee",
+    "name": "Bureau of Safety and Environmental Enforcement",
+    "orgao": "BSEE (US)",
+    "country": "US",
+    "seed_urls": [
+      "https://www.bsee.gov/what-we-do/offshore-regulatory-programs/regulations-standards"
+    ],
+    "include_patterns": ["/what-we-do/", "/regulations", "/standards"],
+    "exclude_patterns": ["/about-bsee/", "/newsroom/"]
+  },
+  {
+    "id": "boem",
+    "name": "Bureau of Ocean Energy Management",
+    "orgao": "BOEM (US)",
+    "country": "US",
+    "seed_urls": [
+      "https://www.boem.gov/about-boem/regulations-guidance/guidance-portal"
+    ],
+    "include_patterns": ["/regulations-guidance/", "/guidance"],
+    "exclude_patterns": ["/newsroom/"]
+  },
+  {
+    "id": "phmsa",
+    "name": "Pipeline and Hazardous Materials Safety Administration",
+    "orgao": "PHMSA (US)",
+    "country": "US",
+    "seed_urls": [
+      "https://www.phmsa.dot.gov/phmsa-regulations"
+    ],
+    "include_patterns": ["/regulations", "/rulemaking"],
+    "exclude_patterns": ["/newsroom/"]
+  },
+  {
+    "id": "epa",
+    "name": "U.S. Environmental Protection Agency",
+    "orgao": "EPA (US)",
+    "country": "US",
+    "seed_urls": [
+      "https://www.epa.gov/regulatory-information-sector/oil-and-gas-extraction-sector-naics-211"
+    ],
+    "include_patterns": ["/regulatory-information-sector/", "/oil-and-gas"],
+    "exclude_patterns": ["/newsreleases/", "/newsroom/"]
+  },
+  {
+    "id": "nsta",
+    "name": "North Sea Transition Authority",
+    "orgao": "NSTA (UK)",
+    "country": "UK",
+    "seed_urls": [
+      "https://www.nstauthority.co.uk/regulatory-information/"
+    ],
+    "include_patterns": ["/regulatory-information"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "hse_offshore",
+    "name": "UK Health and Safety Executive (Offshore)",
+    "orgao": "HSE (UK)",
+    "country": "UK",
+    "seed_urls": [
+      "https://www.hse.gov.uk/offshore/structural-integrity.htm"
+    ],
+    "include_patterns": ["/offshore/"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "sodir",
+    "name": "Norwegian Offshore Directorate",
+    "orgao": "SODIR (Norway)",
+    "country": "Norway",
+    "seed_urls": [
+      "https://www.sodir.no/en/regulations/"
+    ],
+    "include_patterns": ["/en/regulations/"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "havtil",
+    "name": "Norwegian Ocean Industry Authority",
+    "orgao": "Havtil (Norway)",
+    "country": "Norway",
+    "seed_urls": [
+      "https://www.havtil.no/en/regulations/"
+    ],
+    "include_patterns": ["/en/regulations/"],
+    "exclude_patterns": ["/news/"],
+    "needs_review": true
+  },
+  {
+    "id": "nopsema",
+    "name": "National Offshore Petroleum Safety and Environmental Management Authority",
+    "orgao": "NOPSEMA (Australia)",
+    "country": "Australia",
+    "seed_urls": [
+      "https://www.nopsema.gov.au/about/legislation-regulation-and-compliance"
+    ],
+    "include_patterns": ["/legislation", "/regulation", "/compliance"],
+    "exclude_patterns": ["/news-and-media/"]
+  },
+  {
+    "id": "anp",
+    "name": "Agencia Nacional do Petroleo, Gas Natural e Biocombustiveis",
+    "orgao": "ANP (Brazil)",
+    "country": "Brazil",
+    "seed_urls": [
+      "https://www.gov.br/anp/pt-br/servicos/legislacao-da-anp"
+    ],
+    "include_patterns": ["/legislacao", "/normas"],
+    "exclude_patterns": ["/noticias/"]
+  },
+  {
+    "id": "cnh",
+    "name": "Comision Nacional de Hidrocarburos",
+    "orgao": "CNH (Mexico)",
+    "country": "Mexico",
+    "seed_urls": [
+      "https://www.gob.mx/cnh/acciones-y-programas/normatividad"
+    ],
+    "include_patterns": ["/cnh/"],
+    "exclude_patterns": ["/prensa/"],
+    "needs_review": true
+  },
+  {
+    "id": "asea",
+    "name": "Agencia de Seguridad, Energia y Ambiente",
+    "orgao": "ASEA (Mexico)",
+    "country": "Mexico",
+    "seed_urls": [
+      "https://www.gob.mx/asea/acciones-y-programas/leyes-y-normas-del-sector"
+    ],
+    "include_patterns": ["/asea/acciones-y-programas"],
+    "exclude_patterns": ["/prensa/"]
+  },
+  {
+    "id": "cnloer",
+    "name": "Canada-Newfoundland and Labrador Offshore Energy Regulator",
+    "orgao": "C-NLOER (Canada)",
+    "country": "Canada",
+    "seed_urls": [
+      "https://www.cnloer.ca/legislation/regulations/"
+    ],
+    "include_patterns": ["/legislation/"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "cnsoer",
+    "name": "Canada-Nova Scotia Offshore Energy Regulator",
+    "orgao": "CNSOER (Canada)",
+    "country": "Canada",
+    "seed_urls": [
+      "https://cnsoer.ca/regulatory-framework/legislation-and-regulatory-instruments"
+    ],
+    "include_patterns": ["/regulatory-framework/"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "nuprc",
+    "name": "Nigerian Upstream Petroleum Regulatory Commission",
+    "orgao": "NUPRC (Nigeria)",
+    "country": "Nigeria",
+    "seed_urls": [
+      "https://www.nuprc.gov.ng/acts-and-regulations/",
+      "https://www.nuprc.gov.ng/nuprc-guidelines/"
+    ],
+    "include_patterns": ["/acts-and-regulations/", "/guidelines/"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "texas_rrc",
+    "name": "Texas Railroad Commission – Oil and Gas Division",
+    "orgao": "RRC (Texas, US)",
+    "country": "US",
+    "seed_urls": [
+      "https://www.rrc.texas.gov/oil-gas/publications-statistics/rules-manuals/"
+    ],
+    "include_patterns": ["/oil-gas/", "/rules-manuals/"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "new_mexico_ocd",
+    "name": "New Mexico Oil Conservation Division",
+    "orgao": "NMOCD (New Mexico, US)",
+    "country": "US",
+    "seed_urls": [
+      "https://www.emnrd.nm.gov/ocd/laws-regulations/"
+    ],
+    "include_patterns": ["/ocd/laws-regulations/"],
+    "exclude_patterns": ["/news-room/"]
+  },
+  {
+    "id": "louisiana_dnr",
+    "name": "Louisiana Department of Natural Resources – Office of Conservation",
+    "orgao": "LDNR",
+    "country": "US",
+    "seed_urls": [
+      "https://www.dnr.louisiana.gov/page/office-of-conservation"
+    ],
+    "include_patterns": ["/office-of-conservation"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "alaska_dnr",
+    "name": "Alaska Department of Natural Resources – Division of Oil & Gas",
+    "orgao": "ADNR (Alaska, US)",
+    "country": "US",
+    "seed_urls": [
+      "https://dog.dnr.alaska.gov/AboutUs/Regulations"
+    ],
+    "include_patterns": ["/Regulations"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "california_calg",
+    "name": "California Department of Conservation – Geologic Energy Management Division",
+    "orgao": "CalGEM (California, US)",
+    "country": "US",
+    "seed_urls": [
+      "https://www.conservation.ca.gov/calgem/Pages/regulations.aspx"
+    ],
+    "include_patterns": ["/regulations"],
+    "exclude_patterns": ["/newsroom/"]
+  },
+  {
+    "id": "alberta_aer",
+    "name": "Alberta Energy Regulator",
+    "orgao": "AER (Canada)",
+    "country": "Canada",
+    "seed_urls": [
+      "https://www.aer.ca/regulating-development/rules"
+    ],
+    "include_patterns": ["/regulating-development/"],
+    "exclude_patterns": ["/news-releases/"]
+  },
+  {
+    "id": "angola_anpg",
+    "name": "Agência Nacional de Petróleo, Gás e Biocombustíveis",
+    "orgao": "ANPG (Angola)",
+    "country": "Angola",
+    "seed_urls": [
+      "https://www.anpg.co.ao/legislacao/"
+    ],
+    "include_patterns": ["/legislacao/"],
+    "exclude_patterns": ["/noticias/"]
+  },
+  {
+    "id": "colombia_anh",
+    "name": "Agencia Nacional de Hidrocarburos",
+    "orgao": "ANH (Colombia)",
+    "country": "Colombia",
+    "seed_urls": [
+      "https://www.anh.gov.co/sala-de-premsa/normatividad-y-leyes"
+    ],
+    "include_patterns": ["/normatividad-y-leyes"],
+    "exclude_patterns": ["/sala-de-prensa/"]
+  },
+  {
+    "id": "uae_doe",
+    "name": "UAE Department of Energy",
+    "orgao": "DOE (UAE)",
+    "country": "UAE",
+    "seed_urls": [
+      "https://www.doe.gov.ae/en/regulations"
+    ],
+    "include_patterns": ["/regulations"],
+    "exclude_patterns": ["/media/"]
+  },
+  {
+    "id": "qatar_mef",
+    "name": "Qatar Ministry of Energy & Industry – Regulations",
+    "orgao": "MEI (Qatar)",
+    "country": "Qatar",
+    "seed_urls": [
+      "https://www.mef.gov.qa/en/regulations"
+    ],
+    "include_patterns": ["/regulations"],
+    "exclude_patterns": ["/media/"]
+  },
+  {
+    "id": "oman_oec",
+    "name": "Oman Ministry of Energy & Minerals – Oil & Gas Regulations",
+    "orgao": "Oman MEM",
+    "country": "Oman",
+    "seed_urls": [
+      "https://www.omanpwp.com/en/regulations"
+    ],
+    "include_patterns": ["/regulations"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "india_dgh",
+    "name": "India Directorate General of Hydrocarbons",
+    "orgao": "DGH (India)",
+    "country": "India",
+    "seed_urls": [
+      "https://www.dghindia.gov.in/?q=acts-regulations"
+    ],
+    "include_patterns": ["/acts-regulations"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "saudi_ministry",
+    "name": "Saudi Ministry of Energy – Regulation Library",
+    "orgao": "Ministry of Energy (Saudi Arabia)",
+    "country": "Saudi Arabia",
+    "seed_urls": [
+      "https://www.energy.gov.sa/en/regulations"
+    ],
+    "include_patterns": ["/regulations"],
+    "exclude_patterns": ["/news/"]
+  },
+  {
+    "id": "kazakhstan_mek",
+    "name": "Kazakhstan Ministry of Energy – Legal Database",
+    "orgao": "Ministry of Energy (Kazakhstan)",
+    "country": "Kazakhstan",
+    "seed_urls": [
+      "https://www.gov.kz/memleket/entities/energy?lang=en"
+    ],
+    "include_patterns": ["/energy"],
+    "exclude_patterns": ["/news/"],
+    "needs_review": true
+  }
+]

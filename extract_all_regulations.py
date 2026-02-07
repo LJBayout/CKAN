@@ -15,8 +15,10 @@ from datetime import datetime
 import urllib3
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
+# Project root (for Airflow: set PROJECT_ROOT env; else same dir as this script)
+PROJECT_ROOT = os.environ.get("PROJECT_ROOT", os.path.dirname(os.path.abspath(__file__)))
 HDX_API = "https://data.humdata.org/api/3/action/"
-OUTPUT_DIR = "/Users/lucasbayout/Documents/untitled folder/regulations_by_country"
+OUTPUT_DIR = os.path.join(PROJECT_ROOT, "regulations_by_country")
 
 # Palavras-chave para identificar datasets de regulações
 REGULATION_KEYWORDS = [
@@ -27,7 +29,7 @@ REGULATION_KEYWORDS = [
 
 def load_countries() -> List[Dict]:
     """Carrega lista de países do arquivo JSON gerado anteriormente"""
-    filepath = "/Users/lucasbayout/Documents/untitled folder/all_countries_hdx.json"
+    filepath = os.path.join(PROJECT_ROOT, "all_countries_hdx.json")
     
     try:
         with open(filepath, 'r', encoding='utf-8') as f:
@@ -210,11 +212,12 @@ def extract_all_regulations():
     print()
 
 if __name__ == "__main__":
+    import sys
     print()
     print("🚀 Este script irá extrair regulações de TODOS os 254 países")
     print("   Tempo estimado: 15-20 minutos")
     print()
-    
-    input("Pressione ENTER para iniciar...")
-    
+    # Skip prompt when run by Airflow or non-interactive
+    if not os.environ.get("AIRFLOW_CTX_DAG_ID") and sys.stdin.isatty():
+        input("Pressione ENTER para iniciar...")
     extract_all_regulations()

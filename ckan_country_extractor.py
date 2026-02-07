@@ -9,10 +9,12 @@ import json
 import time
 from typing import List, Dict, Optional
 
+from ckan_config import CKAN_URL as _LOCAL_CKAN_URL
+
 class CKANCountryDataExtractor:
     """Extrator de dados de países de portais CKAN"""
     
-    # Portais CKAN públicos com dados de países
+    # Portais CKAN públicos; 'local' usa .env (ckan_config)
     SOURCES = {
         'hdx': {
             'name': 'Humanitarian Data Exchange',
@@ -31,8 +33,8 @@ class CKANCountryDataExtractor:
         },
         'local': {
             'name': 'CKAN Local',
-            'url': 'https://localhost:8443',
-            'api': 'https://localhost:8443/api/3/action/'
+            'url': _LOCAL_CKAN_URL,
+            'api': f'{_LOCAL_CKAN_URL}/api/3/action/'
         }
     }
     

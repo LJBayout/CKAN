@@ -21,14 +21,9 @@ import urllib3
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # ========================================
-# CONFIGURAÇÃO - ALTERE AQUI
+# CONFIGURAÇÃO (lê de .env / ckan_config)
 # ========================================
-
-# URL do seu site CKAN
-CKAN_SITE_URL = 'https://localhost:8443'
-
-# Sua API key (obtenha em: Profile > API Tokens)
-API_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJTZ3JuaGFwSUpzZlBJTUFKM25NNXp0eEtFZktNR0k4cDZHZnBOSUxhb2VvIiwiaWF0IjoxNzcwMzU1NTM1fQ.eieTn9Ld_UPcy3H8XCj5dV44NSQ_yeDevncKNlImI4U'
+from ckan_config import CKAN_URL as CKAN_SITE_URL, CKAN_API_KEY as API_KEY
 
 # ========================================
 # DADOS DO DATASET

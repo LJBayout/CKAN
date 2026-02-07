@@ -44,7 +44,7 @@ https://dataforgood.facebook.com/dfg/resources/business-activity-trends-methodol
 mdv,Maldives,10b6ee9a-7708-4b72-9b7e-9148acf4f1d4,idmc-idp-data-mdv,Maldives - Internal Displacements (New Displacements) – IDPs,"The [Global Internal Displacement Database (GIDD)](http://www.internal-displacement.org/database/displacement-data), maintained by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), provides comprehensive, validated annual estimates of internal displacement worldwide. It defines internally displaced persons (IDPs) in line with the [1998 Guiding Principles](https://www.internal-displacement.org/internal-displacement/guiding-principles-on-internal-displac",Internal Displacement Monitoring Centre (IDMC),"displacement, hxl, internally displaced persons-idp, natural disasters",2018-07-18T13:49:27.465048,2025-07-21T07:51:18.627094,https://data.humdata.org/dataset/idmc-idp-data-mdv,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
 mdv,Maldives,9400233d-698e-4412-91cc-f4a58657f4e7,idmc-event-data-for-mdv,Maldives - Internal Displacements Updates (IDU) (event data),"Conflict and disaster population movement (flows) data for Maldives.   
   
-The **IDU (Internal Displacement Updates) dataset**, provided by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), offers timely event data and provisional information on new internal displacements caused by conflicts and disasters. Representing the most recent available information over a 180-day time period, the IDU is updated daily and focuses on ""flows"" (new displacements). ",Internal Displacement Monitoring Centre (IDMC),"displacement, flooding, internally displaced persons-idp",2023-12-14T02:43:06.086484,2026-02-05T11:23:54.123781,https://data.humdata.org/dataset/idmc-event-data-for-mdv,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+The **IDU (Internal Displacement Updates) dataset**, provided by the [Internal Displacement Monitoring Centre (IDMC)](https://www.internal-displacement.org/), offers timely event data and provisional information on new internal displacements caused by conflicts and disasters. Representing the most recent available information over a 180-day time period, the IDU is updated daily and focuses on ""flows"" (new displacements). ",Internal Displacement Monitoring Centre (IDMC),"displacement, flooding, internally displaced persons-idp",2023-12-14T02:43:06.086484,2026-02-06T11:23:54.131462,https://data.humdata.org/dataset/idmc-event-data-for-mdv,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
 mdv,Maldives,57073352-d08c-4ea8-b68f-9f08b0cf3d01,gar15-global-exposure-dataset-for-maldives,GAR15 Global Exposure Dataset for Maldives,"The GAR15 global exposure database is based on a top-down approach where statistical information including socio-economic, building type, and capital stock at a national level are transposed onto the grids of 5x5 or 1x1 using geographic distribution of population data and gross domestic product (GDP) as proxies.",United Nations Office for Disaster Risk Reduction (UNDRR),"disaster risk reduction-drr, geodata, hazards and risk",2016-01-14T11:05:18.181555,2023-05-16T04:19:21.013832,https://data.humdata.org/dataset/gar15-global-exposure-dataset-for-maldives,1,Other
 mdv,Maldives,9e8cf78d-a5ea-40c9-b0f8-787526b4e7c3,unesco-data-for-maldives,Maldives - Education Indicators,"Education indicators for Maldives.
 
@@ -83,7 +83,7 @@ For more information, please see the HDX HAPI
 [landing page](https://data.humdata.org/hapi)
 and
 [documentation](https://hdx-hapi.readthedocs.io/en/latest/).
-",HDX Humanitarian API Data,"baseline population, climate-weather, conflict-violence, education, hazards and risk, health, indicators, poverty, refugees",2024-10-24T21:47:01.099508,2026-02-05T08:50:45.362432,https://data.humdata.org/dataset/hdx-hapi-mdv,7,Other
+",HDX Humanitarian API Data,"baseline population, climate-weather, conflict-violence, education, hazards and risk, health, indicators, poverty, refugees",2024-10-24T21:47:01.099508,2026-02-06T08:48:47.311303,https://data.humdata.org/dataset/hdx-hapi-mdv,7,Other
 mdv,Maldives,33755ad5-b1b6-4c36-9cc4-c7f8b03b3e9b,faostat-food-prices-for-maldives,Maldives - Food Prices,"Food Prices for Maldives.
 
 Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json) covering the following categories: Consumer Price Indices, Deflators, Exchange rates, Producer Prices",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators",2020-05-04T09:09:37.805449,2026-02-02T12:17:14.098091,https://data.humdata.org/dataset/faostat-food-prices-for-maldives,5,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
@@ -91,7 +91,7 @@ mdv,Maldives,76f2a2ea-ba50-40f5-b79c-db95d668b843,relative-wealth-index,Relative
 Microestimates of wealth for all low- and middle-income countries
 Guanghua Chi, Han Fang, Sourav Chatterjee, Joshua E. Blumenstock
 Proceedings of the National Academ",AI and Data for Good at Meta,"economics, poverty, socioeconomics",2021-04-08T16:55:20.067275,2025-11-26T15:55:15.675313,https://data.humdata.org/dataset/relative-wealth-index,112,Other
-mdv,Maldives,27e3d1c6-c57a-4159-85a4-adb6b7aca6b9,cod-ps-global,OCHA Global Subnational Population Statistics,"Latest COD population statistics compiled at the admin level. The CSV files contain subnational p-codes, their corresponding administrative names, source organization, and reference dates where available. These are constructed from individual country level population files, which can be found using [this search](https://data.humdata.org/dataset/?dataseries_name=COD+-+Subnational+Population+Statistics) on HDX.",HDX,"baseline population, gender and age disaggregated data-gadd, hxl",2024-11-07T17:07:08.144858,2026-02-05T10:57:42.638159,https://data.humdata.org/dataset/cod-ps-global,5,Creative Commons Attribution International (CC BY)
+mdv,Maldives,27e3d1c6-c57a-4159-85a4-adb6b7aca6b9,cod-ps-global,OCHA Global Subnational Population Statistics,"Latest COD population statistics compiled at the admin level. The CSV files contain subnational p-codes, their corresponding administrative names, source organization, and reference dates where available. These are constructed from individual country level population files, which can be found using [this search](https://data.humdata.org/dataset/?dataseries_name=COD+-+Subnational+Population+Statistics) on HDX.",HDX,"baseline population, gender and age disaggregated data-gadd, hxl",2024-11-07T17:07:08.144858,2026-02-06T10:57:04.142737,https://data.humdata.org/dataset/cod-ps-global,5,Creative Commons Attribution International (CC BY)
 mdv,Maldives,891e6f72-d0b5-44b5-bd4c-5b177d157424,hdx-hapi-data-availability,HDX HAPI - Metadata: Data Availability,"This dataset contains data obtained from the
 [HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
 which provides standardized humanitarian indicators designed
@@ -102,7 +102,7 @@ For more information, please see the HDX HAPI
 [landing page](https://data.humdata.org/hapi)
 and
 [documentation](https://hdx-hapi.readthedocs.io/en/latest/).
-",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-06T08:46:56.872377,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
 mdv,Maldives,9b2e1d5b-0d0b-49a7-9668-c8f5e2ee9081,hdx-hapi-population,HDX HAPI - Geography & Infrastructure: Baseline Population,"This dataset contains data obtained from the
 [HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
 which provides standardized humanitarian indicators designed
@@ -114,7 +114,7 @@ For more information, please see the HDX HAPI
 and
 [documentation](https://hdx-hapi.readthedocs.io/en/latest/).
 
-Warnings typically i",HDX Humanitarian API Data,"baseline population, gender and age disaggregated data-gadd, hxl",2024-10-24T21:32:52.767230,2026-02-05T10:57:44.847090,https://data.humdata.org/dataset/hdx-hapi-population,2,Creative Commons Attribution International (CC BY)
+Warnings typically i",HDX Humanitarian API Data,"baseline population, gender and age disaggregated data-gadd, hxl",2024-10-24T21:32:52.767230,2026-02-06T10:57:06.035516,https://data.humdata.org/dataset/hdx-hapi-population,2,Creative Commons Attribution International (CC BY)
 mdv,Maldives,856c326d-748c-43c2-89e4-8b25098a7340,hdx-hapi-national-risk,HDX HAPI - Coordination & Context: National Risk,"This dataset contains data obtained from the
 [HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
 which provides standardized humanitarian indicators designed
@@ -125,7 +125,7 @@ For more information, please see the HDX HAPI
 [landing page](https://data.humdata.org/hapi)
 and
 [documentation](https://hdx-hapi.readthedocs.io/en/latest/).
-",HDX Humanitarian API Data,hazards and risk,2024-10-24T21:27:58.820492,2026-02-05T08:39:53.216157,https://data.humdata.org/dataset/hdx-hapi-national-risk,1,Creative Commons Attribution International (CC BY)
+",HDX Humanitarian API Data,hazards and risk,2024-10-24T21:27:58.820492,2026-02-06T08:38:13.283299,https://data.humdata.org/dataset/hdx-hapi-national-risk,1,Creative Commons Attribution International (CC BY)
 mdv,Maldives,5308e99f-5e32-4bdf-a1ff-7b140326293d,hdx-hapi-poverty-rate,"HDX HAPI - Food Security, Nutrition & Poverty: Poverty Rate","This dataset contains data obtained from the
 [HDX Humanitarian API](https://hapi.humdata.org/) (HDX HAPI),
 which provides standardized humanitarian indicators designed
@@ -166,7 +166,7 @@ mdv,Maldives,a037cc3b-ba0b-4179-b077-94188886f414,faostat-food-security-indicato
 Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json).",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators, nutrition",2019-03-10T11:06:53.531940,2026-02-02T12:17:20.477320,https://data.humdata.org/dataset/faostat-food-security-indicators-for-maldives,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
 mdv,Maldives,e9988552-74e4-4ff4-943f-c782ac8bca87,social-connectedness-index,Facebook Social Connectedness Index,"We use an anonymized snapshot of all active Facebook users and their friendship networks to measure the intensity of connectedness between locations. The Social Connectedness Index (SCI) quantifies the relative probability that two individuals from different geographies are Facebook friends, providing a large-scale measure of social ties across regions.
 
-This release updates the SCI with substantially expanded global coverage and finer geographic resolution, including new subnational units acr",AI and Data for Good at Meta,social media data,2020-06-02T14:34:04.892167,2026-02-05T17:26:52.973747,https://data.humdata.org/dataset/social-connectedness-index,10,Public Domain / No restrictions (CC0)
+This release updates the SCI with substantially expanded global coverage and finer geographic resolution, including new subnational units acr",AI and Data for Good at Meta,social media data,2020-06-02T14:34:04.892167,2026-02-06T20:36:45.238755,https://data.humdata.org/dataset/social-connectedness-index,10,Public Domain / No restrictions (CC0)
 mdv,Maldives,5dff64bc-a671-48da-aa87-2ca40d7abf02,novel-coronavirus-2019-ncov-cases,Novel Coronavirus (COVID-19) Cases Data,"######JHU Has Stopped Collecting Data As Of 03/10/2023
 >###### After three years of around-the-clock tracking of COVID-19 data from around the world, Johns Hopkins has discontinued the Coronavirus Resource Center’s operations. 
 >######The site’s two raw data repositories will remain accessible for information collected from 1/22/20 to 3/10/23 on cases, deaths, vaccines, testing and demographics.

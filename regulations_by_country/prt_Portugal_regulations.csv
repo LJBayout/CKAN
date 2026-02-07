@@ -85,7 +85,7 @@ For more information, please see the HDX HAPI
 [landing page](https://data.humdata.org/hapi)
 and
 [documentation](https://hdx-hapi.readthedocs.io/en/latest/).
-",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-05T08:48:40.938907,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+",HDX Humanitarian API Data,indicators,2024-10-24T21:33:17.394002,2026-02-06T08:46:56.872377,https://data.humdata.org/dataset/hdx-hapi-data-availability,1,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
 prt,Portugal,8bd3d109-d33d-4349-90c4-464c9d7ccb66,future-of-business-survey-aggregated-data,Small Business Surveys - Aggregated Data,"More than 200 million businesses use Facebook globally. The goal of our Small Business Surveys has been to learn about the unique perspectives, challenges and opportunities of small and medium-sized businesses (SMBs). Through 2022, the Future of Business Survey and the Global State of Small Business (GSoSB) Survey were conducted in partnership with the World Bank and Organisation for Economic Cooperation and Development.
 
 
@@ -100,7 +100,7 @@ For more information, please see the HDX HAPI
 [landing page](https://data.humdata.org/hapi)
 and
 [documentation](https://hdx-hapi.readthedocs.io/en/latest/).
-",HDX Humanitarian API Data,hazards and risk,2024-10-24T21:27:58.820492,2026-02-05T08:39:53.216157,https://data.humdata.org/dataset/hdx-hapi-national-risk,1,Creative Commons Attribution International (CC BY)
+",HDX Humanitarian API Data,hazards and risk,2024-10-24T21:27:58.820492,2026-02-06T08:38:13.283299,https://data.humdata.org/dataset/hdx-hapi-national-risk,1,Creative Commons Attribution International (CC BY)
 prt,Portugal,cb673c17-e29b-45f8-8c7b-d3ca30f63fd5,whosonfirst-data-admin-prt,Portugal: WOF Administrative Subdivisions and Human Settlements,"This dataset contains administrative polygons grouped by country (admin-0) with the following subdivisions according to Who's On First placetypes:  
 - macroregion (admin-1 including region)  
 - region (admin-2 including state, province, department, governorate)  
@@ -127,7 +127,7 @@ prt,Portugal,a2a015f0-941e-4a90-85ac-f57a382eb1f8,faostat-food-security-indicato
 Contains data from the FAOSTAT [bulk data service](https://fenixservices.fao.org/faostat/static/bulkdownloads/datasets_E.json).",Food and Agriculture Organization (FAO) of the United Nations,"food security, hxl, indicators, nutrition",2019-03-10T11:09:27.002487,2026-02-02T12:43:48.977995,https://data.humdata.org/dataset/faostat-food-security-indicators-for-portugal,2,Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
 prt,Portugal,e9988552-74e4-4ff4-943f-c782ac8bca87,social-connectedness-index,Facebook Social Connectedness Index,"We use an anonymized snapshot of all active Facebook users and their friendship networks to measure the intensity of connectedness between locations. The Social Connectedness Index (SCI) quantifies the relative probability that two individuals from different geographies are Facebook friends, providing a large-scale measure of social ties across regions.
 
-This release updates the SCI with substantially expanded global coverage and finer geographic resolution, including new subnational units acr",AI and Data for Good at Meta,social media data,2020-06-02T14:34:04.892167,2026-02-05T17:26:52.973747,https://data.humdata.org/dataset/social-connectedness-index,10,Public Domain / No restrictions (CC0)
+This release updates the SCI with substantially expanded global coverage and finer geographic resolution, including new subnational units acr",AI and Data for Good at Meta,social media data,2020-06-02T14:34:04.892167,2026-02-06T20:36:45.238755,https://data.humdata.org/dataset/social-connectedness-index,10,Public Domain / No restrictions (CC0)
 prt,Portugal,5dff64bc-a671-48da-aa87-2ca40d7abf02,novel-coronavirus-2019-ncov-cases,Novel Coronavirus (COVID-19) Cases Data,"######JHU Has Stopped Collecting Data As Of 03/10/2023
 >###### After three years of around-the-clock tracking of COVID-19 data from around the world, Johns Hopkins has discontinued the Coronavirus Resource Center’s operations. 
 >######The site’s two raw data repositories will remain accessible for information collected from 1/22/20 to 3/10/23 on cases, deaths, vaccines, testing and demographics.
@@ -139,9 +139,6 @@ Global version of boundaries dataset: [Kontur Boundaries: Global administrative 
 prt,Portugal,5dbc2698-ceb2-4fbd-9578-45ebc9d17f7a,portugal-planet-road-surface-data,"Portugal: Planet Road Surface, Width, and Passability Data","This dataset provides AI-derived road surface type, road width, road surface change (unpaved -> paved), and a Humanitarian Passability Index (HPI) using PlanetScope satellite imagery (2020 & 2024). The analysis focuses on the global arterial road network, defined as OSM highways classified as motorway, trunk, primary, and secondary, including their associated _link classes. These road types form the backbone of long-distance, high-capacity transportation and national connectivity.
 
 **This datase",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, rural, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2025-11-18T16:43:19.891999,2025-11-26T10:06:11.695574,https://data.humdata.org/dataset/portugal-planet-road-surface-data,2,Other
-prt,Portugal,3dacc245-fdde-41e9-89e5-e9e4bd39a3f0,worldpop-age-and-gender-structures-2015-2030-prt,Portugal - Age and Gender Structures (2015-2030),"Estimates of total number of people per grid square broken down by gender and age groupings (including 0-1 and by 5-year up to 90+) for Portugal, R2025A version v1. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are estimated number of male, female or both in each age group per grid square.&nbsp;  
-  
-More information can be found in the [Release Statement](https",WorldPop,"baseline population, demographics, gender and age disaggregated data-gadd, geodata",2025-03-14T04:55:41.466546,2025-09-04T10:40:57.069820,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-2015-2030-prt,32,Other
 prt,Portugal,fac39650-c804-4c5c-98a1-1f6e205ddf77,portugal-road-surface-data,Portugal: Road Surface Data,"
                 
                 This dataset provides detailed information on road surfaces from OpenStreetMap (OSM) data, distinguishing between **paved** and **unpaved** surfaces across the region.
@@ -149,6 +146,9 @@ prt,Portugal,fac39650-c804-4c5c-98a1-1f6e205ddf77,portugal-road-surface-data,Por
                 
                   
 Roughly 0.4063 million km of roads are mapped in OSM in this r",HeiGIT (Heidelberg Institute for Geoinformation Technology),"development, humanitarian access, indicators, logistics, openstreetmap, poverty, roads, services, socioeconomics, sustainable development, sustainable development goals-sdg, transportation, urban",2024-11-19T10:20:06.179700,2025-08-26T17:17:31.048511,https://data.humdata.org/dataset/portugal-road-surface-data,2,odc-odbl
+prt,Portugal,3dacc245-fdde-41e9-89e5-e9e4bd39a3f0,worldpop-age-and-gender-structures-2015-2030-prt,Portugal - Age and Gender Structures (2015-2030),"Estimates of total number of people per grid square broken down by gender and age groupings (including 0-1 and by 5-year up to 90+) for Portugal, R2025A version v1. The dataset is available to download in Geotiff format at a resolution of 3 arc (approximately 100m at the equator). The projection is Geographic Coordinate System, WGS84. The units are estimated number of male, female or both in each age group per grid square.&nbsp;  
+  
+More information can be found in the [Release Statement](https",WorldPop,"baseline population, demographics, gender and age disaggregated data-gadd, geodata",2025-03-14T04:55:41.466546,2025-09-04T10:40:57.069820,https://data.humdata.org/dataset/worldpop-age-and-gender-structures-2015-2030-prt,32,Other
 prt,Portugal,c87c4508-9caf-4959-bf06-6ab4855d84c6,total-covid-19-tests-performed-by-country,Total COVID-19 Tests Performed by Country,"'Our World in Data' is compiling COVID-19 testing data over time for many countries around the world. They are adding further data in the coming days as more details become available for other countries. In some cases figures refer to the number of tests, in other cases to the number of individuals who have been tested. Refer to documentation provided [here](https://ourworldindata.org/covid-testing).",HDX,"covid-19, disease, epidemics-outbreaks, health",2020-03-23T16:56:41.987535,2025-09-08T01:25:56.794295,https://data.humdata.org/dataset/total-covid-19-tests-performed-by-country,2,Creative Commons Attribution International (CC BY)
 prt,Portugal,80ded4e2-aa4f-42bc-ad08-6c1effc24123,europe-covid-19-subnational-cases,Europe: Coronavirus (COVID-19) Subnational Cases,"This dataset contains the number of confirmed cases, recoveries and deaths by country and subnational region due to the Coronavirus pandemic in Europe.
 

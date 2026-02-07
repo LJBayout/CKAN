@@ -9,9 +9,8 @@ import urllib3
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-CKAN_URL = "https://localhost:8443"
-API_URL = f"{CKAN_URL}/api/3/action/"
-API_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJTZ3JuaGFwSUpzZlBJTUFKM25NNXp0eEtFZktNR0k4cDZHZnBOSUxhb2VvIiwiaWF0IjoxNzcwMzU1NTM1fQ.eieTn9Ld_UPcy3H8XCj5dV44NSQ_yeDevncKNlImI4U"
+from ckan_config import CKAN_URL, CKAN_API_KEY as API_KEY, API_BASE
+API_URL = API_BASE + "/"
 
 def create_sample_groups():
     """Cria grupos de exemplo (países) no CKAN local"""
